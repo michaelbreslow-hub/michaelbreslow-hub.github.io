@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-11-28T13:48:04Z",
+  "last_run": "2026-11-29T13:55:03Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -11048,43 +11048,163 @@
   },
   "https://www.nike.com/il/a/hit-maximises-time-and-results": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/hit-maximises-time-and-results",
+    "description": "Adding HIT into your routine twice a week is enough to have a transformative effect without making you burn out. Read more.",
+    "h1": "Why HIT: Maximise Time and Results",
+    "title": "HIT to Maximise Time and Results. Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "0ab61357a9c8"
   },
   "https://www.nike.com/il/a/hockey-positions": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/hockey-positions",
+    "description": "Coaches and hockey experts break down every player’s role in the game, from the goalie to the defenceman.",
+    "h1": "Every position in ice hockey, explained",
+    "title": "Every position in ice hockey, explained . Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "7be449331e86"
   },
   "https://www.nike.com/il/a/homegrown-mekdela-maskal-ethiopia-brooklyn-california": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/homegrown-mekdela-maskal-ethiopia-brooklyn-california",
+    "description": "In this “Homegrown” feature, editor Mekdela Maskal talks about her decision to leave Brooklyn to become more connected to herself – and nature – by moving back to Grass Valley, California.",
+    "h1": "Mekdela Maskal Rediscovers Herself and Reconnects with Her History in the Hills of California",
+    "title": "Homegrown: Mekdela Maskal on Leaving New York and Finding Herself in California. Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "73d5b8c07975"
   },
   "https://www.nike.com/il/a/hoodie-sweatshirt-outfit-ideas": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/hoodie-sweatshirt-outfit-ideas",
+    "description": "A good hoodie is versatile enough to take you from work to the gym to a night on the town. Here's how to style your favourite sweatshirts.",
+    "h1": "How to Style Your Go-To Hoodie or Sweatshirt for Any Occasion",
+    "title": "How to Style Your Go-To Hoodie or Sweatshirt for Any Occasion. Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "df82c86480d6"
   },
   "https://www.nike.com/il/a/hoops-abuelas": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/hoops-abuelas",
+    "description": "Meet the women of the revolutionary Carta Blanca basketball team in Orizaba, Mexico who have been defying stereotypes about women in sports for almost seven decades and inspiring people of all ages to keep moving.",
+    "h1": "Team Carta Blanca, Est. 1952",
+    "title": "Carta Blanca Women’s Basketball Team. Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "4590f11e7f1b"
   },
   "https://www.nike.com/il/a/hotel-room-workout": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/hotel-room-workout",
+    "description": "A strength and conditioning expert shared his best hotel room workout for athletes of all fitness levels.",
+    "h1": "The Top Bodyweight Workout To Do in Your Hotel Room",
+    "title": "How To Do a HIIT Hotel Room Workout While Travelling. Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "0653792938c5"
   },
   "https://www.nike.com/il/a/houda-loukili-kickboxing-for-girls": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/houda-loukili-kickboxing-for-girls",
+    "description": "Learn how Houda Loukili, the first hijab-clad Dutch Youth Kickboxing Champion, encourages girls to develop their self-confidence through kickboxing.",
+    "h1": null,
+    "title": "Houda Loukili Talks Kickboxing for Girls. Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "2c137af0c6fd"
   },
   "https://www.nike.com/il/a/how-and-when-to-exercise-after-a-miscarriage": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-and-when-to-exercise-after-a-miscarriage",
+    "description": "When you and your doctor decide you’re ready to get back into movement after pregnancy loss, this expert-backed guide can help you ease into exercise safely and learn how movement benefits your mental health and recovery.",
+    "h1": "A Gentle Guide to Moving Your Body After Pregnancy Loss",
+    "title": "How to Exercise After a Miscarriage, According to Experts. Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "3b8cb6db66e7"
   },
   "https://www.nike.com/il/a/how-and-why-to-do-a-bench-press": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-and-why-to-do-a-bench-press",
+    "description": "Give the barbell bench press a go or polish your form to perfection with help from Nike Master Trainer Betina Gozo, including easy or more difficult variations.",
+    "h1": "How—and Why—to Do a Bench Press",
+    "title": "Proper Bench Press Form and Muscles Worked. Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "e73e400b427a"
   },
   "https://www.nike.com/il/a/how-and-why-to-do-a-pull-up": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-and-why-to-do-a-pull-up",
+    "description": "Learn about the pull-up's benefits and follow these step-by-step instructions, including modifications, to get the most out of this seemingly simple move.",
+    "h1": "How—and Why—to Do a Pull-Up",
+    "title": "How to Do a Proper Pull-Up. Nike IL"
+   },
+   "seo_checked": "2026-11-29T13:55:03Z",
+   "seo_hash": "2b647c9af47b"
   },
   "https://www.nike.com/il/a/how-and-why-to-do-a-split-squat": {
    "first_seen": "2026-09-24T08:34:55Z",
