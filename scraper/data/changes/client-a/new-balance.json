@@ -6,6 +6,638 @@
  },
  "events": [
   {
+   "after": "2026-11-30T07:20:03+00:00",
+   "asset_type": "category",
+   "before": "2026-11-10T08:37:21+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Kids",
+    "title": "Kids - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/kids"
+  },
+  {
+   "after": "2026-11-30T07:20:06+00:00",
+   "asset_type": "category",
+   "before": "2026-11-10T08:37:21+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "keywords": [
+    "running"
+   ],
+   "page": {
+    "h1": "Running",
+    "title": "Running - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Running"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-12T07:05:50+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Online only",
+    "title": "Online only - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/online_only"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T10:33:03+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Best sellers",
+    "title": "Best sellers - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Best_sellers"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-04-29T06:38:38+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Clothing Sale",
+    "title": "Clothing Sale - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Clothing_Sale"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-11-04T07:39:33+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Lifestyle",
+    "title": "Lifestyle - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/All_Lifestyle"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-06-03T07:15:43+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "574",
+    "title": "574 - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/shoes_574"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-11-10T08:37:21+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Tech collection",
+    "title": "Tech collection - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/BlackFriday_TECH"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T11:41:48+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "קולקציית אביב נשים",
+    "title": "קולקציית אביב נשים - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/spring_Wwardrobe"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-08-13T06:09:08+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Made in UK & US",
+    "title": "Made in UK & US - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Made_UK%26US"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T12:05:25+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "New Collection",
+    "title": "New Collection - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/New_Collection_apparel"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-04-29T06:38:38+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Kids holiday collection",
+    "title": "Kids holiday collection - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Kids_passover"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-04-29T06:38:38+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Last call sale",
+    "title": "Last call sale - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Last_call"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-11-10T08:37:21+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Unisex",
+    "title": "Unisex - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/unisex"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-08-12T06:18:24+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "NB Club",
+    "title": "NB Club - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/club"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T10:12:26+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "יום בריאות האשה",
+    "title": "יום בריאות האשה - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Woman_health_day"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T11:41:48+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "spring men collection",
+    "title": "spring men collection - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/spring_Mwardrobe"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T10:30:01+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Shop_grey",
+    "title": "Shop_grey - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Shop_grey"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T12:05:25+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "New Collection",
+    "title": "New Collection - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/New_Collection_clothing"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-24T06:34:05+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "keywords": [
+    "running"
+   ],
+   "page": {
+    "h1": "Running",
+    "title": "Running - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/All_Running"
+  },
+  {
+   "after": "2026-11-30T07:19:50+00:00",
+   "asset_type": "category",
+   "before": "2026-11-10T08:37:21+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "New",
+    "title": "New - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/new"
+  },
+  {
+   "after": "2026-11-30T07:19:55+00:00",
+   "asset_type": "category",
+   "before": "2026-11-10T08:37:21+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Men",
+    "title": "Men - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/men"
+  },
+  {
+   "after": "2026-11-30T07:20:01+00:00",
+   "asset_type": "category",
+   "before": "2026-11-10T08:37:21+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Women",
+    "title": "Women - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/women"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T11:42:41+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Lifestyle Sale",
+    "title": "Lifestyle Sale - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Lifestyle_Sale"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-07-06T07:47:55+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Holiday",
+    "title": "Holiday - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Holiday"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T12:05:25+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Clothing",
+    "title": "Clothing - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/All_Clothing"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T10:31:49+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Lifestyle special price",
+    "title": "Lifestyle special price - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Blue_friday_lifestye"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-04-29T06:38:38+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Matching sets",
+    "title": "Matching sets - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/%D7%97%D7%9C%D7%99%D7%A4%D7%95%D7%AA%20%D7%A4%D7%95%D7%98%D7%A8%20%D7%9B%D7%9C%D7%9C%D7%99"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-08-13T05:47:41+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Grey Days",
+    "title": "Grey Days - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Gray_Days26"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-08-13T05:47:41+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Men",
+    "title": "Men - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Gray_Days_Men"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T10:09:39+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Women",
+    "title": "Women - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Gray_Days_Women"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-11T09:03:47+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Women winter collection",
+    "title": "Women winter collection - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Women_winter_collection"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-11T09:19:20+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "keywords": [
+    "running"
+   ],
+   "page": {
+    "h1": "Running shoes 20%",
+    "title": "Running shoes 20% - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/running20%25-1"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-14T05:14:01+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "keywords": [
+    "running"
+   ],
+   "page": {
+    "h1": "20% off running shoes",
+    "title": "20% off running shoes - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/running20%25-2"
+  },
+  {
+   "asset_type": "category",
+   "date": "2026-12-01T23:22:43Z",
+   "lastmod": "2026-05-13T10:10:57+00:00",
+   "page": {
+    "h1": "Women's clothing",
+    "title": "Women's clothing - New Balance"
+   },
+   "section": "/shop",
+   "type": "added",
+   "url": "https://www.newbalance.co.il/en/shop/NOV_clothing/Clothing_women"
+  },
+  {
+   "asset_type": "category",
+   "date": "2026-12-01T23:22:43Z",
+   "lastmod": "2026-05-13T09:53:00+00:00",
+   "page": {
+    "h1": "Men's clothing",
+    "title": "Men's clothing - New Balance"
+   },
+   "section": "/shop",
+   "type": "added",
+   "url": "https://www.newbalance.co.il/en/shop/NOV_clothing/Clothing_men"
+  },
+  {
+   "after": "2026-11-30T07:20:36+00:00",
+   "asset_type": "category",
+   "before": "2026-11-22T08:57:48+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Industrial",
+    "title": "Industrial - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Safety%20%26%20Worke%20Shoes"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T10:30:01+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "Diabetes",
+    "title": "Diabetes - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Diabetes"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-05-14T05:14:01+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "keywords": [
+    "running"
+   ],
+   "page": {
+    "h1": "Running Sale",
+    "title": "Running Sale - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Running_Sale"
+  },
+  {
+   "after": "2026-11-30T07:19:44+00:00",
+   "asset_type": "category",
+   "before": "2026-11-04T07:39:33+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "h1": "9060",
+    "title": "9060 - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Shoes_9060"
+  },
+  {
+   "after": "2026-12-01T12:00:04+00:00",
+   "asset_type": "other",
+   "before": "2026-11-30T12:00:03+00:00",
+   "date": "2026-12-01T23:22:43Z",
+   "page": {
+    "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/home"
+  },
+  {
+   "asset_type": "category",
+   "date": "2026-12-01T23:22:43Z",
+   "lastmod": "2026-11-23T07:13:06+00:00",
+   "page": {
+    "h1": "Black Friday",
+    "title": "Black Friday - New Balance"
+   },
+   "section": "/shop",
+   "type": "removed",
+   "url": "https://www.newbalance.co.il/en/shop/November%20Sale"
+  },
+  {
+   "asset_type": "category",
+   "date": "2026-12-01T23:22:43Z",
+   "lastmod": "2026-11-23T07:13:21+00:00",
+   "page": {
+    "h1": "Kids Sale",
+    "title": "Kids Sale - New Balance"
+   },
+   "section": "/shop",
+   "type": "removed",
+   "url": "https://www.newbalance.co.il/en/shop/November%20Sale/NOV_Kids"
+  },
+  {
+   "asset_type": "category",
+   "date": "2026-12-01T23:22:43Z",
+   "lastmod": "2026-11-23T07:25:48+00:00",
+   "page": {
+    "h1": "Clothing Sale",
+    "title": "Clothing Sale - New Balance"
+   },
+   "section": "/shop",
+   "type": "removed",
+   "url": "https://www.newbalance.co.il/en/shop/November%20Sale/NOV_clothing"
+  },
+  {
+   "asset_type": "category",
+   "date": "2026-12-01T23:22:43Z",
+   "lastmod": "2026-05-13T09:53:00+00:00",
+   "page": {
+    "h1": "Men's clothing",
+    "title": "Men's clothing - New Balance"
+   },
+   "section": "/shop",
+   "type": "removed",
+   "url": "https://www.newbalance.co.il/en/shop/November%20Sale/NOV_clothing/Clothing_men"
+  },
+  {
+   "asset_type": "category",
+   "date": "2026-12-01T23:22:43Z",
+   "lastmod": "2026-05-13T10:10:57+00:00",
+   "page": {
+    "h1": "Women's clothing",
+    "title": "Women's clothing - New Balance"
+   },
+   "section": "/shop",
+   "type": "removed",
+   "url": "https://www.newbalance.co.il/en/shop/November%20Sale/NOV_clothing/Clothing_women"
+  },
+  {
+   "asset_type": "category",
+   "date": "2026-12-01T23:22:43Z",
+   "lastmod": "2026-11-08T08:20:32+00:00",
+   "page": {
+    "h1": "Lifestyle Sale",
+    "title": "Lifestyle Sale - New Balance"
+   },
+   "section": "/shop",
+   "type": "removed",
+   "url": "https://www.newbalance.co.il/en/shop/November%20Sale/NOV_lifestyle"
+  },
+  {
+   "asset_type": "category",
+   "date": "2026-12-01T23:22:43Z",
+   "keywords": [
+    "running"
+   ],
+   "lastmod": "2026-11-08T08:20:54+00:00",
+   "page": {
+    "h1": "Running Sale",
+    "title": "Running Sale - New Balance"
+   },
+   "section": "/shop",
+   "type": "removed",
+   "url": "https://www.newbalance.co.il/en/shop/November%20Sale/NOV_running"
+  },
+  {
    "after": "2026-11-30T12:00:03+00:00",
    "asset_type": "other",
    "before": "2026-11-29T12:00:03+00:00",
@@ -2695,6 +3327,17 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "added": 2,
+    "keyword_hits": 6,
+    "removed": 7,
+    "updated": 39
+   },
+   "date": "2026-12-01T23:22:43Z",
+   "status": "ok",
+   "total_urls": 228
+  },
   {
    "counts": {
     "updated": 1
