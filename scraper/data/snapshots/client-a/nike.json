@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-04T05:41:05Z",
+  "last_run": "2026-12-05T13:57:24Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -11848,43 +11848,163 @@
   },
   "https://www.nike.com/il/a/how-should-sneakers-fit": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-should-sneakers-fit",
+    "description": "Finding the right shoe fit helps properly support your feet. Here’s how shoes should fit, according to an expert.",
+    "h1": "Follow These Podiatrist-Approved Tips to Find Sneakers That Fit",
+    "title": "How Should Sneakers Fit? A Podiatrist Weighs In | Article \"OGC\". Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "5ffd4f3e63fa"
   },
   "https://www.nike.com/il/a/how-sleep-affects-the-immune-system": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-sleep-affects-the-immune-system",
+    "description": "When you sleep, your immune system works hard to create memories and produce antibodies that help protect against pathogens. Experts share how to get more and better sleep so you can stay healthy.",
+    "h1": "How Sleep Affects Your Immune System",
+    "title": "How Sleep Affects Your Immune System. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "41639cb48e7a"
   },
   "https://www.nike.com/il/a/how-stress-impacts-fertility": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-stress-impacts-fertility",
+    "description": "Trying to conceive can be stressful when you don’t get pregnant as fast as you expected to. Studies have found that added worry can impact fertility—these experts give us the mindset and self-care advice that can help us effectively manage it",
+    "h1": "The Real Deal on Stress and Fertility",
+    "title": "How Stress Affects Fertility and How to Manage It. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "2ca36ed503cc"
   },
   "https://www.nike.com/il/a/how-to-approach-a-virtual-race": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-approach-a-virtual-race",
+    "description": "You don’t need a crowd or the competition to reap the rewards of crossing a finish line. You just need this motivation plan to help you get there.",
+    "h1": "Mentally Ace Your Virtual Race",
+    "title": "How to Approach a Virtual Race. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "f9e13b7ccf00"
   },
   "https://www.nike.com/il/a/how-to-avoid-broken-sleep": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-avoid-broken-sleep",
+    "description": "Getting eight hours of sleep is ideal, but if you’re up for more than 30 minutes throughout the night, the quality may be lacking. Here are five reasons you might be dealing with interrupted sleep and how to avoid them.",
+    "h1": "Does Broken Sleep Really Matter?",
+    "title": "How to Avoid Broken Sleep, According to Sleep Doctors. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "62e2d4accf2f"
   },
   "https://www.nike.com/il/a/how-to-be-more-mindful": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-be-more-mindful",
+    "description": "Meditation isn't the only way to improve your mindfulness. Try these expert-backed tips to become more attentive and improve your health.",
+    "h1": "How to Be More Mindful (Without Meditating)",
+    "title": "3 Ways to Be More Mindful. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "4edc1f0d4864"
   },
   "https://www.nike.com/il/a/how-to-break-bad-habits": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-break-bad-habits",
+    "description": "Habits are formed in the brain, which means you have the power to change yours. Learn how to stop repeating unhealthy behaviours with these tips from psychology experts.",
+    "h1": "Break That Bad Habit—For Good This Time",
+    "title": "How to Break Bad Habits for Good . Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "76f1f1a6cd34"
   },
   "https://www.nike.com/il/a/how-to-break-in-baseball-glove": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-break-in-baseball-glove",
+    "description": "These tips to break in a new baseball or softball glove will help transform a stiff mitt into a well-fitting glove that you’ll wear for years to come.",
+    "h1": "How to Break In a Baseball or Softball Glove",
+    "title": "How to Break In a Baseball Glove. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "349dc3599012"
   },
   "https://www.nike.com/il/a/how-to-break-in-running-shoes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-break-in-running-shoes",
+    "description": "If you're wondering how long it takes to break in your new sneakers and how to do it, you've come to the right place.",
+    "h1": "How to break in new running shoes",
+    "title": "How to break in new running shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "54747bb7287a"
   },
   "https://www.nike.com/il/a/how-to-break-through-mental-blocks": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-break-through-mental-blocks",
+    "description": "Choking at big moments is common. Learn simple techniques to cope with mental blocks so you can overcome anxiety and get your head back in the game.",
+    "h1": "Bust Through Any Mental Block",
+    "title": "How To Break Through Mental Blocks. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "6c71acb4f921"
   },
   "https://www.nike.com/il/a/how-to-breathe-properly-to-boost-performance": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -12585,6 +12705,22 @@
   "https://www.nike.com/il/a/jordan-1-chicago-lost-and-found-inspiration": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/a/jordan-11-space-jam-release": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/jordan-11-space-jam-release",
+    "description": "Discover the story of the Air Jordan XI created for Michael Jordan, immortalised in \"Space Jam\" and reimagined for a new generation.",
+    "h1": "Air Jordan 11 Space Jam: From the Court to the Cosmos, an Icon Returns",
+    "title": "Air Jordan 11 Space Jam: From the Court to the Cosmos, an Icon Returns. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "48f4534c3236"
   },
   "https://www.nike.com/il/a/jordan-38-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -16494,22 +16630,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/launch/t/air-jordan-11-green-screen-snkrs": {
-   "first_seen": "2026-11-15T12:25:19Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/launch/t/air-jordan-11-green-screen-snkrs",
-    "description": null,
-    "h1": "Air Jordan 11",
-    "title": "Air Jordan 11 'Green Screen' (IQ5700-900) Release Date. Nike SNKRS"
-   },
-   "seo_checked": "2026-11-15T12:25:19Z",
-   "seo_hash": "d3b8d31954b7"
-  },
   "https://www.nike.com/il/launch/t/air-jordan-11-low-cement-grey-adult-emea": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -16629,22 +16749,6 @@
   "https://www.nike.com/il/launch/t/air-jordan-4-black-cat-by-solebox-with-jamal-musiala-snkrs": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/launch/t/air-jordan-4-bred": {
-   "first_seen": "2026-11-15T12:25:19Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/launch/t/air-jordan-4-bred",
-    "description": null,
-    "h1": "Air Jordan 4",
-    "title": "Air Jordan 4 'Bred' (IX8180-001) Release Date. Nike SNKRS"
-   },
-   "seo_checked": "2026-11-15T12:25:19Z",
-   "seo_hash": "c9b657ed695f"
   },
   "https://www.nike.com/il/launch/t/air-jordan-4-bred-reimagined-shot-by-satchel-lee": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -20936,22 +21040,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/launch/t/womens-air-jordan-11-magic-ball-emea": {
-   "first_seen": "2026-10-28T10:56:07Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/launch/t/womens-air-jordan-11-magic-ball-emea",
-    "description": null,
-    "h1": "Women's Air Jordan 11",
-    "title": "Women's Air Jordan 11 'Magic Ball' (IZ1800-200) Release Date. Nike SNKRS"
-   },
-   "seo_checked": "2026-10-28T10:56:07Z",
-   "seo_hash": "6eb29ff454f8"
-  },
   "https://www.nike.com/il/launch/t/womens-air-jordan-14-low-iconic-red1": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -21916,10 +22004,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/academy-mens-dri-fit-short-sleeve-football-top-N2sGGr": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/academy-mens-nike-dri-fit-football-shorts-I85WHzfX": {
    "first_seen": "2026-12-03T04:30:43Z",
    "http": {
@@ -22440,37 +22524,37 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/acg-lava-flow-ultralight-mens-therma-fit-adv-down-jacket-w6vahTKB": {
-   "first_seen": "2026-12-03T04:30:43Z",
+  "https://www.nike.com/il/t/acg-lava-flow-ultralight-mens-therma-fit-adv-1000-fill-goose-down-jacket-w6vahTKB": {
+   "first_seen": "2026-12-05T13:57:24Z",
    "http": {
     "redirect": null,
     "status": 200
    },
    "lastmod": null,
    "seo": {
-    "canonical": "https://www.nike.com/il/t/acg-lava-flow-ultralight-mens-therma-fit-adv-down-jacket-w6vahTKB",
-    "description": "Find the ACG Lava Flow Ultralight Men's Therma-FIT ADV Down Jacket at Nike.com. Shop online at Nike.com.",
+    "canonical": "https://www.nike.com/il/t/acg-lava-flow-ultralight-mens-therma-fit-adv-1000-fill-goose-down-jacket-w6vahTKB",
+    "description": "Find the ACG Lava Flow Ultralight Men's Therma-FIT ADV 1,000-Fill Goose Down Jacket at Nike.com. Shop online at Nike.com.",
     "h1": "ACG Lava Flow Ultralight",
-    "title": "ACG Lava Flow Ultralight Men's Therma-FIT ADV Down Jacket. Nike IL"
+    "title": "ACG Lava Flow Ultralight Men's Therma-FIT ADV 1,000-Fill Goose Down Jacket. Nike IL"
    },
-   "seo_checked": "2026-12-03T04:30:43Z",
-   "seo_hash": "a767a4a51d3d"
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "e972408d7e24"
   },
-  "https://www.nike.com/il/t/acg-lava-flow-ultralight-womens-therma-fit-adv-down-jacket-uYmwPHQQ": {
-   "first_seen": "2026-10-16T05:19:32Z",
+  "https://www.nike.com/il/t/acg-lava-flow-ultralight-womens-therma-fit-adv-1000-fill-goose-down-jacket-uYmwPHQQ": {
+   "first_seen": "2026-12-05T13:57:24Z",
    "http": {
     "redirect": null,
     "status": 200
    },
    "lastmod": null,
    "seo": {
-    "canonical": "https://www.nike.com/il/t/acg-lava-flow-ultralight-womens-therma-fit-adv-down-jacket-uYmwPHQQ",
-    "description": "Find the ACG Lava Flow Ultralight Women's Therma-FIT ADV Down Jacket at Nike.com. Shop online at Nike.com.",
+    "canonical": "https://www.nike.com/il/t/acg-lava-flow-ultralight-womens-therma-fit-adv-1000-fill-goose-down-jacket-uYmwPHQQ",
+    "description": "Find the ACG Lava Flow Ultralight Women's Therma-FIT ADV 1,000-Fill Goose Down Jacket at Nike.com. Shop online at Nike.com.",
     "h1": "ACG Lava Flow Ultralight",
-    "title": "ACG Lava Flow Ultralight Women's Therma-FIT ADV Down Jacket. Nike IL"
+    "title": "ACG Lava Flow Ultralight Women's Therma-FIT ADV 1,000-Fill Goose Down Jacket. Nike IL"
    },
-   "seo_checked": "2026-10-16T05:19:32Z",
-   "seo_hash": "1634b16cae68"
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "ebb0ed90b4bc"
   },
   "https://www.nike.com/il/t/acg-lava-flow-womens-therma-fit-adv-gilet-VRBIQ6c4": {
    "first_seen": "2026-10-15T05:19:12Z",
@@ -24848,6 +24932,22 @@
    "seo_checked": "2026-11-24T15:27:51Z",
    "seo_hash": "a5da9e60e0fe"
   },
+  "https://www.nike.com/il/t/air-max-95-se-older-kids-shoes-CvjpN4kp": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-max-95-se-older-kids-shoes-CvjpN4kp",
+    "description": "Find the Nike Air Max 95 SE Older Kids' Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Max 95 SE",
+    "title": "Nike Air Max 95 SE Older Kids' Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "cbab11a1a3e9"
+  },
   "https://www.nike.com/il/t/air-max-95-se-older-kids-shoes-bToxLC0c": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -25019,22 +25119,6 @@
    },
    "seo_checked": "2026-11-04T12:43:37Z",
    "seo_hash": "5d295aa4d18a"
-  },
-  "https://www.nike.com/il/t/air-max-moto-2k-younger-kids-shoes-Xhzb6aPs": {
-   "first_seen": "2026-12-04T05:41:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/air-max-moto-2k-younger-kids-shoes-Xhzb6aPs",
-    "description": "Find the Nike Air Max Moto 2K Younger Kids' Shoes at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Air Max Moto 2K",
-    "title": "Nike Air Max Moto 2K Younger Kids' Shoes. Nike IL"
-   },
-   "seo_checked": "2026-12-04T05:41:05Z",
-   "seo_hash": "9708f47ff201"
   },
   "https://www.nike.com/il/t/air-max-moto-2k-younger-kids-shoes-dWgdhTQg": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -25640,6 +25724,22 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/atwo-x-playa-society-aja-wilson-basketball-shoes-eDCnMfS3": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/atwo-x-playa-society-aja-wilson-basketball-shoes-eDCnMfS3",
+    "description": "Find the A'Two x Playa Society A'ja Wilson Basketball Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "A'Two x Playa Society",
+    "title": "A'Two x Playa Society A'ja Wilson Basketball Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "5282777d77d4"
+  },
   "https://www.nike.com/il/t/aura-backpack-24l-23w1dwjN": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -25952,10 +26052,6 @@
    "seo_checked": "2026-11-30T16:28:05Z",
    "seo_hash": "b95ed5656e47"
   },
-  "https://www.nike.com/il/t/boston-celtics-mens-nike-nba-t-shirt-4z6Pd6": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/boston-celtics-mens-sleeveless-t-shirt-tQLeg156": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -26097,10 +26193,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/boston-celtics-standard-issue-nike-mens-mesh-basketball-jersey-az3DjIBg": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/boston-celtics-statement-edition-mens-jordan-dri-fit-nba-swingman-basketball-shorts-qn0qmN": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -26363,22 +26455,6 @@
    },
    "seo_checked": "2026-12-01T23:22:43Z",
    "seo_hash": "433731abdbc9"
-  },
-  "https://www.nike.com/il/t/cade-cunningham-2024-25-statement-edition-jordan-mens-dri-fit-nba-swingman-jersey-wZxSGS": {
-   "first_seen": "2026-10-27T10:09:33Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/cade-cunningham-2024-25-statement-edition-jordan-mens-dri-fit-nba-swingman-jersey-wZxSGS",
-    "description": "Find the Cade Cunningham 2024/25 Statement Edition Jordan Men's Dri-FIT NBA Swingman Jersey at Nike.com. Shop online at Nike.com.",
-    "h1": "Cade Cunningham 2024/25 Statement Edition",
-    "title": "Cade Cunningham 2024/25 Statement Edition Jordan Men's Dri-FIT NBA Swingman Jersey. Nike IL"
-   },
-   "seo_checked": "2026-10-27T10:09:33Z",
-   "seo_hash": "f6f2fcd14447"
   },
   "https://www.nike.com/il/t/caitlin-1-cave-stone-basketball-shoes-hqxRRMvo": {
    "first_seen": "2026-11-03T12:33:32Z",
@@ -27032,10 +27108,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/chicago-bulls-association-edition-mens-nike-nba-swingman-shorts-VXQZft": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/chicago-bulls-club-mens-nike-nba-pullover-hoodie-q5obi9Zl": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -27055,10 +27127,6 @@
    },
    "seo_checked": "2026-10-20T05:19:59Z",
    "seo_hash": "46fe19e3b920"
-  },
-  "https://www.nike.com/il/t/chicago-bulls-icon-edition-mens-nike-nba-swingman-shorts-zj9gxC": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
   },
   "https://www.nike.com/il/t/chicago-bulls-icon-womens-nba-t-shirt-KUZSUhNY": {
    "first_seen": "2026-10-01T05:07:14Z",
@@ -27276,10 +27344,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/chicago-bulls-statement-edition-swingman-mens-jordan-dri-fit-nba-shorts-70kSN5Gq": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/city-knit-hood-sz9mTgqf": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -27316,9 +27380,21 @@
    "seo_checked": "2026-10-22T05:21:45Z",
    "seo_hash": "cb0ad0d5a9ac"
   },
-  "https://www.nike.com/il/t/cleveland-cavaliers-donovan-mitchell-2025-26-hardwood-classics-nike-dri-fit-nba-swingman-jersey-7pruNZ9q": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+  "https://www.nike.com/il/t/cleveland-cavaliers-donovan-mitchell-2025-26-hardwood-classics-nike-dri-fit-nba-swingman-jersey-mvKsIKz2": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/cleveland-cavaliers-donovan-mitchell-2025-26-hardwood-classics-nike-dri-fit-nba-swingman-jersey-mvKsIKz2",
+    "description": "Find the Cleveland Cavaliers Donovan Mitchell 2025/26 Hardwood Classics Nike Dri-FIT NBA Swingman Jersey at Nike.com. Shop online at Nike.com.",
+    "h1": "Cleveland Cavaliers Donovan Mitchell 2025/26 Hardwood Classics",
+    "title": "Cleveland Cavaliers Donovan Mitchell 2025/26 Hardwood Classics Nike Dri-FIT NBA Swingman Jersey. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "9839fab51abb"
   },
   "https://www.nike.com/il/t/club-fleece-older-kids-french-terry-joggers-gx7R2t": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -27756,15 +27832,7 @@
    "first_seen": "2026-10-22T05:21:45Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/dallas-mavericks-icon-edition-mens-nike-nba-swingman-shorts-rLC6QC": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/dallas-mavericks-mens-basketball-t-shirt-Yv90vS8e": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/dallas-mavericks-mens-nike-nba-swingman-shorts-X4RSHc": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -27788,15 +27856,7 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/denver-nuggets-statement-edition-mens-jordan-dri-fit-nba-swingman-jersey-tgbshb": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/departure-iii-shoe-tote-bag-PATZ7LYY": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/detroit-pistons-cade-cunningham-icon-edition-2022-23-mens-dri-fit-nba-swingman-jersey-K444NJ": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -27820,10 +27880,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/devin-booker-phoenix-suns-2023-24-association-edition-mens-nike-dri-fit-nba-swingman-jersey-xtsc6l": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/diamond-showcase-mtl-baseball-boots-Kv463CA0": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -27834,10 +27890,6 @@
   },
   "https://www.nike.com/il/t/dna-older-kids-12-5cm-approx-basketball-shorts-51X7MX": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/domantas-sabonis-sacramento-kings-mens-dri-fit-nba-jersey-GhJu4sNi": {
-   "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/downshifter-12-mens-road-running-shoes-srMC9V": {
@@ -28090,10 +28142,6 @@
   },
   "https://www.nike.com/il/t/england-2026-stadium-home-womens-nike-dri-fit-football-replica-shorts-vT1dr0OM": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/england-club-fleece-older-kids-boys-nike-fo-joggers-LcXIm2mx": {
-   "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/england-club-mens-nike-football-joggers-p7kYA2So": {
@@ -28691,22 +28739,6 @@
   "https://www.nike.com/il/t/fc-barcelona-2026-27-stadium-third-womens-nike-dri-fit-football-replica-shirt-5BT7Jm37": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/t/fc-barcelona-2026-27-stadium-third-younger-kids-nike-football-replica-3-piece-kit-3wNjJOch": {
-   "first_seen": "2026-11-19T14:03:32Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/fc-barcelona-2026-27-stadium-third-younger-kids-nike-football-replica-3-piece-kit-3wNjJOch",
-    "description": "Find the F.C. Barcelona 2026/27 Stadium Third Younger Kids' Nike Football Replica 3-Piece Kit at Nike.com. Shop online at Nike.com.",
-    "h1": "F.C. Barcelona 2026/27 Stadium Third",
-    "title": "F.C. Barcelona 2026/27 Stadium Third Younger Kids' Nike Football Replica 3-Piece Kit. Nike IL"
-   },
-   "seo_checked": "2026-11-19T14:03:32Z",
-   "seo_hash": "99fef904dd76"
   },
   "https://www.nike.com/il/t/fc-barcelona-2026-stadium-home-baby-toddler-nike-football-replica-3-piece-kit-fbuvqLLE": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -29744,10 +29776,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/golden-state-warriors-2024-25-swingman-icon-edition-mens-nike-dri-fit-nba-replica-shorts-MxL2Pf": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/golden-state-warriors-association-edition-mens-nike-dri-fit-nba-swingman-jersey-3wWkg7": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -29849,10 +29877,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/golden-state-warriors-standard-issue-nike-mens-fleece-basketball-shorts-ZaWO4meQ": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/golden-state-warriors-steph-curry-icon-edition-2022-23-nike-dri-fit-nba-swingman-jersey-Pdsngm": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -30068,26 +30092,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/houston-rockets-association-edition-mens-nike-dri-fit-nba-swingman-jersey-Yi3gknO9": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/houston-rockets-icon-edition-kevin-durant-mens-dri-fit-nba-swingman-jersey-fhjuDpOx": {
-   "first_seen": "2026-09-25T05:05:45Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/houston-rockets-icon-edition-kevin-durant-mens-dri-fit-nba-swingman-jersey-fhjuDpOx",
-    "description": "Find the Houston Rockets Icon Edition Kevin Durant Men's Dri-FIT NBA Swingman Jersey at Nike.com. Shop online at Nike.com.",
-    "h1": "Houston Rockets Icon Edition Kevin Durant",
-    "title": "Houston Rockets Icon Edition Kevin Durant Men's Dri-FIT NBA Swingman Jersey. Nike IL"
-   },
-   "seo_checked": "2026-09-25T05:05:45Z",
-   "seo_hash": "896757c805bc"
-  },
   "https://www.nike.com/il/t/hybrid-rn-mens-training-shoes-pxCEblh5": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -30128,29 +30132,21 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/indiana-pacers-association-edition-mens-nike-dri-fit-nba-swingman-jersey-fDSVPP": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/indiana-pacers-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-nP1ysa0y": {
-   "first_seen": "2026-11-18T13:36:41Z",
+  "https://www.nike.com/il/t/indiana-pacers-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-WStSJc": {
+   "first_seen": "2026-12-05T13:57:24Z",
    "http": {
     "redirect": null,
     "status": 200
    },
    "lastmod": null,
    "seo": {
-    "canonical": "https://www.nike.com/il/t/indiana-pacers-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-nP1ysa0y",
+    "canonical": "https://www.nike.com/il/t/indiana-pacers-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-WStSJc",
     "description": "Find the Indiana Pacers Hardwood Classics Men's Dri-FIT Basketball Swingman Jersey at Nike.com. Shop online at Nike.com.",
     "h1": "Indiana Pacers Hardwood Classics",
     "title": "Indiana Pacers Hardwood Classics Men's Dri-FIT Basketball Swingman Jersey. Nike IL"
    },
-   "seo_checked": "2026-11-18T13:36:41Z",
-   "seo_hash": "cc15e457cdb8"
-  },
-  "https://www.nike.com/il/t/indiana-pacers-tyrese-haliburton-icon-edition-2022-23-mens-dri-fit-nba-swingman-jersey-nnwc1s": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "b8cc232870e9"
   },
   "https://www.nike.com/il/t/indy-strappy-womens-light-support-sports-bra-q1IEFbwK": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -30572,22 +30568,6 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/ja-4-dark-mode-older-kids-basketball-shoes-dmITjRHh": {
-   "first_seen": "2026-10-27T10:09:33Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/ja-4-dark-mode-older-kids-basketball-shoes-dmITjRHh",
-    "description": "Find the Ja 4 'Dark Mode' Older Kids' Basketball Shoes at Nike.com. Shop online at Nike.com.",
-    "h1": "Ja 4 'Dark Mode'",
-    "title": "Ja 4 'Dark Mode' Older Kids' Basketball Shoes. Nike IL"
-   },
-   "seo_checked": "2026-10-27T10:09:33Z",
-   "seo_hash": "28d09c176f03"
-  },
   "https://www.nike.com/il/t/ja-4-heat-check-basketball-shoes-jSC1lzrr": {
    "first_seen": "2026-10-31T10:41:23Z",
    "http": {
@@ -30644,22 +30624,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/ja-mens-dri-fit-long-sleeve-basketball-top-Kqpuexnj": {
-   "first_seen": "2026-11-18T13:36:41Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/ja-mens-dri-fit-long-sleeve-basketball-top-Kqpuexnj",
-    "description": "Find the Ja Men's Dri-FIT Long-Sleeve Basketball Top at Nike.com. Shop online at Nike.com.",
-    "h1": "JA",
-    "title": "Ja Men's Dri-FIT Long-Sleeve Basketball Top. Nike IL"
-   },
-   "seo_checked": "2026-11-18T13:36:41Z",
-   "seo_hash": "f87b124dc7a0"
-  },
   "https://www.nike.com/il/t/ja-mens-fleece-cuffed-basketball-trousers-qJlDLU7M": {
    "first_seen": "2026-11-17T14:02:01Z",
    "http": {
@@ -30684,9 +30648,21 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/ja-morant-memphis-grizzlies-2022-23-association-edition-mens-nike-dri-fit-nba-swingman-jersey-WR1J2g": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+  "https://www.nike.com/il/t/ja-morant-memphis-grizzlies-2022-23-association-edition-mens-nike-dri-fit-nba-swingman-jersey-gVXOo6xK": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/ja-morant-memphis-grizzlies-2022-23-association-edition-mens-nike-dri-fit-nba-swingman-jersey-gVXOo6xK",
+    "description": "Find the Ja Morant Memphis Grizzlies 2022/23 Association Edition Men's Nike Dri-FIT NBA Swingman Jersey at Nike.com. Shop online at Nike.com.",
+    "h1": "Ja Morant Memphis Grizzlies 2022/23 Association Edition",
+    "title": "Ja Morant Memphis Grizzlies 2022/23 Association Edition Men's Nike Dri-FIT NBA Swingman Jersey. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "126ec8b1deb0"
   },
   "https://www.nike.com/il/t/ja-nike-club-mens-basketball-hoodie-7mMJLZvu": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -30715,22 +30691,6 @@
   "https://www.nike.com/il/t/jakob-mens-dri-fit-12-5cm-approx-brief-lined-running-shorts-jSpZtP": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/t/jalen-brunson-new-york-knicks-mens-dri-fit-nba-jersey-QDgGZxMM": {
-   "first_seen": "2026-11-30T16:28:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/jalen-brunson-new-york-knicks-mens-dri-fit-nba-jersey-QDgGZxMM",
-    "description": "Find the Jalen Brunson New York Knicks Men's Dri-FIT NBA Jersey at Nike.com. Shop online at Nike.com.",
-    "h1": "Jalen Brunson New York Knicks",
-    "title": "Jalen Brunson New York Knicks Men's Dri-FIT NBA Jersey. Nike IL"
-   },
-   "seo_checked": "2026-11-30T16:28:05Z",
-   "seo_hash": "93341a615dd4"
   },
   "https://www.nike.com/il/t/jayson-tatum-boston-celtics-2023-24-icon-edition-older-kids-nike-nba-swingman-jersey-OSHKvoDx": {
    "first_seen": "2026-11-27T14:34:53Z",
@@ -30967,22 +30927,6 @@
    },
    "seo_checked": "2026-11-04T12:43:37Z",
    "seo_hash": "803635b9152e"
-  },
-  "https://www.nike.com/il/t/jordan-6-retro-low-infant-toddler-shoes-OiTT6e8L": {
-   "first_seen": "2026-10-03T05:06:03Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/jordan-6-retro-low-infant-toddler-shoes-OiTT6e8L",
-    "description": "Find the Jordan 6 Retro Low Infant/Toddler Shoes at Nike.com. Shop online at Nike.com.",
-    "h1": "Jordan 6 Retro Low",
-    "title": "Jordan 6 Retro Low Infant/Toddler Shoes. Nike IL"
-   },
-   "seo_checked": "2026-10-03T05:06:03Z",
-   "seo_hash": "2a484709b152"
   },
   "https://www.nike.com/il/t/jordan-air-patrol-backpack-29l-DrWgXq": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -31240,6 +31184,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/jordan-brooklyn-mens-oversized-fleece-crew-neck-sweatshirt-5GhuKibE": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-brooklyn-mens-oversized-fleece-crew-neck-sweatshirt-5GhuKibE",
+    "description": "Find the Jordan Brooklyn Men's Oversized Fleece Crew-Neck Sweatshirt at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan Brooklyn",
+    "title": "Jordan Brooklyn Men's Oversized Fleece Crew-Neck Sweatshirt. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "8db3cb134ce7"
+  },
   "https://www.nike.com/il/t/jordan-brooklyn-mens-oversized-fleece-full-zip-UerblrBN": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -31307,10 +31267,6 @@
    },
    "seo_checked": "2026-10-21T05:20:43Z",
    "seo_hash": "d659642e9b72"
-  },
-  "https://www.nike.com/il/t/jordan-brooklyn-mens-realtree-hockey-jersey-pAHZJcHT": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
   },
   "https://www.nike.com/il/t/jordan-brooklyn-mens-realtree-jacket-JkJIegut": {
    "first_seen": "2026-10-01T05:07:14Z",
@@ -31944,10 +31900,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/jordan-flight-chicago-mens-realtree-jacket-Kv7M1sMl": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/jordan-flight-club-mens-baggy-shorts-FXgjN0xj": {
    "first_seen": "2026-10-22T05:21:45Z",
    "http": {
@@ -32103,10 +32055,6 @@
    },
    "seo_checked": "2026-10-30T11:08:02Z",
    "seo_hash": "faa52d66be4b"
-  },
-  "https://www.nike.com/il/t/jordan-flight-mens-long-sleeve-graphic-t-shirt-GNG12rqs": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
   },
   "https://www.nike.com/il/t/jordan-flight-mens-mid-layer-shirt-jacket-Va84s4MM": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -33508,10 +33456,6 @@
    "seo_checked": "2026-11-03T12:33:32Z",
    "seo_hash": "e52478df4f7d"
   },
-  "https://www.nike.com/il/t/kd19-basketball-shoes-RzbnS8tv": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/kd19-se-basketball-shoes-MXxqJUBh": {
    "first_seen": "2026-11-30T16:28:05Z",
    "http": {
@@ -33696,6 +33640,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/kobe-mambacurial-mens-aero-fit-football-shorts-lNEvOgds": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/kobe-mambacurial-mens-aero-fit-football-shorts-lNEvOgds",
+    "description": "Find the Kobe Mambacurial Men's Aero-FIT Football Shorts at Nike.com. Shop online at Nike.com.",
+    "h1": "Kobe Mambacurial",
+    "title": "Kobe Mambacurial Men's Aero-FIT Football Shorts. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "eb3bdf52e800"
+  },
   "https://www.nike.com/il/t/kobe-mambacurial-mens-basketball-t-shirt-xPxxctqR": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -33733,10 +33693,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/kobe-mens-mamba-woven-jacket-NG96k9ma": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/kobe-mens-nike-dri-fit-basketball-t-shirt-QexcWbFk": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
@@ -34084,10 +34040,6 @@
    "seo_checked": "2026-11-06T12:38:57Z",
    "seo_hash": "de44ca90a6df"
   },
-  "https://www.nike.com/il/t/los-angeles-lakers-icon-edition-mens-nike-nba-swingman-shorts-0FdZ1b": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/los-angeles-lakers-icon-womens-nba-t-shirt-awR8BjuE": {
    "first_seen": "2026-10-01T05:07:14Z",
    "http": {
@@ -34139,10 +34091,6 @@
    },
    "seo_checked": "2026-11-30T16:28:05Z",
    "seo_hash": "f2a6cbcbb243"
-  },
-  "https://www.nike.com/il/t/los-angeles-lakers-mens-nike-nba-swingman-shorts-5ckhqs": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
   },
   "https://www.nike.com/il/t/los-angeles-lakers-mens-sleeveless-t-shirt-AmI49LQk": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -34356,10 +34304,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/los-angeles-lakers-statement-edition-swingman-mens-jordan-dri-fit-nba-shorts-2J3Zxgrl": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/luka-5-basketball-shoes-diWgLfCX": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -34371,6 +34315,22 @@
   "https://www.nike.com/il/t/luka-77-basketball-shoes-vMmmFehp": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/luka-doncic-los-angeles-lakers-icon-edition-2022-23-nike-dri-fit-nba-swingman-jersey-h7dqgF": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/luka-doncic-los-angeles-lakers-icon-edition-2022-23-nike-dri-fit-nba-swingman-jersey-h7dqgF",
+    "description": "Find the Luka Dončić Los Angeles Lakers Icon Edition 2022/23 Nike Dri-FIT NBA Swingman Jersey at Nike.com. Shop online at Nike.com.",
+    "h1": "Luka Dončić Los Angeles Lakers Icon Edition 2022/23",
+    "title": "Luka Dončić Los Angeles Lakers Icon Edition 2022/23 Nike Dri-FIT NBA Swingman Jersey. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "f1ffd2e9bec6"
   },
   "https://www.nike.com/il/t/m-one-womens-dri-fit-slim-fit-short-sleeve-top-maternity-7ZM7nl": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -34452,10 +34412,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/memphis-grizzlies-ja-morant-icon-edition-2022-23-mens-dri-fit-nba-swingman-jersey-BB69Jc": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/memphis-grizzlies-mens-basketball-t-shirt-svJBQDi9": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -34472,20 +34428,12 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/memphis-grizzlies-standard-issue-mens-fleece-basketball-hoodie-WleFxtkL": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/memphis-grizzlies-standard-issue-mens-fleece-basketball-trousers-tp6vScbu": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/memphis-grizzlies-standard-issue-mens-nike-sleeveless-basketball-top-MgfAJFO2": {
    "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/memphis-grizzlies-statement-edition-mens-jordan-dri-fit-nba-swingman-jersey-Cjzx5m": {
-   "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/mens-23cm-approx-training-shorts-DpG8ceRN": {
@@ -34746,10 +34694,6 @@
   },
   "https://www.nike.com/il/t/mercurial-superfly-11-elite-firm-ground-low-top-football-boots-cD4LprIk": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/mercurial-superfly-11-elite-sam-kerr-firm-ground-low-top-football-boots-8zEEAZc0": {
-   "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/mercurial-superfly-11-elite-soft-ground-low-top-football-boots-GX86FTvZ": {
@@ -35132,23 +35076,7 @@
    "seo_checked": "2026-10-30T11:08:02Z",
    "seo_hash": "3f037c6cb074"
   },
-  "https://www.nike.com/il/t/milwaukee-bucks-association-edition-mens-nike-dri-fit-nba-swingman-jersey-Dj5fs0": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/milwaukee-bucks-icon-edition-mens-nike-dri-fit-nba-swingman-jersey-FBgrB1": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/milwaukee-bucks-icon-edition-mens-nike-nba-swingman-shorts-SZqPVC": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/milwaukee-bucks-mens-basketball-t-shirt-WX2EPDsz": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/milwaukee-bucks-mens-nike-nba-swingman-shorts-tgXXQM": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -35186,10 +35114,6 @@
   },
   "https://www.nike.com/il/t/milwaukee-bucks-standard-issue-nike-mens-mesh-basketball-jersey-wRQL5LZs": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/milwaukee-bucks-statement-edition-mens-jordan-dri-fit-nba-swingman-jersey-xt92ZK": {
-   "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/mind-001-mens-pre-game-mules-ymCNUrGp": {
@@ -35244,10 +35168,6 @@
    "seo_checked": "2026-11-22T12:59:02Z",
    "seo_hash": "7e5e963d9ee6"
   },
-  "https://www.nike.com/il/t/minnesota-timberwolves-icon-edition-mens-nike-dri-fit-nba-swingman-shorts-g2WVKp2t": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/minnesota-timberwolves-mens-nike-club-pullover-hoodie-UTYgaeMy": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -35275,22 +35195,6 @@
   "https://www.nike.com/il/t/minnesota-timberwolves-standard-issue-nike-mens-fleece-basketball-shorts-oLaYPdQr": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/t/minnesota-timberwolves-statement-edition-anthony-edwards-mens-nike-dri-fit-nba-swingman-jersey-aQL7ZHFf": {
-   "first_seen": "2026-12-04T05:41:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/minnesota-timberwolves-statement-edition-anthony-edwards-mens-nike-dri-fit-nba-swingman-jersey-aQL7ZHFf",
-    "description": "Find the Minnesota Timberwolves Statement Edition Anthony Edwards Men's Nike Dri-FIT NBA Swingman Jersey at Nike.com. Shop online at Nike.com.",
-    "h1": "Minnesota Timberwolves Statement Edition Anthony Edwards",
-    "title": "Minnesota Timberwolves Statement Edition Anthony Edwards Men's Nike Dri-FIT NBA Swingman Jersey. Nike IL"
-   },
-   "seo_checked": "2026-12-04T05:41:05Z",
-   "seo_hash": "7a8c3ac0cb02"
   },
   "https://www.nike.com/il/t/modern-plaque-womens-golf-belt-EoLzqG": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -35511,22 +35415,6 @@
   "https://www.nike.com/il/t/netherlands-x-patta-older-kids-short-sleeve-football-top-jACxWA4Y": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/t/new-york-knicks-2025-26-statement-edition-mens-nike-dri-fit-nba-swingman-jersey-9s1bVjFL": {
-   "first_seen": "2026-10-07T05:08:09Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/new-york-knicks-2025-26-statement-edition-mens-nike-dri-fit-nba-swingman-jersey-9s1bVjFL",
-    "description": "Find the New York Knicks 2025/26 Statement Edition Men's Nike Dri-FIT NBA Swingman Jersey at Nike.com. Shop online at Nike.com.",
-    "h1": "New York Knicks 2025/26 Statement Edition",
-    "title": "New York Knicks 2025/26 Statement Edition Men's Nike Dri-FIT NBA Swingman Jersey. Nike IL"
-   },
-   "seo_checked": "2026-10-07T05:08:09Z",
-   "seo_hash": "ef9197d29d35"
   },
   "https://www.nike.com/il/t/new-york-knicks-club-mens-nike-nba-pullover-hoodie-2GI6gjU1": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -36524,25 +36412,37 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/nikola-jokic-denver-nuggets-2024-25-icon-edition-older-kids-nike-nba-swingman-jersey-Fj3LJq": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/nikola-jokic-denver-nuggets-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-y9FpWR03": {
-   "first_seen": "2026-10-22T05:21:45Z",
+  "https://www.nike.com/il/t/nikola-jokic-denver-nuggets-2024-25-icon-edition-older-kids-nike-nba-swingman-jersey-AE3p1VJB": {
+   "first_seen": "2026-12-05T13:57:24Z",
    "http": {
     "redirect": null,
     "status": 200
    },
    "lastmod": null,
    "seo": {
-    "canonical": "https://www.nike.com/il/t/nikola-jokic-denver-nuggets-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-y9FpWR03",
+    "canonical": "https://www.nike.com/il/t/nikola-jokic-denver-nuggets-2024-25-icon-edition-older-kids-nike-nba-swingman-jersey-AE3p1VJB",
+    "description": "Find the Nikola Jokić Denver Nuggets 2024/25 Icon Edition Older Kids' Nike NBA Swingman Jersey at Nike.com. Shop online at Nike.com.",
+    "h1": "Nikola Jokić Denver Nuggets 2024/25 Icon Edition",
+    "title": "Nikola Jokić Denver Nuggets 2024/25 Icon Edition Older Kids' Nike NBA Swingman Jersey. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "3e5acf649bea"
+  },
+  "https://www.nike.com/il/t/nikola-jokic-denver-nuggets-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-YXICteAE": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/nikola-jokic-denver-nuggets-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-YXICteAE",
     "description": "Find the Nikola Jokić Denver Nuggets Hardwood Classics Men's Dri-FIT Basketball Swingman Jersey at Nike.com. Shop online at Nike.com.",
     "h1": "Nikola Jokić Denver Nuggets Hardwood Classics",
     "title": "Nikola Jokić Denver Nuggets Hardwood Classics Men's Dri-FIT Basketball Swingman Jersey. Nike IL"
    },
-   "seo_checked": "2026-10-22T05:21:45Z",
-   "seo_hash": "8e1b73aabe8b"
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "5eb9f02cb74c"
   },
   "https://www.nike.com/il/t/nocta-fleece-cs-hoodie-2-cgvH98": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -36668,16 +36568,8 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/oklahoma-city-thunder-shai-gilgeous-alexander-icon-edition-2022-23-mens-dri-fit-nba-swingman-jersey-xM6bnF": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/oklahoma-city-thunder-standard-issue-nike-mens-fleece-basketball-shorts-9hP2f9qe": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/oklahoma-city-thunder-statement-edition-jordan-dri-fit-nba-swingman-jersey-fJP7Xg": {
-   "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/older-kids-basketball-trousers-2LZnWlUq": {
@@ -37688,10 +37580,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/paris-saint-germain-strike-night-edition-older-kids-jordan-dri-fit-football-short-sleeve-knit-top-KWVwshNO": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/paris-saint-germain-strike-older-kids-nike-dri-fit-football-knit-drill-top-ZXZZDhPW": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -38352,10 +38240,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/phoenix-suns-icon-edition-nike-dri-fit-nba-swingman-jersey-4rJT5v": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/power-legend-womens-training-leggings-v2TE9ovG": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -38928,22 +38812,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/run-wool-running-crew-socks-1-pair-Isp6g8Iv": {
-   "first_seen": "2026-10-23T05:20:33Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/run-wool-running-crew-socks-1-pair-Isp6g8Iv",
-    "description": "Find the Nike Run Wool Running Crew Socks (1 Pair) at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Run Wool",
-    "title": "Nike Run Wool Running Crew Socks (1 Pair). Nike IL"
-   },
-   "seo_checked": "2026-10-23T05:20:33Z",
-   "seo_hash": "f1c83376af15"
-  },
   "https://www.nike.com/il/t/run-wool-running-micro-crew-socks-1-pair-rj5uph6H": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -39076,23 +38944,23 @@
    "seo_checked": "2026-10-14T05:19:22Z",
    "seo_hash": "95c8daa55b8f"
   },
-  "https://www.nike.com/il/t/san-antonio-spurs-2022-23-icon-edition-older-kids-boys-nba-swingman-jersey-2w43tC": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/san-antonio-spurs-association-edition-victor-wembanyama-mens-dri-fit-nba-swingman-jersey-ZCk2LV": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+  "https://www.nike.com/il/t/san-antonio-spurs-2022-23-icon-edition-older-kids-boys-nba-swingman-jersey-3I3YEqc5": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/san-antonio-spurs-2022-23-icon-edition-older-kids-boys-nba-swingman-jersey-3I3YEqc5",
+    "description": "Find the San Antonio Spurs 2022/23 Icon Edition Older Kids' (Boys') NBA Swingman Jersey at Nike.com. Shop online at Nike.com.",
+    "h1": "San Antonio Spurs 2022/23 Icon Edition",
+    "title": "San Antonio Spurs 2022/23 Icon Edition Older Kids' (Boys') NBA Swingman Jersey. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "be5207cc29c6"
   },
   "https://www.nike.com/il/t/san-antonio-spurs-essentials-mens-nike-nba-statement-t-shirt-whasYLMq": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/san-antonio-spurs-icon-edition-2022-23-victor-wembanyama-nike-dri-fit-nba-swingman-jersey-Wzc4LG": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/san-antonio-spurs-icon-edition-mens-nike-nba-swingman-shorts-gTNbSp": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -39177,10 +39045,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/sb-peak-skate-beanie-paD2oDlG": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/sb-ps8-skate-shoes-Dt8TODdn": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
@@ -39276,10 +39140,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/shox-tl-older-kids-shoes-LbcQ88p0": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/shox-z-calistra-velvet-womens-shoes-dJAmBTFB": {
    "first_seen": "2026-10-14T05:19:22Z",
    "http": {
@@ -39295,6 +39155,22 @@
    },
    "seo_checked": "2026-10-14T05:19:22Z",
    "seo_hash": "a315c1bcd5f7"
+  },
+  "https://www.nike.com/il/t/shox-z-calistra-womens-shoes-K6ZSwi2J": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/shox-z-calistra-womens-shoes-K6ZSwi2J",
+    "description": "Find the Nike Shox Z Calistra Women's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Shox Z Calistra",
+    "title": "Nike Shox Z Calistra Women's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "222f2f096f33"
   },
   "https://www.nike.com/il/t/shox-z-womens-shoes-G8T79s": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -39647,10 +39523,6 @@
    },
    "seo_checked": "2026-11-18T13:36:41Z",
    "seo_hash": "8ac61f2c4478"
-  },
-  "https://www.nike.com/il/t/sportswear-club-fleece-older-kids-hoodie-c19dq5h8": {
-   "first_seen": "2026-10-21T05:20:43Z",
-   "lastmod": null
   },
   "https://www.nike.com/il/t/sportswear-club-fleece-older-kids-loose-trousers-w9LOkCSj": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -40864,22 +40736,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/st-dynamite-alien-older-kids-basketball-shoes-9kvNJDDx": {
-   "first_seen": "2026-11-30T16:28:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/st-dynamite-alien-older-kids-basketball-shoes-9kvNJDDx",
-    "description": "Find the Nike S.T. Dynamite 'Alien' Older Kids' Basketball Shoes at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike S.T. Dynamite 'Alien'",
-    "title": "Nike S.T. Dynamite 'Alien' Older Kids' Basketball Shoes. Nike IL"
-   },
-   "seo_checked": "2026-11-30T16:28:05Z",
-   "seo_hash": "82248c7c9961"
-  },
   "https://www.nike.com/il/t/st-dynamite-older-kids-basketball-shoes-vlEbg45g": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -41081,26 +40937,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/stellar-ride-younger-kids-shoes-2bsOYych": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/steph-curry-golden-state-warriors-mens-dri-fit-nba-jersey-MeYrx9pU": {
-   "first_seen": "2026-11-30T16:28:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/steph-curry-golden-state-warriors-mens-dri-fit-nba-jersey-MeYrx9pU",
-    "description": "Find the Steph Curry Golden State Warriors Men's Dri-FIT NBA Jersey at Nike.com. Shop online at Nike.com.",
-    "h1": "Steph Curry Golden State Warriors",
-    "title": "Steph Curry Golden State Warriors Men's Dri-FIT NBA Jersey. Nike IL"
-   },
-   "seo_checked": "2026-11-30T16:28:05Z",
-   "seo_hash": "8caf3ab9b423"
-  },
-  "https://www.nike.com/il/t/stephen-curry-golden-state-warriors-2024-25-statement-edition-mens-jordan-dri-fit-nba-swingman-jersey-K8rVrM": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
@@ -42812,10 +42648,6 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/tottenham-hotspur-tech-fleece-windrunner-mens-nike-football-full-zip-hoodie-1ssJThHF": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/tottenham-hotspur-tech-mens-nike-football-woven-pants-Pls0O4mZ": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -43320,10 +43152,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/vapor-12-prm-womens-clay-court-tennis-shoes-PebSeN2l": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/vapor-12-qinwen-zheng-womens-clay-court-tennis-shoes-eVbmAFdz": {
    "first_seen": "2026-09-29T05:06:47Z",
    "http": {
@@ -43492,9 +43320,21 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/victor-wembanyama-san-antonio-spurs-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-3bGeMHpS": {
-   "first_seen": "2026-10-22T05:21:45Z",
-   "lastmod": null
+  "https://www.nike.com/il/t/victor-wembanyama-san-antonio-spurs-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-GV1V36AH": {
+   "first_seen": "2026-12-05T13:57:24Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/victor-wembanyama-san-antonio-spurs-hardwood-classics-mens-dri-fit-basketball-swingman-jersey-GV1V36AH",
+    "description": "Find the Victor Wembanyama San Antonio Spurs Hardwood Classics Men's Dri-FIT Basketball Swingman Jersey at Nike.com. Shop online at Nike.com.",
+    "h1": "Victor Wembanyama San Antonio Spurs Hardwood Classics",
+    "title": "Victor Wembanyama San Antonio Spurs Hardwood Classics Men's Dri-FIT Basketball Swingman Jersey. Nike IL"
+   },
+   "seo_checked": "2026-12-05T13:57:24Z",
+   "seo_hash": "4de7c8ef5638"
   },
   "https://www.nike.com/il/t/victori-one-mens-shower-slide-GtNTlj": {
    "first_seen": "2026-09-24T08:34:55Z",
