@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-05T13:57:24Z",
+  "last_run": "2026-12-06T14:07:08Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -12008,43 +12008,163 @@
   },
   "https://www.nike.com/il/a/how-to-breathe-properly-to-boost-performance": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-breathe-properly-to-boost-performance",
+    "description": "What it really means to take a deep breath and how it may help you run stronger and longer. Read more.",
+    "h1": "Use Your Breath to Boost Performance",
+    "title": "Proper Breathing Techniques to Boost Your Running Performance. Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "379b848961d6"
   },
   "https://www.nike.com/il/a/how-to-breathe-while-running": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-breathe-while-running",
+    "description": "Much like running itself, there’s a technique to breathing while running. If you find yourself breathless but are physically energised, it’s a sign you may need to adjust your breathing pattern.",
+    "h1": "How to Breathe Whilst Running",
+    "title": "How to Breathe While Running. Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "3db84c30302c"
   },
   "https://www.nike.com/il/a/how-to-build-a-team-mentality-coach-patrick-sang": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-build-a-team-mentality-coach-patrick-sang",
+    "description": "Some athletes get caught up in winning—even at the expense of being a good teammate. In this advice column, Patrick Sang, Eliud Kipchoge’s coach, helps a young swimmer work through that challenging dynamic. His guidance and personal anecdotes can help anyone whose me-first mentality is starting to a",
+    "h1": "Ask the Coach: \"How Do I Buy Into a Team Mindset?\"",
+    "title": "How to Build a Team Mentality, According to Coach Patrick Sang. Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "5200c90ec771"
   },
   "https://www.nike.com/il/a/how-to-build-confidence": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-build-confidence",
+    "description": "Can-do, confident attitudes don’t just happen. They’re built — with these expert-backed steps.",
+    "h1": "Chase Your Goals With More Confidence",
+    "title": "How To Build Confidence In Yourself . Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "9456f92a6bed"
   },
   "https://www.nike.com/il/a/how-to-build-lean-muscle": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-build-lean-muscle",
+    "description": "Learn the specific diet and exercise guidelines that you should follow if you want to change your body composition and tone up.",
+    "h1": "Trying to Build Lean Muscle? Follow This Advice",
+    "title": "How to Build Lean Muscle. Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "beacba7c9b00"
   },
   "https://www.nike.com/il/a/how-to-burn-belly-fat": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-burn-belly-fat",
+    "description": "Stubborn belly fat requires a diet and lifestyle adjustment to shift. Here’s what you need to do to burn belly fat for good.",
+    "h1": "How to Burn Belly Fat",
+    "title": "How to Burn Belly Fat. Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "41a298b758ab"
   },
   "https://www.nike.com/il/a/how-to-choose-sports-bra": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-choose-sports-bra",
+    "description": "Nike sports bras serve a wide range of athlete needs. Check out the top picks.",
+    "h1": "How to choose the right sports bra",
+    "title": "How to choose the right sports bra. Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "3a87874afb81"
   },
   "https://www.nike.com/il/a/how-to-choose-the-right-sports-bra-naqs": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-choose-the-right-sports-bra-naqs",
+    "description": "How do I choose the right sports bra for my size? And why is it important to invest in a good sports bra? Find the answers you're looking for right here.",
+    "h1": null,
+    "title": "How To Choose The Right Sports Bra | NAQs. Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "21bc1db203ce"
   },
   "https://www.nike.com/il/a/how-to-clean-air-force-1": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-clean-air-force-1",
+    "description": "Use these top cleaning tips to remove stains and keep Nike Air Force 1s looking like they’re fresh out of the box.",
+    "h1": "How to Clean Air Force 1s",
+    "title": "How to Clean Nike Air Force 1 Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "3c6b441737ee"
   },
   "https://www.nike.com/il/a/how-to-clean-flyknit-mesh": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-clean-flyknit-mesh",
+    "description": "Follow these simple tips to clean mesh or Nike Flyknit shoes.",
+    "h1": "How to Clean Mesh Shoes",
+    "title": "How to Clean Mesh Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_hash": "852c96621e13"
   },
   "https://www.nike.com/il/a/how-to-clean-football-gloves": {
    "first_seen": "2026-09-24T08:34:55Z",
