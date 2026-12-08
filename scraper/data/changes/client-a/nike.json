@@ -7,6 +7,57 @@
  "events": [
   {
    "asset_type": "product",
+   "date": "2026-12-08T16:08:47Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike 24.7 OuterCalm",
+    "title": "Nike 24.7 OuterCalm Men's Therma-FIT Down-Fill Gilet. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/24-7-outercalm-mens-therma-fit-down-fill-gilet-07se6B6n"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-08T16:08:47Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Brasilia",
+    "title": "Nike Brasilia Backpack (Extra Large, 30L). Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/brasilia-backpack-extra-large-30l-OMt4XIz2"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-08T16:08:47Z",
+   "keywords": [
+    "running"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Miler Aerolayer",
+    "title": "Nike Miler Aerolayer Men's Therma-FIT Running Jacket. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/miler-aerolayer-mens-therma-fit-running-jacket-TUJc2KUc"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-08T16:08:47Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike SB Zoom Janoski OG+",
+    "title": "Nike SB Zoom Janoski OG+ Skate Shoes. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/sb-zoom-janoski-og-skate-shoes-QMr8qp"
+  },
+  {
+   "asset_type": "product",
    "date": "2026-12-07T16:34:17Z",
    "lastmod": null,
    "page": {
@@ -53438,6 +53489,15 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "added": 4,
+    "keyword_hits": 1
+   },
+   "date": "2026-12-08T16:08:47Z",
+   "status": "ok",
+   "total_urls": 11146
+  },
   {
    "counts": {
     "added": 14,

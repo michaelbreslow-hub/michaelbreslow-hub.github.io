@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-07T16:34:17Z",
+  "last_run": "2026-12-08T16:08:47Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -12344,43 +12344,163 @@
   },
   "https://www.nike.com/il/a/how-to-clean-white-shoes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-clean-white-shoes",
+    "description": "There’s nothing quite like unboxing a brand-new pair of white shoes, but dirt and debris can quickly take away their lustre. Here’s how to get them looking fresh again.",
+    "h1": "How to Get Your White Shoes Looking Brand New",
+    "title": "How to Get Your White Shoes Looking Brand New. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "583f841c2826"
   },
   "https://www.nike.com/il/a/how-to-clean-yoga-mat": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-clean-yoga-mat",
+    "description": "Properly cleaning your yoga mat takes just a few minutes and requires only cleaning products you likely already have at home.",
+    "h1": "How to clean a yoga mat in 7 quick steps",
+    "title": "How to Clean a Yoga Mat in 7 Quick Steps. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "a13446915f5a"
   },
   "https://www.nike.com/il/a/how-to-control-your-reactivity-with-the-pause": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-control-your-reactivity-with-the-pause",
+    "description": "By taking a pause, you can create self-awareness and transform a negative reaction into a mindful one. Try these three expert-backed methods for developing this mature and helpful skill.",
+    "h1": "How to Deal With Your Short Fuse",
+    "title": "Use This Mental Trick to Help Control Your Reactivity. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "1fe6c6d6b597"
   },
   "https://www.nike.com/il/a/how-to-create-the-perfect-running-route": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-create-the-perfect-running-route",
+    "description": "Avoid burnout and challenge your muscles by switching up your running routes with these top tips from the experts at Nike.",
+    "h1": "Give Your Runs Some Muscle",
+    "title": "Create the Perfect Running Route. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "0f31491b085a"
   },
   "https://www.nike.com/il/a/how-to-deal-with-being-excluded-coach-courtney-banghart": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-deal-with-being-excluded-coach-courtney-banghart",
+    "description": "Being the only person of colour on a predominantly white team isn’t easy. In this advice column, Courtney Banghart, the head women’s basketball coach at the University of North Carolina at Chapel Hill, helps a young baseball player understand why being excluded by his team is negatively affecting th",
+    "h1": "Ask the Coach: \"How Do I Deal with My Team Shutting Me Out?\"",
+    "title": "How to Deal with Being Excluded, According to Coach Courtney Banghart. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "eac3d9368968"
   },
   "https://www.nike.com/il/a/how-to-deal-with-bullies-coach-gjert-ingebrigtsen": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-deal-with-bullies-coach-gjert-ingebrigtsen",
+    "description": "One mean player can affect the performance of an entire team. In this advice column, middle-distance running coach Gjert Ingebrigtsen from Norway uses personal stories from coaching his sons, Henrik, Filip and Jacob, to help a young football player learn how to hold a bully accountable. By putting d",
+    "h1": "Ask the Coach: \"How Can I Play With a Mean Teammate?\"",
+    "title": "How to Deal With Bullies, According to Coach Gjert Ingebrigtsen. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "fb2d2ca6e7dc"
   },
   "https://www.nike.com/il/a/how-to-deal-with-controlling-sports-parents-coach-patrick-sang": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-deal-with-controlling-sports-parents-coach-patrick-sang",
+    "description": "In this advice column, Patrick Sang, Eliud Kipchoge’s coach, helps a young runner understand why her overbearing parents are constantly pushing her to perform better. He also shares personal stories and actionable tips for how she can help her parents understand her process and goals.",
+    "h1": "Ask the Coach: \"How Can I Keep My Parents in Their Lane?\"",
+    "title": "How to Deal With Controlling Sports Parents, According to Coach Patrick Sang. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "ab8b7aea4657"
   },
   "https://www.nike.com/il/a/how-to-deal-with-imposter-syndrome-coach-courtney-banghart": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-deal-with-imposter-syndrome-coach-courtney-banghart",
+    "description": "In this advice column, Courtney Banghart, head women’s basketball coach at the University of North Carolina at Chapel Hill, helps a young athlete overcome her fear of failure, process her emotions around losing and start being proud of her performance, no matter the outcome.",
+    "h1": "Ask the Coach: \"How Do I Convince Myself I'm Good?\"",
+    "title": "How to Deal With Imposter Syndrome, According to Coach Courtney Banghart. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "6e74ea6b82d1"
   },
   "https://www.nike.com/il/a/how-to-deal-with-not-making-the-team-coach-courtney-banghart": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-deal-with-not-making-the-team-coach-courtney-banghart",
+    "description": "Getting cut from a sports team can be a huge blow to the ego. But according to coach Courtney Banghart, that doesn’t mean it’s time to give up, it’s time to get better. In this advice column, UNC’s head women’s basketball coach tells a young basketball player how to reevaluate his goals and stop com",
+    "h1": "Ask the Coach: \"I Didn't Make Varsity. Now What?\"",
+    "title": "How to Deal with Getting Cut from the Team, According to Coach Courtney Banghart. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "6a537265b54f"
   },
   "https://www.nike.com/il/a/how-to-deal-with-running-setbacks": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-deal-with-running-setbacks",
+    "description": "What to do if you can't go as far or fast as you planned. Get past your running frustrations with 5 simple tips from the experts.",
+    "h1": "How to Deal With Running Setbacks",
+    "title": "How to Deal With Running Setbacks. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "91f96754d62b"
   },
   "https://www.nike.com/il/a/how-to-do-a-plant-based-diet": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -22056,6 +22176,22 @@
    "seo_checked": "2026-09-29T05:06:47Z",
    "seo_hash": "93c10fd6ed83"
   },
+  "https://www.nike.com/il/t/24-7-outercalm-mens-therma-fit-down-fill-gilet-07se6B6n": {
+   "first_seen": "2026-12-08T16:08:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/24-7-outercalm-mens-therma-fit-down-fill-gilet-07se6B6n",
+    "description": "Find the Nike 24.7 OuterCalm Men's Therma-FIT Down-Fill Gilet at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike 24.7 OuterCalm",
+    "title": "Nike 24.7 OuterCalm Men's Therma-FIT Down-Fill Gilet. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "cc61733890e2"
+  },
   "https://www.nike.com/il/t/24-7-outercalm-womens-therma-fit-down-fill-jacket-c266oBvD": {
    "first_seen": "2026-11-26T14:38:22Z",
    "http": {
@@ -26479,6 +26615,22 @@
   "https://www.nike.com/il/t/brasilia-9-5-training-shoe-bag-11l-5Z3GWb": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/brasilia-backpack-extra-large-30l-OMt4XIz2": {
+   "first_seen": "2026-12-08T16:08:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/brasilia-backpack-extra-large-30l-OMt4XIz2",
+    "description": "Find the Nike Brasilia Backpack (Extra Large, 30L) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Brasilia",
+    "title": "Nike Brasilia Backpack (Extra Large, 30L). Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "71163c942962"
   },
   "https://www.nike.com/il/t/brasilia-backpack-medium-24l-0Ep9xfhG": {
    "first_seen": "2026-10-02T05:06:40Z",
@@ -35008,6 +35160,22 @@
    "seo_checked": "2026-11-06T12:38:57Z",
    "seo_hash": "7478a5b3ef71"
   },
+  "https://www.nike.com/il/t/miler-aerolayer-mens-therma-fit-running-jacket-TUJc2KUc": {
+   "first_seen": "2026-12-08T16:08:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/miler-aerolayer-mens-therma-fit-running-jacket-TUJc2KUc",
+    "description": "Find the Nike Miler Aerolayer Men's Therma-FIT Running Jacket at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Miler Aerolayer",
+    "title": "Nike Miler Aerolayer Men's Therma-FIT Running Jacket. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "85a6f1486de5"
+  },
   "https://www.nike.com/il/t/miler-kids-repel-uv-training-jacket-DIhfD7tQ": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -39267,6 +39435,22 @@
   "https://www.nike.com/il/t/sb-zoom-janoski-og-by-you-custom-skate-shoes-8YjpquNx": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/sb-zoom-janoski-og-skate-shoes-QMr8qp": {
+   "first_seen": "2026-12-08T16:08:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sb-zoom-janoski-og-skate-shoes-QMr8qp",
+    "description": "Find the Nike SB Zoom Janoski OG+ Skate Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike SB Zoom Janoski OG+",
+    "title": "Nike SB Zoom Janoski OG+ Skate Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-08T16:08:47Z",
+   "seo_hash": "1d53efe30f70"
   },
   "https://www.nike.com/il/t/sb-zoom-janoski-slip-by-you-custom-skate-shoes-1uFHXaSv": {
    "first_seen": "2026-09-24T08:34:55Z",
