@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-09T18:38:05Z",
+  "last_run": "2026-12-10T20:29:21Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -12664,43 +12664,163 @@
   },
   "https://www.nike.com/il/a/how-to-fold-shorts": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-fold-shorts",
+    "description": "Properly folding shorts helps save space in your closet, suitcase or drawer while keeping them wrinkle-free. Check out these simple tips on how to fold shorts.",
+    "h1": "3 Folding Hacks for Shorts To Save Space",
+    "title": "How To Fold Shorts To Save Space. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "e7359f3b83d1"
   },
   "https://www.nike.com/il/a/how-to-fuel-your-kids-the-healthy-way": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-fuel-your-kids-the-healthy-way",
+    "description": null,
+    "h1": "How to Fuel Your Kids the Healthy Way",
+    "title": ". Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "2d38992660ef"
   },
   "https://www.nike.com/il/a/how-to-get-armpit-smell-out-of-shirts": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-get-armpit-smell-out-of-shirts",
+    "description": "Follow these steps to get body odour out of clothes so they stay fresh.",
+    "h1": "How To Get Pesky Sweat Smells Out of Your Top Armpits",
+    "title": "How To Get That Pesky Armpit Smell Out of Shirts. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "52b0bfc6159b"
   },
   "https://www.nike.com/il/a/how-to-get-better-at-pull-ups": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-get-better-at-pull-ups",
+    "description": "Follow these trainer-approved tips to learn how to get better at pull-ups.",
+    "h1": "How to Start Doing Pull-ups, According to Experts",
+    "title": "How To Start Doing Pull-ups, According to Experts. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "51f793897d93"
   },
   "https://www.nike.com/il/a/how-to-get-better-at-running": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-get-better-at-running",
+    "description": "When you're tired of the view from that plateau you've been on, here's what to do.",
+    "h1": "How to Get Better at Running: 6 Coach-Approved Tips",
+    "title": "5 Coach-approved Tips To Get Better at Running (Yes, Really!). Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "b55bf02be7b4"
   },
   "https://www.nike.com/il/a/how-to-get-bigger-biceps": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-get-bigger-biceps",
+    "description": "Learn how to gain muscle in your biceps with targeted exercises, evidence-based programming and proper diet.",
+    "h1": "Here's How You Can Get Stronger Biceps",
+    "title": "How to Get Bigger Biceps. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "791c8e66ca1e"
   },
   "https://www.nike.com/il/a/how-to-get-girls-playing-and-keep-them-playing": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-get-girls-playing-and-keep-them-playing",
+    "description": "Experts say that girls do better physically, mentally, emotionally and socially when they get the chance to play. But today, girls are dropping out of sport at twice the rate of boys. As part of Nike's work with community partners and experts to reverse this drop-out trend, we created the Coaching G",
+    "h1": "How to get girls playing and keep them playing",
+    "title": "How to get girls playing and keep them playing. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "5938f6d4aa07"
   },
   "https://www.nike.com/il/a/how-to-get-kids-to-be-more-active": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-get-kids-to-be-more-active",
+    "description": "Thanks to gaming and schools reducing break times and PE lessons, screen time is dominating traditional playtime more than ever. No matter how old your kid is, here’s an age-appropriate plan to help them get off the couch and get more active.",
+    "h1": "Help Your Kid Fall in Love With Movement",
+    "title": "How to Get Your Kids to Be More Active, According To Experts. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "8cf7f29337ea"
   },
   "https://www.nike.com/il/a/how-to-get-stains-off-hats": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-get-stains-off-hats",
+    "description": "Your hat is going to get sweaty when you work out. Follow these tips to keep your lid clean and sweat-free.",
+    "h1": "Here's How to Get Sweat Stains Out of Your Hat",
+    "title": "Tips to Get Sweat Stains Out of Hats. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "c8c02847e9b4"
   },
   "https://www.nike.com/il/a/how-to-get-stains-off-shirts": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-get-stains-off-shirts",
+    "description": "Worked up a sweat? Learn how to get sweat stains out of shirts to extend the life of your workout clothes.",
+    "h1": "How to get sweat stains out of tops",
+    "title": "How to Get Sweat Stains Out of Shirts. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "404e78c19ead"
   },
   "https://www.nike.com/il/a/how-to-get-stains-out-white-shirts": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -22644,6 +22764,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/academy-winter-warrior-older-kids-therma-fit-football-drill-top-iyUIbtW8": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/academy-winter-warrior-older-kids-therma-fit-football-drill-top-iyUIbtW8",
+    "description": "Find the Nike Academy Winter Warrior Older Kids' Therma-FIT Football Drill Top at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Academy Winter Warrior",
+    "title": "Nike Academy Winter Warrior Older Kids' Therma-FIT Football Drill Top. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "40f5c647c477"
+  },
   "https://www.nike.com/il/t/academy-winter-warrior-older-kids-therma-fit-football-pants-8RS4A0Ht": {
    "first_seen": "2026-11-13T12:45:29Z",
    "http": {
@@ -25683,6 +25819,22 @@
   "https://www.nike.com/il/t/air-max-plus-check-womens-shoes-bMrDZu69": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/air-max-plus-glasglow-mens-shoes-vF7Ekmbu": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-max-plus-glasglow-mens-shoes-vF7Ekmbu",
+    "description": "Find the Nike Air Max Plus 'Glasglow' Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Max Plus 'Glasglow'",
+    "title": "Nike Air Max Plus 'Glasglow' Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "8609c9a76db9"
   },
   "https://www.nike.com/il/t/air-max-plus-mens-shoes-hz1mCd": {
    "first_seen": "2026-10-24T05:18:00Z",
@@ -28972,6 +29124,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/everyday-elevated-kobe-crew-socks-3-pairs-MzTcU2Lu": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/everyday-elevated-kobe-crew-socks-3-pairs-MzTcU2Lu",
+    "description": "Find the Nike Everyday Elevated 'Kobe' Crew Socks (3 Pairs) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Everyday Elevated 'Kobe'",
+    "title": "Nike Everyday Elevated 'Kobe' Crew Socks (3 Pairs). Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "4e12cec7bb7c"
+  },
   "https://www.nike.com/il/t/everyday-elevated-over-the-calf-socks-1-pair-S4tIfIGy": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -30472,6 +30640,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/gt-cut-4-basketball-shoes-qXXdmH2j": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/gt-cut-4-basketball-shoes-qXXdmH2j",
+    "description": "Find the Nike G.T. Cut 4 Basketball Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike G.T. Cut 4",
+    "title": "Nike G.T. Cut 4 Basketball Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "0f2786e36eb0"
+  },
   "https://www.nike.com/il/t/gt-cut-4-cade-cunningham-basketball-shoes-dQdFSLQM": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -30491,6 +30675,22 @@
    },
    "seo_checked": "2026-11-26T14:38:22Z",
    "seo_hash": "373eff5bd612"
+  },
+  "https://www.nike.com/il/t/gt-future-basketball-shoes-hzO1NP4Q": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/gt-future-basketball-shoes-hzO1NP4Q",
+    "description": "Find the Nike G.T. Future Basketball Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike G.T. Future",
+    "title": "Nike G.T. Future Basketball Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "966ac1ad7091"
   },
   "https://www.nike.com/il/t/gt-future-unseen-hours-basketball-shoes-Jur22wqG": {
    "first_seen": "2026-09-26T05:05:40Z",
@@ -32720,21 +32920,21 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/jordan-flight-mountainside-mens-puffer-jacket-Z5AgwudQ": {
-   "first_seen": "2026-11-17T14:02:01Z",
+  "https://www.nike.com/il/t/jordan-flight-mountainside-mens-reflective-design-puffer-jacket-Z5AgwudQ": {
+   "first_seen": "2026-12-10T20:29:21Z",
    "http": {
     "redirect": null,
     "status": 200
    },
    "lastmod": null,
    "seo": {
-    "canonical": "https://www.nike.com/il/t/jordan-flight-mountainside-mens-puffer-jacket-Z5AgwudQ",
-    "description": "Find the Jordan Flight Mountainside Men's Puffer Jacket at Nike.com. Shop online at Nike.com.",
+    "canonical": "https://www.nike.com/il/t/jordan-flight-mountainside-mens-reflective-design-puffer-jacket-Z5AgwudQ",
+    "description": "Find the Jordan Flight Mountainside Men's Reflective Design Puffer Jacket at Nike.com. Shop online at Nike.com.",
     "h1": "Jordan Flight Mountainside",
-    "title": "Jordan Flight Mountainside Men's Puffer Jacket. Nike IL"
+    "title": "Jordan Flight Mountainside Men's Reflective Design Puffer Jacket. Nike IL"
    },
-   "seo_checked": "2026-11-17T14:02:01Z",
-   "seo_hash": "dff513b251df"
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "6db5dc4e9424"
   },
   "https://www.nike.com/il/t/jordan-flight-mountainside-mens-reversible-vest-0SP4BLll": {
    "first_seen": "2026-10-08T05:08:28Z",
@@ -33844,6 +34044,22 @@
    "first_seen": "2026-10-22T05:21:45Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/jr-mercurial-superfly-11-club-older-kids-indoor-court-high-top-football-shoes-NoIsu2vm": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jr-mercurial-superfly-11-club-older-kids-indoor-court-high-top-football-shoes-NoIsu2vm",
+    "description": "Find the Nike Jr Mercurial Superfly 11 Club Older Kids' Indoor/Court High-Top Football Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Jr Mercurial Superfly 11 Club",
+    "title": "Nike Jr Mercurial Superfly 11 Club Older Kids' Indoor/Court High-Top Football Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "3bbebcc2eca2"
+  },
   "https://www.nike.com/il/t/jr-mercurial-superfly-11-club-older-kids-multi-ground-high-top-football-boots-xEnMU6hZ": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -33863,6 +34079,22 @@
   "https://www.nike.com/il/t/jr-mercurial-vapor-17-academy-older-kids-indoor-court-low-top-football-shoes-VDvg0lgp": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/jr-mercurial-vapor-17-academy-older-kids-multi-ground-low-top-football-boots-hddddy0I": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jr-mercurial-vapor-17-academy-older-kids-multi-ground-low-top-football-boots-hddddy0I",
+    "description": "Find the Nike Jr. Mercurial Vapor 17 Academy Older Kids' Multi-Ground Low-Top Football Boots at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Jr. Mercurial Vapor 17 Academy",
+    "title": "Nike Jr. Mercurial Vapor 17 Academy Older Kids' Multi-Ground Low-Top Football Boots. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "3786b43de627"
   },
   "https://www.nike.com/il/t/jr-mercurial-vapor-17-academy-older-kids-turf-low-top-football-shoes-IuI5YAZs": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -35607,6 +35839,22 @@
    },
    "seo_checked": "2026-10-28T10:56:07Z",
    "seo_hash": "dc9eaecc4b63"
+  },
+  "https://www.nike.com/il/t/miler-older-kids-boys-dri-fit-long-sleeve-top-jPUVAa9z": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/miler-older-kids-boys-dri-fit-long-sleeve-top-jPUVAa9z",
+    "description": "Find the Nike Miler Older Kids' (Boys') Dri-FIT Long-Sleeve Top at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Miler",
+    "title": "Nike Miler Older Kids' (Boys') Dri-FIT Long-Sleeve Top. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "9dc0bfcbead8"
   },
   "https://www.nike.com/il/t/miler-older-kids-boys-knit-running-trousers-z3lcudTI": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -37544,6 +37792,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/p-6000-older-kids-shoes-Xr3kV6CI": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/p-6000-older-kids-shoes-Xr3kV6CI",
+    "description": "Find the Nike P-6000 Older Kids' Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike P-6000",
+    "title": "Nike P-6000 Older Kids' Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "dd82bf703478"
+  },
   "https://www.nike.com/il/t/p-6000-older-kids-shoes-tsb7xmbg": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -38804,6 +39068,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/performance-cushioned-crew-kids-training-socks-6-pair-lLvr7G": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/performance-cushioned-crew-kids-training-socks-6-pair-lLvr7G",
+    "description": "Find the Nike Performance Cushioned Crew Kids' Training Socks (6 Pair) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Performance Cushioned Crew",
+    "title": "Nike Performance Cushioned Crew Kids' Training Socks (6 Pair). Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "c32e722bca84"
+  },
   "https://www.nike.com/il/t/phantom-6-high-academy-artificial-grass-football-boots-am0Z0sM2": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -39504,6 +39784,22 @@
    "seo_checked": "2026-10-23T05:20:33Z",
    "seo_hash": "128c094dfb33"
   },
+  "https://www.nike.com/il/t/sabrina-4-sonia-citron-basketball-shoes-bouJeR91": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sabrina-4-sonia-citron-basketball-shoes-bouJeR91",
+    "description": "Find the Sabrina 4 'Sonia Citron' Basketball Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Sabrina 4 'Sonia Citron'",
+    "title": "Sabrina 4 'Sonia Citron' Basketball Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "892d959c6723"
+  },
   "https://www.nike.com/il/t/sabrina-nike-dri-fit-basketball-t-shirt-XadQ30OD": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -40056,6 +40352,22 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/sportswear-chill-knit-womens-loose-v-neck-jumper-jbZ9VK49": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sportswear-chill-knit-womens-loose-v-neck-jumper-jbZ9VK49",
+    "description": "Find the Nike Sportswear Chill Knit Women's Loose V-Neck Jumper at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Sportswear Chill Knit",
+    "title": "Nike Sportswear Chill Knit Women's Loose V-Neck Jumper. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "d6c85f627980"
+  },
   "https://www.nike.com/il/t/sportswear-chill-knit-womens-mid-rise-shorts-T3k2egLl": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -40399,6 +40711,22 @@
   "https://www.nike.com/il/t/sportswear-legacy-mens-full-zip-hoodie-WyTAmpEd": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-long-sleeve-t-shirt-7jS55ERT": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sportswear-long-sleeve-t-shirt-7jS55ERT",
+    "description": "Find the Nike Sportswear Long-Sleeve T-Shirt at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Sportswear",
+    "title": "Nike Sportswear Long-Sleeve T-Shirt. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "e5b705b2c51d"
   },
   "https://www.nike.com/il/t/sportswear-mens-fleece-open-hem-pants-2oocW1DX": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -43036,6 +43364,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/therma-fit-adv-repel-aeroloft-mens-down-running-gilet-KfZBRt": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/therma-fit-adv-repel-aeroloft-mens-down-running-gilet-KfZBRt",
+    "description": "Find the Nike Therma-FIT ADV Repel AeroLoft Men's Down Running Gilet at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Therma-FIT ADV Repel AeroLoft",
+    "title": "Nike Therma-FIT ADV Repel AeroLoft Men's Down Running Gilet. Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "7eca9acfb650"
+  },
   "https://www.nike.com/il/t/therma-fit-fleece-training-beanie-syAgb10d": {
    "first_seen": "2026-11-26T14:38:22Z",
    "http": {
@@ -43979,6 +44323,22 @@
    },
    "seo_checked": "2026-10-03T05:06:03Z",
    "seo_hash": "9f0a201f49dd"
+  },
+  "https://www.nike.com/il/t/vaporfast-football-leg-sleeve-1-pair-XrhgCt0c": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/vaporfast-football-leg-sleeve-1-pair-XrhgCt0c",
+    "description": "Find the Nike VaporFast Football Leg Sleeve (1 Pair) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike VaporFast",
+    "title": "Nike VaporFast Football Leg Sleeve (1 Pair). Nike IL"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "a1018d05398e"
   },
   "https://www.nike.com/il/t/vaporfly-4-glam-mens-road-racing-shoes-ClbmqftI": {
    "first_seen": "2026-09-24T08:34:55Z",

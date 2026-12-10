@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-25T11:29:53Z",
-  "last_run": "2026-12-09T18:38:05Z",
+  "last_run": "2026-12-10T20:29:21Z",
   "pending_drop": null,
   "sitemaps_fetched": 4
  },
@@ -76,14 +76,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-09T12:00:03+00:00",
+   "lastmod": "2026-12-10T12:00:03+00:00",
    "seo": {
     "canonical": null,
     "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על חנות נעליים, צפו בקטלוג והזמינו בחנות אונליין.",
     "h1": null,
     "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
    },
-   "seo_checked": "2026-12-09T18:38:05Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "9aecbc3943db"
   },
   "https://www.newbalance.co.il/en/inst": {
@@ -1159,7 +1159,7 @@
     "h1": "1080",
     "title": "1080 - New Balance"
    },
-   "seo_checked": "2026-11-17T14:02:01Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "bb7dc2af5e17"
   },
   "https://www.newbalance.co.il/en/shop/Running/running-shopbystyle/running-shopbystyle-860": {
@@ -1175,7 +1175,7 @@
     "h1": "Fresh Foam x 860",
     "title": "Fresh Foam x 860 - New Balance"
    },
-   "seo_checked": "2026-11-17T14:02:01Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "6ea2d890884e"
   },
   "https://www.newbalance.co.il/en/shop/Running/running-shopbystyle/running-shopbystyle-880": {
@@ -1191,7 +1191,7 @@
     "h1": "Fresh Foam x 880",
     "title": "Fresh Foam x 880 - New Balance"
    },
-   "seo_checked": "2026-11-17T14:02:01Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "860c8335674f"
   },
   "https://www.newbalance.co.il/en/shop/Running/running-shopbystyle/running-shopbystyle-hierro%20%28%D7%A9%D7%98%D7%97%29": {
@@ -1207,7 +1207,7 @@
     "h1": "Fresh Foam x Hierro",
     "title": "Fresh Foam x Hierro - New Balance"
    },
-   "seo_checked": "2026-11-17T14:02:01Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "2daf597b6321"
   },
   "https://www.newbalance.co.il/en/shop/Running/running-shopbystyle/running-shopbystyle-more": {
@@ -1223,7 +1223,7 @@
     "h1": "Fresh Foam x More",
     "title": "Fresh Foam x More - New Balance"
    },
-   "seo_checked": "2026-11-17T14:02:01Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "29cf6b92739d"
   },
   "https://www.newbalance.co.il/en/shop/Running_Sale": {
@@ -1239,7 +1239,7 @@
     "h1": "Running Sale",
     "title": "Running Sale - New Balance"
    },
-   "seo_checked": "2026-11-17T14:02:01Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "5eb0461bdc47"
   },
   "https://www.newbalance.co.il/en/shop/Safety%20%26%20Worke%20Shoes": {
@@ -1271,7 +1271,7 @@
     "h1": "327",
     "title": "327 - New Balance"
    },
-   "seo_checked": "2026-11-18T13:36:41Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "db85eb86b4f7"
   },
   "https://www.newbalance.co.il/en/shop/Shoes_9060": {
@@ -1399,7 +1399,7 @@
     "h1": "Tennis shoes",
     "title": "Tennis shoes - New Balance"
    },
-   "seo_checked": "2026-11-18T13:36:41Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "28ae352220c0"
   },
   "https://www.newbalance.co.il/en/shop/Trail": {
@@ -1415,7 +1415,7 @@
     "h1": "Trail",
     "title": "Trail - New Balance"
    },
-   "seo_checked": "2026-11-18T13:36:41Z",
+   "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "761fad1fc2e2"
   },
   "https://www.newbalance.co.il/en/shop/Triple%20Black": {
@@ -2649,6 +2649,22 @@
    },
    "seo_checked": "2026-12-04T05:41:05Z",
    "seo_hash": "3d2ad5c0745d"
+  },
+  "https://www.newbalance.co.il/en/shop/new_shoes_clothing": {
+   "first_seen": "2026-12-10T20:29:21Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": "2026-12-10T09:06:04+00:00",
+   "seo": {
+    "canonical": "https://www.newbalance.co.il/en/shop/new_shoes_clothing",
+    "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על New Arrivals, צפו בקטלוג והזמינו בחנות אונליין.",
+    "h1": "New Arrivals",
+    "title": "New Arrivals - New Balance"
+   },
+   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_hash": "b029b0597c9c"
   },
   "https://www.newbalance.co.il/en/shop/online_only": {
    "first_seen": "2026-09-25T11:29:53Z",

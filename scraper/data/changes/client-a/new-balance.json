@@ -6,6 +6,30 @@
  },
  "events": [
   {
+   "asset_type": "category",
+   "date": "2026-12-10T20:29:21Z",
+   "lastmod": "2026-12-10T09:06:04+00:00",
+   "page": {
+    "h1": "New Arrivals",
+    "title": "New Arrivals - New Balance"
+   },
+   "section": "/shop",
+   "type": "added",
+   "url": "https://www.newbalance.co.il/en/shop/new_shoes_clothing"
+  },
+  {
+   "after": "2026-12-10T12:00:03+00:00",
+   "asset_type": "other",
+   "before": "2026-12-09T12:00:03+00:00",
+   "date": "2026-12-10T20:29:21Z",
+   "page": {
+    "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/home"
+  },
+  {
    "after": "2026-12-09T12:00:03+00:00",
    "asset_type": "other",
    "before": "2026-12-08T12:00:04+00:00",
@@ -3872,6 +3896,15 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "added": 1,
+    "updated": 1
+   },
+   "date": "2026-12-10T20:29:21Z",
+   "status": "ok",
+   "total_urls": 233
+  },
   {
    "counts": {
     "updated": 1

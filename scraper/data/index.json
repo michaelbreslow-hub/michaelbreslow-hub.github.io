@@ -19,11 +19,11 @@
       "/size-fit"
      ],
      "excluded_urls": 2571,
-     "last_checked": "2026-12-09T18:38:05Z",
+     "last_checked": "2026-12-10T20:29:21Z",
      "last_counts": {
-      "added": 25,
-      "keyword_hits": 12,
-      "removed": 23
+      "added": 16,
+      "keyword_hits": 6,
+      "removed": 1
      },
      "name": "Nike",
      "notes": [],
@@ -31,7 +31,7 @@
      "sitemaps_fetched": 13,
      "slug": "nike",
      "status": "ok",
-     "total_urls": 11148
+     "total_urls": 11163
     },
     {
      "asset_types": {},
@@ -43,8 +43,9 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-09T18:38:05Z",
+     "last_checked": "2026-12-10T20:29:21Z",
      "last_counts": {
+      "added": 1,
       "updated": 1
      },
      "name": "New Balance",
@@ -53,7 +54,7 @@
      "sitemaps_fetched": 4,
      "slug": "new-balance",
      "status": "ok",
-     "total_urls": 232
+     "total_urls": 233
     },
     {
      "asset_types": {},
@@ -65,7 +66,7 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-09T18:38:05Z",
+     "last_checked": "2026-12-10T20:29:21Z",
      "last_counts": {},
      "name": "Asics",
      "notes": [
@@ -87,12 +88,10 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-09T18:38:05Z",
+     "last_checked": "2026-12-10T20:29:21Z",
      "last_counts": {
-      "added": 11,
-      "keyword_hits": 165,
-      "removed": 3,
-      "updated": 1916
+      "keyword_hits": 163,
+      "updated": 1913
      },
      "name": "Reebok",
      "notes": [],
@@ -112,11 +111,11 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-09T18:38:05Z",
+     "last_checked": "2026-12-10T20:29:21Z",
      "last_counts": {
-      "added": 65,
-      "removed": 52,
-      "updated": 42
+      "added": 29,
+      "removed": 32,
+      "updated": 39
      },
      "name": "Skechers",
      "notes": [],
@@ -124,7 +123,7 @@
      "sitemaps_fetched": 9,
      "slug": "skechers",
      "status": "ok",
-     "total_urls": 5664
+     "total_urls": 5661
     }
    ],
    "id": "client-a",
@@ -138,6 +137,6 @@
    "name": "Client A"
   }
  ],
- "generated_at": "2026-12-09T18:38:05Z",
+ "generated_at": "2026-12-10T20:29:21Z",
  "repo": "michaelbreslow-hub/michaelbreslow-hub.github.io"
 }
