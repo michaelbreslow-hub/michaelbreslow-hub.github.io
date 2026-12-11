@@ -7,6 +7,149 @@
  "events": [
   {
    "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Inter Milan",
+    "title": "Inter Milan Men's Nike Football Synthetic-Fill Jacket. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/inter-milan-mens-nike-football-synthetic-fill-jacket-V0SrXXt7"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "lastmod": null,
+   "page": {
+    "title": "Garment Study: Gyakusou with Arnaud Lajoie [organiclab.zip]. Nike SNKRS"
+   },
+   "section": "/launch",
+   "type": "added",
+   "url": "https://www.nike.com/il/launch/t/garment-study-gyakusou-with-arnaud-lajoie-organiclabzip-pt1"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike 24.7 ImpossiblySoft Light",
+    "title": "Nike 24.7 ImpossiblySoft Light Men's Dri-FIT Long-Sleeved Top. Nike IL"
+   },
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/24-7-impossiblysoft-light-mens-dri-fit-long-sleeved-top-dbieEchO"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike ACG Fly",
+    "title": "Nike ACG Fly Unstructured Cap. Nike IL"
+   },
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/acg-fly-unstructured-cap-bbOsKOZk"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "lastmod": null,
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/acg-misery-ridge-storm-fit-adv-gore-tex-jacket-MzPw7x"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Brasilia",
+    "title": "Nike Brasilia Backpack (Extra Large, 30L). Nike IL"
+   },
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/brasilia-backpack-extra-large-30l-OMt4XIz2"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "lastmod": null,
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/fc-barcelona-strike-away-older-kids-kobe-dri-fit-football-knit-trousers-yMyR8UjP"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "keywords": [
+    "jordan"
+   ],
+   "lastmod": null,
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/jordan-1-low-se-little-kids-shoes-bwXlarkj"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "keywords": [
+    "jordan"
+   ],
+   "lastmod": null,
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/jordan-flight-mens-t-shirt-CM9z7r2C"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "keywords": [
+    "basketball"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "Kobe",
+    "title": "Kobe Men's Pullover Basketball Hoodie. Nike IL"
+   },
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/kobe-mens-pullover-basketball-hoodie-3Mni7qXT"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "keywords": [
+    "running"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Miler Aerolayer",
+    "title": "Nike Miler Aerolayer Men's Therma-FIT Running Jacket. Nike IL"
+   },
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/miler-aerolayer-mens-therma-fit-running-jacket-TUJc2KUc"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "lastmod": null,
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/paris-saint-germain-tech-fleece-mens-nike-football-pants-v0DVrTbh"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-11T21:38:13Z",
+   "lastmod": null,
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/tottenham-hotspur-tech-mens-nike-football-woven-pants-Pls0O4mZ"
+  },
+  {
+   "asset_type": "product",
    "date": "2026-12-10T20:29:21Z",
    "lastmod": null,
    "page": {
@@ -54266,6 +54409,16 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "added": 2,
+    "keyword_hits": 4,
+    "removed": 11
+   },
+   "date": "2026-12-11T21:38:13Z",
+   "status": "ok",
+   "total_urls": 11154
+  },
   {
    "counts": {
     "added": 16,

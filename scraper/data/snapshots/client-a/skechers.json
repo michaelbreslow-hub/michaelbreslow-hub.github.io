@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-25T11:29:53Z",
-  "last_run": "2026-12-10T20:29:21Z",
+  "last_run": "2026-12-11T21:38:13Z",
   "pending_drop": null,
   "sitemaps_fetched": 9
  },
@@ -12,7 +12,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T17:19:23+00:00",
+   "lastmod": "2026-12-11T17:18:06+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/",
     "description": "Shop Skechers, The Comfort Technology Company®, for the Hands Free Slip-ins, work shoes, and boots for the whole family. Join Skechers Plus for 20% off and free shipping on any order.",
@@ -1052,7 +1052,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:43+00:00",
+   "lastmod": "2026-12-11T14:16:43+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/3-pack-womens-ankle-lettuce-socks/Z601826_LTGY.html",
     "description": "Free Shipping with our free loyalty program. Add a cute twist to your look with the essential Skechers 3 Pack Women's Ankle Lettuce Socks. These socks feature an ankle length with a small ruffled trim that peeks perfectly above your shoes.",
@@ -1285,6 +1285,38 @@
    },
    "seo_checked": "2026-11-30T16:28:05Z",
    "seo_hash": "25cbd666725c"
+  },
+  "https://www.skechers.com/3-pack-womens-slouch-socks/Z601249.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/3-pack-womens-slouch-socks/Z601249_WHT.html",
+    "description": "Free Shipping with our free loyalty program. Pair comfort and on-trend style together wearing Skechers 3 Pack Women's Slouch Socks. These white mid-calf socks feature fixed slouching, arch support, and a cushioned footbed.",
+    "h1": "3 Pack Women's Slouch Socks",
+    "title": "3 Pack Women's Slouch Socks"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "a48b8f94afcd"
+  },
+  "https://www.skechers.com/3-pack-womens-slouch-socks/Z601249_WHT.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/3-pack-womens-slouch-socks/Z601249_WHT.html",
+    "description": "Free Shipping with our free loyalty program. Pair comfort and on-trend style together wearing Skechers 3 Pack Women's Slouch Socks. These white mid-calf socks feature fixed slouching, arch support, and a cushioned footbed.",
+    "h1": "3 Pack Women's Slouch Socks",
+    "title": "3 Pack Women's Slouch Socks"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "a48b8f94afcd"
   },
   "https://www.skechers.com/30w-usb-c-car-charging-kit/ZK7046.html": {
    "first_seen": "2026-09-25T11:29:53Z",
@@ -1772,7 +1804,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:34+00:00",
+   "lastmod": "2026-12-11T14:16:34+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/6-pack-low-cut-non-terry-socks/Z112222_BLK.html",
     "description": "Free Shipping with our free loyalty program. Grow his options for style and comfort with the Skechers Accessories 6 Pack of Boys' Non Terry Low Cut Walking Socks. Soft poly blend fabric in a low ankle height athletic sporty comfort walking sock with comfort stretch and heathered design.",
@@ -2092,7 +2124,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:32+00:00",
+   "lastmod": "2026-12-11T14:16:32+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/6-pack-womens-low-cut-sport-stripe-socks/Z108498_PRBK.html",
     "description": "Free Shipping with our free loyalty program. Add a touch of fun to your everyday basics with the Skechers 6 Pack Women's Low Cut Sport Stripe Socks. This casual ankle sock is made from a stretchy poly-blend fabric and features a super soft feel, mesh ventilation, arch support, and Skechers&reg; logo",
@@ -2268,14 +2300,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:02+00:00",
+   "lastmod": "2026-12-11T14:15:58+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/ace-performance-tank/TT118_GYLM.html",
     "description": "Free Shipping with our free loyalty program. Stay motivated in court-ready comfort wearing Skechers Performance&#153; Ace Performance Tank. This athletic style is made from our stretchy, moisture-wicking GO SCULPT&#153; fabric and features a scoop-neck front, a built-in shelf bra with removable cups",
     "h1": "Ace Performance Tank",
     "title": "Ace Performance Tank"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "f96e90e86147"
   },
   "https://www.skechers.com/ace-performance-tank/TT118_BLGD.html": {
@@ -2396,7 +2428,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-11-24T02:04:47+00:00",
+   "lastmod": "2026-12-10T22:40:33+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/aero-running/aero-running-styles",
     "description": "Free Shipping & more with Skechers Plus, our free loyalty program. Comfortable & innovative footwear for men, women, & kids. From casual to performance or school to work, Skechers has you covered.",
@@ -2405,6 +2437,54 @@
    },
    "seo_checked": "2026-10-04T10:58:27Z",
    "seo_hash": "fcc84ac154f8"
+  },
+  "https://www.skechers.com/aero-running/aero-running-styles/burst": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": "2026-12-10T22:31:13+00:00",
+   "seo": {
+    "canonical": "https://www.skechers.com/aero-running/aero-running-styles/burst",
+    "description": "Experience plush cushioning with Skechers Aero Burst running shoes, featuring HYPER BURST ICE™ foam for daily miles, long runs and recovery days.",
+    "h1": "Aero Burst Running Shoes",
+    "title": "Aero Burst Running Shoes | SKECHERS"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "1a92a1788a02"
+  },
+  "https://www.skechers.com/aero-running/aero-running-styles/razor": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": "2026-12-10T22:40:25+00:00",
+   "seo": {
+    "canonical": "https://www.skechers.com/aero-running/aero-running-styles/razor",
+    "description": "Pick up the pace in Skechers Aero Razor running shoes with responsive HYPER BURST PRO™ foam and a nylon H-Wing for intervals and tempo runs.",
+    "h1": "Aero Razor Running Shoes",
+    "title": "Aero Razor Running Shoes | SKECHERS"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "f924b0580616"
+  },
+  "https://www.skechers.com/aero-running/aero-running-styles/spark": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": "2026-12-10T22:40:33+00:00",
+   "seo": {
+    "canonical": "https://www.skechers.com/aero-running/aero-running-styles/spark",
+    "description": "Run daily miles in Skechers Aero Spark with HYPER BURST ICE™ cushioning and a carbon-infused H-Wing for a balanced ride on short and long runs.",
+    "h1": "Aero Spark Running Shoes",
+    "title": "Aero Spark Running Shoes | SKECHERS"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "2a919a7004a8"
   },
   "https://www.skechers.com/after-burn---memory-fit/50125.html": {
    "first_seen": "2026-09-25T11:29:53Z",
@@ -6246,22 +6326,6 @@
    "seo_checked": "2026-10-31T10:41:23Z",
    "seo_hash": "fed6e71f8aba"
   },
-  "https://www.skechers.com/bobs-b-cute-2.0/114150_WTGD.html": {
-   "first_seen": "2026-10-19T05:23:12Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.skechers.com/bobs-b-cute-2.0/114150_WTGD.html",
-    "description": "Free Shipping with our free loyalty program. Easy-wearing classic style and comfort combine in BOBS&reg; from Skechers&reg; B Cute 2.0. This casual vegan design features a cotton canvas upper with frayed edge details, tied-off decorative laces, and a cushioned Skechers Memory Foam&#153; insole. BOBS",
-    "h1": "BOBS B Cute 2.0",
-    "title": "BOBS B Cute 2.0"
-   },
-   "seo_checked": "2026-10-31T10:41:23Z",
-   "seo_hash": "74ec9d07e576"
-  },
   "https://www.skechers.com/bobs-b-cute/33492.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "http": {
@@ -6694,22 +6758,6 @@
    "seo_checked": "2026-11-02T12:59:39Z",
    "seo_hash": "153f6e6c800b"
   },
-  "https://www.skechers.com/bobs-cozy-kiss---knit-kitty/113669.html": {
-   "first_seen": "2026-12-09T18:38:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.skechers.com/bobs-cozy-kiss---knit-kitty/113669_GYMT.html",
-    "description": "Free Shipping with our free loyalty program. Enjoy purrfect style and comfort wearing BOBS&reg; from Skechers&reg; Cozy Kiss - Knit Kitty. This indoor/outdoor comfort slipper features a microfiber fabric upper with an allover 'Sweater Weather' print, faux-fur trim and lining, and a cushioned Skecher",
-    "h1": "BOBS Cozy Kiss - Knit Kitty",
-    "title": "BOBS Cozy Kiss - Knit Kitty"
-   },
-   "seo_checked": "2026-12-09T18:38:05Z",
-   "seo_hash": "9b18972eedda"
-  },
   "https://www.skechers.com/bobs-cozy-kiss---ruff-rider/113568.html": {
    "first_seen": "2026-10-10T05:07:09Z",
    "http": {
@@ -7045,22 +7093,6 @@
    },
    "seo_checked": "2026-11-05T12:52:43Z",
    "seo_hash": "86c6891ecc30"
-  },
-  "https://www.skechers.com/bobs-flexpadrille-lo---sunset-step/114055_NAT.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.skechers.com/bobs-flexpadrille-lo---sunset-step/114055_NAT.html",
-    "description": "Free Shipping with our free loyalty program. Invest in stylish comfort that gives back with BOBS&reg; from Skechers&reg; Flexpadrille LO - Sunset Step. This vegan espadrille flat features a sparkly woven upper with an allover geometric pattern, twin gore panels, and a cushioned Skechers Memory Foam&",
-    "h1": "BOBS Flexpadrille LO - Sunset Step",
-    "title": "BOBS Flexpadrille LO - Sunset Step"
-   },
-   "seo_checked": "2026-11-05T12:52:43Z",
-   "seo_hash": "c979cdcf7645"
   },
   "https://www.skechers.com/bobs-flexpadrille-lo---too-sleek/114037.html": {
    "first_seen": "2026-09-25T11:29:53Z",
@@ -7532,14 +7564,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T13:33:09+00:00",
+   "lastmod": "2026-12-11T13:32:34+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/bobs-sport-diego/117685_WHT.html",
     "description": "Free Shipping with our free loyalty program. Make a difference in sporty style and comfort with Skechers BOBS Sport&#153; Diego. This casual lace-up design features a mesh upper with synthetic leather overlays and a cushioned Skechers Memory Foam&#153; insole. BOBS&reg; from Skechers&reg; is committ",
     "h1": "BOBS Sport Diego",
     "title": "BOBS Sport Diego"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "a995bc3bb89a"
   },
   "https://www.skechers.com/bobs-sport-diego/117685_BBK.html": {
@@ -8277,22 +8309,6 @@
    },
    "seo_checked": "2026-11-14T11:53:15Z",
    "seo_hash": "3a591a4fcaee"
-  },
-  "https://www.skechers.com/britto-jogger/PT417BR.html": {
-   "first_seen": "2026-12-10T20:29:21Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.skechers.com/britto-jogger/PT417BR_NPW.html",
-    "description": "Free Shipping with our free loyalty program. Celebrate the Happy Art Movement in this vibrant new collaboration with internationally renowned artist Romero Britto! Transforming Skechers into his personal canvas, Britto seamlessly infuses his signature bold patterns and vivid imagery with our iconic ",
-    "h1": "Britto: Jogger",
-    "title": "Britto: Jogger"
-   },
-   "seo_checked": "2026-12-10T20:29:21Z",
-   "seo_hash": "e16ca3b97bdc"
   },
   "https://www.skechers.com/britto-keepsakes-cozy---britto-flowers/190048.html": {
    "first_seen": "2026-10-29T11:13:45Z",
@@ -9060,7 +9076,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:20:25+00:00",
+   "lastmod": "2026-12-11T14:15:22+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/cinch-bag/SKSP7635_LTBL.html",
     "description": "Free Shipping with our free loyalty program. Head out with room for all the essentials with Skechers Cinch Bag. This smooth polyester backpack features a 4-string cinch top, a zippered stash pocket at the side, and Skechers Sport&reg; logo details.",
@@ -9700,7 +9716,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-11-16T20:18:44+00:00",
+   "lastmod": "2026-12-10T19:42:06+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/clothing/mens",
     "description": "Shop for men's apparel & accessories at Skechers. Sign up today for our Elite Program for free shipping and more savings.",
@@ -10128,15 +10144,51 @@
   },
   "https://www.skechers.com/collaborations": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": "2026-06-25T22:22:42+00:00"
+   "http": {
+    "redirect": "https://www.skechers.com/",
+    "status": 200
+   },
+   "lastmod": "2026-06-25T22:22:42+00:00",
+   "seo": {
+    "canonical": "https://www.skechers.com/",
+    "description": "Shop Skechers, The Comfort Technology Company®, for the Hands Free Slip-ins, work shoes, and boots for the whole family. Join Skechers Plus for 20% off and free shipping on any order.",
+    "h1": null,
+    "title": "SKECHERS | The Comfort Technology Company"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "1d7df98fc295"
   },
   "https://www.skechers.com/collaborations/ashley-park": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": "2023-07-12T21:01:09+00:00"
+   "http": {
+    "redirect": "https://www.skechers.com/technologies/collections/unos?prefn1=gender&prefv1=W",
+    "status": 200
+   },
+   "lastmod": "2023-07-12T21:01:09+00:00",
+   "seo": {
+    "canonical": "https://www.skechers.com/technologies/collections/unos",
+    "description": "Featuring our innovative comfort technologies, this fashion style is the perfect complement to any wardrobe.",
+    "h1": "The UNO",
+    "title": "UNO's | SKECHERS"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "84441adf1fd7"
   },
   "https://www.skechers.com/collaborations/ashley-park/ashley-park-collection": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": "2023-07-12T23:22:12+00:00"
+   "http": {
+    "redirect": "https://www.skechers.com/technologies/collections/unos?prefn1=gender&prefv1=W",
+    "status": 200
+   },
+   "lastmod": "2023-07-12T23:22:12+00:00",
+   "seo": {
+    "canonical": "https://www.skechers.com/technologies/collections/unos",
+    "description": "Featuring our innovative comfort technologies, this fashion style is the perfect complement to any wardrobe.",
+    "h1": "The UNO",
+    "title": "UNO's | SKECHERS"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "84441adf1fd7"
   },
   "https://www.skechers.com/collaborations/dia-de-muertos": {
    "first_seen": "2026-09-25T11:29:53Z",
@@ -10256,14 +10308,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:46+00:00",
+   "lastmod": "2026-12-11T14:16:46+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/collegiate-baseball-hat/ZBB56_PBL.html",
     "description": "Free Shipping with our free loyalty program. Add the perfect finishing touch to your everyday looks with Skechers Collegiate Baseball Hat. This two-tone paneled cap features the Skechers&reg; logo and 'Los Angeles' at the center front in collegiate style lettering.",
     "h1": "Collegiate Baseball Hat",
     "title": "Collegiate Baseball Hat"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "3462bd9769f1"
   },
   "https://www.skechers.com/collegiate-baseball-hat/ZBB56_PBL.html": {
@@ -10600,14 +10652,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:18:57+00:00",
+   "lastmod": "2026-12-11T14:13:53+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/cozy-luxe-velour-hoodie/HD74_BLK.html",
     "description": "Free Shipping with our free loyalty program. Discover effortless everyday comfort with the Skechers Cozy Luxe&#153; Velour Hoodie. Crafted from our signature Cozy Luxe Velour&#153; fabric, this hooded pullover features long sleeves, banded cuffs and hem, and an adjustable drawcord hood. Part of a co",
     "h1": "Cozy Luxe Velour Hoodie",
     "title": "Cozy Luxe Velour Hoodie"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "325c94a187a6"
   },
   "https://www.skechers.com/cozy-luxe-velour-pant/PT178.html": {
@@ -10616,14 +10668,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:19:51+00:00",
+   "lastmod": "2026-12-11T14:14:45+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/cozy-luxe-velour-pant/PT178_BLK.html",
     "description": "Free Shipping with our free loyalty program. Discover effortless everyday comfort with the Skechers Cozy Luxe&#153; Velour Pant. Crafted from our signature Cozy Luxe Velour&#153; fabric, this mid-rise pant features an elastic waistband and on-seam pockets. Part of a coordinating apparel collection.",
     "h1": "Cozy Luxe Velour Pant",
     "title": "Cozy Luxe Velour Pant"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "71ad7dfaf000"
   },
   "https://www.skechers.com/crawford---viggo/205990.html": {
@@ -10688,14 +10740,6 @@
   },
   "https://www.skechers.com/delson-3.0---cicada/210238_GYBK.html": {
    "first_seen": "2026-11-01T11:36:35Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/denim-embroidered-hat/ZKCH2210.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/denim-embroidered-hat/ZKCH2210_BLK.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
   "https://www.skechers.com/depth-charge-2.0---grid-pointz/402274L.html": {
@@ -10853,10 +10897,6 @@
    },
    "seo_checked": "2026-09-27T05:05:38Z",
    "seo_hash": "dcf5328801fb"
-  },
-  "https://www.skechers.com/dlites---fresh-start/11931EW_WSL.html": {
-   "first_seen": "2026-11-27T14:34:53Z",
-   "lastmod": null
   },
   "https://www.skechers.com/dlites---fresh-start/11931_WSL.html": {
    "first_seen": "2026-09-27T05:05:38Z",
@@ -11204,7 +11244,7 @@
   },
   "https://www.skechers.com/essential-backpack/ZKCH8442.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": "2026-12-10T14:21:59+00:00"
+   "lastmod": "2026-12-11T14:17:00+00:00"
   },
   "https://www.skechers.com/essential-backpack/ZKCH8442_BLK.html": {
    "first_seen": "2026-09-25T11:29:53Z",
@@ -11674,14 +11714,6 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
-  "https://www.skechers.com/glide-step-plus---flux-blast/404162L.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/glide-step-plus---flux-blast/404162L_SLNV.html": {
-   "first_seen": "2026-10-19T05:23:12Z",
-   "lastmod": null
-  },
   "https://www.skechers.com/glide-step-plus---vista-pace/404161L.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -11742,6 +11774,10 @@
    "first_seen": "2026-10-19T05:23:12Z",
    "lastmod": null
   },
+  "https://www.skechers.com/glimmer-kicks---school-struts/81445L.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/glow-size-5-soccer-ball/SKCH5882.html": {
    "first_seen": "2026-11-27T14:34:53Z",
    "lastmod": null
@@ -11768,14 +11804,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:19:23+00:00",
+   "lastmod": "2026-12-11T14:14:18+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/go-dri-all-day-long-sleeve-tee/LT115_NVY.html",
     "description": "Free Shipping with our free loyalty program. Keep your style smooth and your comfort dry wearing Skechers GO DRI&reg; All Day Long Sleeve Tee. This monochromatic long-sleeve crewneck features our soft moisture-wicking and quick-drying GO DRI&reg; All Day fabric with flatlock seams for a sleek and po",
     "h1": "GO DRI All Day Long Sleeve Tee",
     "title": "GO DRI All Day Long Sleeve Tee"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "cd084411e098"
   },
   "https://www.skechers.com/go-dri-all-day-long-sleeve-tee/LT115B.html": {
@@ -12010,10 +12046,6 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
-  "https://www.skechers.com/go-dri-swift-tunic-tee/TS105_TPBR.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
   "https://www.skechers.com/go-dri-swift-tunic-tee/TS105_WHT.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -12028,14 +12060,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:19:22+00:00",
+   "lastmod": "2026-12-11T14:14:17+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/go-flex-full-length-high-waisted-fleece-legging/LG99_BRCT.html",
     "description": "Free Shipping with our free loyalty program. Bring warmth to your cold-weather workouts with Skechers GO FLEX Full-Length High-Waisted Fleece Legging. This active high-waisted legging is made from our moisture-wicking GO FLEX Brushed&#153; performance knit and features a fleece-lined interior, a dou",
     "h1": "GO FLEX Full-Length High-Waisted Fleece Legging",
     "title": "GO FLEX Full-Length High-Waisted Fleece Legging"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "62e7f240081f"
   },
   "https://www.skechers.com/go-flex-harmony-8-inch-bike-short/SH244.html": {
@@ -12044,14 +12076,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:20:10+00:00",
+   "lastmod": "2026-12-11T14:15:03+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/go-flex-harmony-8-inch-bike-short/SH244_NVY.html",
     "description": "Free Shipping with our free loyalty program. Sweat it out in style with Skechers GO FLEX Harmony&#153; 8 Inch Short. This fitted pair of active shorts is made from our breathable GO FLEX Harmony&#153; fabric and features a double-layer comfort waistband and exterior pockets.",
     "h1": "GO Flex Harmony 8 Inch Bike Short",
     "title": "GO Flex Harmony 8 Inch Bike Short"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "a64ea0cbbd91"
   },
   "https://www.skechers.com/go-flex-harmony-fl-hw-legging/LG113.html": {
@@ -12456,14 +12488,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:19:12+00:00",
+   "lastmod": "2026-12-11T14:14:08+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/go-shield-traverse-parka/JA392_CCNV.html",
     "description": "Free Shipping with our free loyalty program. Add a layer of cloud-like softness to an outerwear favorite with Skechers GO SHIELD&#153; Cozy Fit&#153; Traverse Parka. This full-zip hooded puffer jacket is made from our GO SHIELD&#153; Cozy Fit&#153; fabric and features synthetic insulation, zippered ",
     "h1": "Go SHIELD Traverse Parka",
     "title": "Go SHIELD Traverse Parka"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "d083b5e3fccd"
   },
   "https://www.skechers.com/go-snuggle-cozy-jacket/JA504.html": {
@@ -12496,14 +12528,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:20:07+00:00",
+   "lastmod": "2026-12-11T14:15:00+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/go-stretch-ultra-performance-7-inch-short/SH172_CCNV.html",
     "description": "Free Shipping with our free loyalty program. Go the distance in stylish performance wearing Skechers GO STRETCH&#153; Ultra Performance 7 Inch Short. This lightweight performance short is made from our quick-drying, active 4-way GO STRETCH&#153; Ultra fabric and features a button fly front, hand poc",
     "h1": "GO STRETCH Ultra Performance 7 Inch Short",
     "title": "GO STRETCH Ultra Performance 7 Inch Short"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "32adb3007022"
   },
   "https://www.skechers.com/go-stretch-ultra-performance-7-inch-short/SH172_BLK.html": {
@@ -12520,10 +12552,6 @@
   },
   "https://www.skechers.com/go-stretch-ultra-tapered-pant/PT40_BLK.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/go-stretch-ultra-tapered-pant/PT40_GMLT.html": {
-   "first_seen": "2026-12-10T20:29:21Z",
    "lastmod": null
   },
   "https://www.skechers.com/go-walk-8---britt/125920.html": {
@@ -12732,14 +12760,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:19:14+00:00",
+   "lastmod": "2026-12-11T14:14:10+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/go-walk-diamond-jacket---cozy-fit/JA496_GNBK.html",
     "description": "Free Shipping with our free loyalty program. Indulge in effortless style and luxe comfort with the versatile Skechers GO WALK&#153; Diamond Jacket - Cozy Fit&#153;. This zip-front style is made from our stretchy SKECH-KNIT Diamond&#153; fabric and features allover quilting, a mock-neck collar, and w",
     "h1": "GO WALK Diamond Jacket - Cozy Fit",
     "title": "GO WALK Diamond Jacket - Cozy Fit"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "ab1c317385f1"
   },
   "https://www.skechers.com/go-walk-everywhere-1%2F4-snap-pullover/LT377.html": {
@@ -12998,6 +13026,10 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
+  "https://www.skechers.com/go-walk-glide-step-2.0---vic/217020_BKW.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/go-walk-glide-step-2.0-boot---cozy-trail/144895.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -13033,6 +13065,22 @@
   "https://www.skechers.com/go-walk-glide-step-2.0-sandal---eloise/141256_TPE.html": {
    "first_seen": "2026-11-05T12:52:43Z",
    "lastmod": null
+  },
+  "https://www.skechers.com/go-walk-glide-step-3.0/126470.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/go-walk-glide-step-3.0/126470_NVHP.html",
+    "description": "Free Shipping with our free loyalty program. Upgrade your walks with the comfort of Skechers GO WALK Glide-Step 3.0&#153;. This vegan No Tie Fit&reg; walking shoe features an engineered mesh upper with fixed stretch laces, a Skechers Air-Cooled Goga Mat&#153; insole, and a lightweight Glide-Step&reg",
+    "h1": "GO WALK Glide-Step 3.0",
+    "title": "GO WALK Glide-Step 3.0"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "76f4cf381381"
   },
   "https://www.skechers.com/go-walk-glide-step-arch-fit---kolby/216849.html": {
    "first_seen": "2026-09-25T11:29:53Z",
@@ -13288,14 +13336,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:19:33+00:00",
+   "lastmod": "2026-12-11T14:14:26+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/godri-all-day-thermal-1%2F2-zip/LT292_BLK.html",
     "description": "Free Shipping with our free loyalty program. Good-natured comfort and style combine in Skechers Performance&#153; GO DRI All Day&#153; Thermal 1/4 Zip. This mock-neck pullover features our lightweight GO DRI All Day&#153; jersey fabric with woven overlay at the chest, a 1/4-zip front, and a zippered",
     "h1": "Godri All Day Thermal 1/2 Zip",
     "title": "Godri All Day Thermal 1/2 Zip"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "527e14f72dbc"
   },
   "https://www.skechers.com/goga-max-sandals": {
@@ -15894,14 +15942,6 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
-  "https://www.skechers.com/microspec-max%C2%A0-%C2%A0running-gal/303544L.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/microspec-max%C2%A0-%C2%A0running-gal/303544L_NVPK.html": {
-   "first_seen": "2026-10-02T05:06:40Z",
-   "lastmod": null
-  },
   "https://www.skechers.com/microspec-max---gorvix/403773L.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -15911,10 +15951,6 @@
    "lastmod": null
   },
   "https://www.skechers.com/microspec-max-advance---glitz-gala/303859L.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/microspec-max-advance---glitz-gala/303859L_BKRG.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
@@ -15940,6 +15976,14 @@
   },
   "https://www.skechers.com/microspec-plus---school-sweets/302635L_WHT.html": {
    "first_seen": "2026-10-21T05:20:43Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/microspec-plus---swirl-sweet/303535N.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/microspec-plus---swirl-sweet/303535N_PWMT.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/microspec-tread-2.0/304060L.html": {
@@ -16006,6 +16050,10 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.skechers.com/midcity---preppy-chic/185485_WINE.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/mini-backpack/SKCHD099.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -16047,14 +16095,6 @@
    "lastmod": null
   },
   "https://www.skechers.com/mommy-me-glide-step-plus---rosy-glow/304007L_BLSH.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/moreno---ederson/65981.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/moreno---ederson/65981_BLK.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
@@ -16186,24 +16226,20 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
-  "https://www.skechers.com/on-pitch-jersey/TS493_NVY.html": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.skechers.com/on-the-court-tank/TT168.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "http": {
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:05+00:00",
+   "lastmod": "2026-12-11T14:16:01+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/on-the-court-tank/TT168_PRBL.html",
     "description": "Free Shipping with our free loyalty program. Top off your best workout looks with Skechers On The Court Tank. This double-layered racerback tank is made from our stretchy, moisture-wicking GO SCULPT&#153; fabric and features a built-in shelf bra with removable Air-Cooled Memory Foam&reg; cup and a h",
     "h1": "On The Court Tank",
     "title": "On The Court Tank"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "292b4d161952"
   },
   "https://www.skechers.com/on-the-go-600---adore/140169.html": {
@@ -16272,6 +16308,26 @@
   },
   "https://www.skechers.com/on-the-go-encore---cozy-fit-olivia/175313.html": {
    "first_seen": "2026-09-26T05:05:40Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/on-the-go-flex---whisper/138341.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/on-the-go-flex---whisper/138341_BBK.html",
+    "description": "Free Shipping with our free loyalty program. A true classic gets even better with Skechers On-The-GO&reg; Flex - Whisper. This Mary Jane style features a vegan leather upper with a Skechers Air-Cooled Goga Mat&#153; insole and lightweight ULTRA GO&reg; cushioning.",
+    "h1": "On-The-GO Flex - Whisper",
+    "title": "On-The-GO Flex - Whisper"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "6890c86553a3"
+  },
+  "https://www.skechers.com/on-the-go-flex---whisper/138341_BBK.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/on-the-go-flex-radiant--%C2%A0bow-tique/138522.html": {
@@ -16472,14 +16528,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:47+00:00",
+   "lastmod": "2026-12-11T14:16:47+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/pacer-run-hat/ZCM6_WLPR.html",
     "description": "Free Shipping with our free loyalty program. Go the distance in style with Skechers Pacer Run Hat. This performance runner's hat is made from a moisture-wicking fabric and features color-blocked paneling with side air vents, an adjustable buckled back strap, and the SKX&reg; logo in front.",
     "h1": "Pacer Run Hat",
     "title": "Pacer Run Hat"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "9adc80d2f910"
   },
   "https://www.skechers.com/paloma---fierce-formation/185294.html": {
@@ -16877,6 +16933,22 @@
   "https://www.skechers.com/reggae": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": "2024-02-08T01:53:52+00:00"
+  },
+  "https://www.skechers.com/reggae---caribbean/41007.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/reggae---caribbean/41007_BLK.html",
+    "description": "Free Shipping with our free loyalty program. Sand and surf await you in stylish comfort with Skechers Reggae - Caribbean. This strappy thong sandal features leather-textured synthetic upper with metal buckle accents and a contoured comfort footbed.",
+    "h1": "Reggae - Caribbean",
+    "title": "Reggae - Caribbean"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "c529a866e573"
   },
   "https://www.skechers.com/reggae---color-full/163594.html": {
    "first_seen": "2026-12-10T20:29:21Z",
@@ -17424,14 +17496,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T13:47:46+00:00",
+   "lastmod": "2026-12-11T13:44:59+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/relaxed-fit-easy-going---cozy-inn/168049_CHOC.html",
     "description": "Free Shipping with our free loyalty program. Stay comfy all season long with Skechers Relaxed Fit&reg;: Easy Going - Cozy Inn. This zip bootie features a treated 3M&reg; Scotchgard&reg; suede upper with a sweater-knit trim, faux fur lining, and a cushioned Skechers Air-Cooled Memory Foam&reg; insole",
     "h1": "Relaxed Fit: Easy Going - Cozy Inn",
     "title": "Relaxed Fit: Easy Going - Cozy Inn"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "fd2c52c19ef6"
   },
   "https://www.skechers.com/relaxed-fit-easy-going---distinctive-charm/169120.html": {
@@ -17624,6 +17696,10 @@
   },
   "https://www.skechers.com/relaxed-fit-max-cushioning-zirrus---zirrostratus/237818_BRN.html": {
    "first_seen": "2026-09-25T11:29:53Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/relaxed-fit-melson---planon/210116.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/relaxed-fit-new-cool---soft-poise/159561.html": {
@@ -18088,7 +18164,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:53+00:00",
+   "lastmod": "2026-12-11T14:16:53+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/round-rhinestone-sunglasses/ZE9093_PNK.html",
     "description": "Free Shipping with our free loyalty program. Add some glam style to their look with the Skechers Kids' Round Rhinestone Sunglasses. Featuring a rhinestone embellished frame in a round fashion design with tinted lenses. Includes a Skechers pouch that also doubles as a cleaning cloth.",
@@ -18372,14 +18448,6 @@
   },
   "https://www.skechers.com/s-lights-unicorn-charmer---lil-heart-sparkles/303064N_SMLT.html": {
    "first_seen": "2026-10-07T05:08:09Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/s-lights-unicorn-chaser/302298L.html": {
-   "first_seen": "2026-12-10T20:29:21Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/s-lights-unicorn-chaser/302298L_LVMT.html": {
-   "first_seen": "2026-12-10T20:29:21Z",
    "lastmod": null
   },
   "https://www.skechers.com/s-lights-unicorn-magic/304551L.html": {
@@ -18760,7 +18828,7 @@
   },
   "https://www.skechers.com/single-loop-backpack/SKCHD483.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": "2026-12-10T14:20:23+00:00"
+   "lastmod": "2026-12-11T14:15:19+00:00"
   },
   "https://www.skechers.com/single-loop-backpack/SKCHD483_LGTQ.html": {
    "first_seen": "2026-09-25T11:29:53Z",
@@ -18984,6 +19052,10 @@
   },
   "https://www.skechers.com/skechers-aero-burst/246210_NVAQ.html": {
    "first_seen": "2026-09-25T11:29:53Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-aero-burst/246210_WBMT.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-aero-burst/246210_WHT.html": {
@@ -19264,14 +19336,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:19:56+00:00",
+   "lastmod": "2026-12-11T14:14:50+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/skechers-fleece-jogger/PT369_OFWT.html",
     "description": "Free Shipping with our free loyalty program. Get up and moving in athletic comfort wearing Skechers Fleece Jogger. Made from our breathable SKECH-SWEATS&#153; Fleece fabric and features a mid-rise elastic waistband and hem.",
     "h1": "Skechers Fleece Jogger",
     "title": "Skechers Fleece Jogger"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "44fd0dbc7874"
   },
   "https://www.skechers.com/skechers-free-run-baseball-hat/ZBB154.html": {
@@ -20162,6 +20234,10 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-arch-fit-arcade---cozy-fit-cuddle-steps/177209_ROS.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-arch-fit-arcade---cozy-fit-cuddle-steps/177209_TPE.html": {
    "first_seen": "2026-10-21T05:20:43Z",
    "lastmod": null
@@ -20240,6 +20316,10 @@
   },
   "https://www.skechers.com/skechers-slip-ins-arch-fit-court-break---single-vented/183403_BLK.html": {
    "first_seen": "2026-10-19T05:23:12Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-arch-fit-court-break---single-vented/183403_COG.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-arch-fit-court-break---single-vented/183403_WNV.html": {
@@ -20658,14 +20738,6 @@
    "first_seen": "2026-10-05T05:19:00Z",
    "lastmod": null
   },
-  "https://www.skechers.com/skechers-slip-ins-bobs-skip-cute---august-air/114813.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/skechers-slip-ins-bobs-skip-cute---august-air/114813_NVMT.html": {
-   "first_seen": "2026-11-20T13:46:16Z",
-   "lastmod": null
-  },
   "https://www.skechers.com/skechers-slip-ins-bobs-skip-cute---b-breezy/114920.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -20730,6 +20802,22 @@
    "seo_checked": "2026-11-20T13:46:16Z",
    "seo_hash": "8ec463416375"
   },
+  "https://www.skechers.com/skechers-slip-ins-bobs-social/114853.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/skechers-slip-ins-bobs-social/114853_WHT.html",
+    "description": "Free Shipping with our free loyalty program. Treat your paws to easy-wearing comfort with Skechers Hands Free Slip-ins&reg;: BOBS&reg; from Skechers&reg; Social. Designed with our Heel Pillow&reg;, this classic vegan style features a canvas upper with stitching detail, decorative tied-off laces, and",
+    "h1": "Skechers Slip-ins: BOBS Social",
+    "title": "Skechers Slip-ins: BOBS Social"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "ae6d7ec86040"
+  },
   "https://www.skechers.com/skechers-slip-ins-bobs-sport-arc-waves-remix---feel-grounded/118451.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -20752,6 +20840,10 @@
   },
   "https://www.skechers.com/skechers-slip-ins-bobs-sport-arc-waves/117629_BBK.html": {
    "first_seen": "2026-09-25T11:29:53Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-bobs-sport-arc-waves/117629_W.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-bobs-sport-b-flex---glacial-edge/118113.html": {
@@ -20800,6 +20892,26 @@
   },
   "https://www.skechers.com/skechers-slip-ins-bobs-sport-skillz--%C2%A0airy-stride/117760_LTMV.html": {
    "first_seen": "2026-10-19T05:23:12Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-bobs-sport-squad-4---details/117747.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/skechers-slip-ins-bobs-sport-squad-4---details/117747_WMLT.html",
+    "description": "Free Shipping with our free loyalty program. Slip into athletic style and comfort wearing Skechers Hands Free Slip-ins&reg;: BOBS Sport&#153; Squad Chaos 4 - Details. Designed with our Heel Pillow&reg;, this sporty slip-on features a synthetic leather, genuine suede, and mesh underlay upper with adj",
+    "h1": "Skechers Slip-ins: BOBS Sport Squad 4 - Details",
+    "title": "Skechers Slip-ins: BOBS Sport Squad 4 - Details"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "3b6c296fcf99"
+  },
+  "https://www.skechers.com/skechers-slip-ins-bobs-sport-squad-4---details/117747_WMLT.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-bobs-sport-squad-chaos--%C2%A0daily-prowl/117246.html": {
@@ -20856,10 +20968,6 @@
   },
   "https://www.skechers.com/skechers-slip-ins-bobs-sport-squad-chaos---solid-step/118312_BBK.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/skechers-slip-ins-bobs-sport-squad-chaos---solid-step/118312_BLK.html": {
-   "first_seen": "2026-12-06T14:07:08Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-bobs-sport-squad-chaos---solid-step/118312_BURG.html": {
@@ -20996,10 +21104,6 @@
   },
   "https://www.skechers.com/skechers-slip-ins-bounder-3.0---recurrence/233459.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/skechers-slip-ins-bounder-3.0---recurrence/233459_OLV.html": {
-   "first_seen": "2026-10-19T05:23:12Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-bounder-pro---step-one/303690N.html": {
@@ -21154,14 +21258,6 @@
    "first_seen": "2026-12-04T05:41:05Z",
    "lastmod": null
   },
-  "https://www.skechers.com/skechers-slip-ins-comfy-sprints---cozy-fit-heartdream/304114N.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/skechers-slip-ins-comfy-sprints---cozy-fit-heartdream/304114N_WRD.html": {
-   "first_seen": "2026-11-18T13:36:41Z",
-   "lastmod": null
-  },
   "https://www.skechers.com/skechers-slip-ins-comfy-sprints---cozy-fit/304103N.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -21192,6 +21288,10 @@
   },
   "https://www.skechers.com/skechers-slip-ins-contour-foam---cozy-fit-cordelux/232618.html": {
    "first_seen": "2026-09-25T11:29:53Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-contour-foam---cozy-fit-cordelux/232618_BRN.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-contour-foam---cozy-fit-cordelux/232618_TPE.html": {
@@ -21618,6 +21718,10 @@
    "first_seen": "2026-12-01T23:22:43Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-dlites-hiker---russo/180114.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-easy-going---casual-icon/169109.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -21806,6 +21910,10 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-glide-step---pursuit/104547W_BBK.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-glide-step---pursuit/104547W_NVY.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -21890,6 +21998,10 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-glide-step---zefyr/233011_NVY.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-glide-step-altus---aphtur/233023.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -21897,6 +22009,22 @@
   "https://www.skechers.com/skechers-slip-ins-glide-step-altus---aphtur/233023_NVOR.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-glide-step-altus---bright-horizon/150767.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/skechers-slip-ins-glide-step-altus---bright-horizon/150767_NTTP.html",
+    "description": "Free Shipping with our free loyalty program. Break the mold in easy-wearing cushioned comfort with Skechers Hands Free Slip-ins&reg;: Glide-Step&reg; Altus - Bright Horizon. Designed with our Heel Pillow&reg;, this sporty vegan slip-on features an breathable jacquard mesh upper with adjustable laces",
+    "h1": "Skechers Slip-ins: Glide-Step Altus - Bright Horizon",
+    "title": "Skechers Slip-ins: Glide-Step Altus - Bright Horizon"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "4cabab47d454"
   },
   "https://www.skechers.com/skechers-slip-ins-glide-step-altus---fast-lane/150513.html": {
    "first_seen": "2026-09-25T11:29:53Z",
@@ -22274,6 +22402,10 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-go-run-consistent-2.0--%C2%A0lockhart/220887WW_BKCC.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-go-run-consistent-2.0--%C2%A0lockhart/220887_BBK.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -22571,10 +22703,6 @@
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-go-walk-flex---azriel/125523.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/skechers-slip-ins-go-walk-flex---azriel/125523_NVPK.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
@@ -23406,6 +23534,10 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-john-deere-relaxed-fit-santoro---cassius/256258.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-john-deere-relaxed-fit-terraform---pierce/256223.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -23924,6 +24056,10 @@
   },
   "https://www.skechers.com/skechers-slip-ins-max%C2%A0run/221000.html": {
    "first_seen": "2026-09-25T11:29:53Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-max%C2%A0run/221000_BKMT.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-max%C2%A0run/221000_BKW.html": {
@@ -24618,6 +24754,10 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-owen---connell/205625_BLK.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-owen---connell/205625_BRN.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -25258,6 +25398,10 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-relaxed-fit-dlux-walker-3.0---drevven/233244_WBK.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-relaxed-fit-dlux-walker-3.0---loyde/233249.html": {
    "first_seen": "2026-10-24T05:18:00Z",
    "lastmod": null
@@ -25348,6 +25492,10 @@
   },
   "https://www.skechers.com/skechers-slip-ins-relaxed-fit-easy-going---modern-time/168056.html": {
    "first_seen": "2026-09-25T11:29:53Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-relaxed-fit-easy-going---modern-time/168056_TAN.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-relaxed-fit-equalizer-6.0---royze/233102.html": {
@@ -25600,6 +25748,14 @@
   },
   "https://www.skechers.com/skechers-slip-ins-relaxed-fit-norlan---alonso/211207.html": {
    "first_seen": "2026-09-25T11:29:53Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-relaxed-fit-norlan---alonso/211207_BLK.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-relaxed-fit-norlan---alonso/211207_TPE.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-relaxed-fit-norlan---samson/211493.html": {
@@ -25958,6 +26114,10 @@
    "first_seen": "2026-10-04T10:58:27Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-relaxed-fit-urban-explore---cozy-fit-wolf-hill/180577.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-relaxed-fit-urban-explore---cozy-fit/180277.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -26182,6 +26342,14 @@
    "first_seen": "2026-12-10T20:29:21Z",
    "lastmod": null
   },
+  "https://www.skechers.com/skechers-slip-ins-rf-slade---caster/210889.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-rf-slade---caster/210889_BKGY.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/skechers-slip-ins-rf-slade---royce---ocon/210811.html": {
    "first_seen": "2026-10-11T05:07:15Z",
    "lastmod": null
@@ -26215,10 +26383,6 @@
    "lastmod": null
   },
   "https://www.skechers.com/skechers-slip-ins-rovino-lite---dress-in-knit/183432.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/skechers-slip-ins-rovino-lite---styles-for-days/183433.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
@@ -26854,10 +27018,6 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
-  "https://www.skechers.com/skechers-slip-ins-uno-lite-ease/310425L_LAV.html": {
-   "first_seen": "2026-12-09T18:38:05Z",
-   "lastmod": null
-  },
   "https://www.skechers.com/skechers-slip-ins-uno-lite-ease/310425L_LTPK.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -27121,6 +27281,22 @@
   "https://www.skechers.com/skechers-slip-ins-waterproof-go-golf-prestige/214125_WNV.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
+  },
+  "https://www.skechers.com/skechers-slip-ins-waterproof-go-walk-flex---clear-creek/124846.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/skechers-slip-ins-waterproof-go-walk-flex---clear-creek/124846_CCLV.html",
+    "description": "Free Shipping with our free loyalty program. Step-in to convenient walking comfort and cushioning wearing Skechers Hands Free Slip-ins&reg;: GO WALK Flex&#153; - Clear Creek. Designed with our Heel Pillow&reg;, this waterproof slip-on features a mesh and synthetic upper with adjustable laces, a Skec",
+    "h1": "Skechers Slip-ins Waterproof: GO WALK Flex - Clear Creek",
+    "title": "Skechers Slip-ins Waterproof: GO WALK Flex - Clear Creek"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "fc8366107681"
   },
   "https://www.skechers.com/skechers-slip-ins-waterproof-go-walk-flex---santiag/216925.html": {
    "first_seen": "2026-10-15T05:19:12Z",
@@ -27620,7 +27796,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T13:54:13+00:00",
+   "lastmod": "2026-12-11T13:50:22+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/skechers-slip-ins-work-slip-resistant-summits---colsin/200205_BBK.html",
     "description": "Free Shipping with our free loyalty program. Experience slip-resistant safety with slip-on convenience wearing Skechers Hands Free Slip-ins&reg; Work&#153; Slip-Resistant: Summits - Colsin. Designed with our Heel Pillow&reg;, this work slip-on features a knit mesh and synthetic upper with fixed stre",
@@ -27888,14 +28064,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:19:30+00:00",
+   "lastmod": "2026-12-11T14:14:23+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/skechluxe-elevate-performance-crew/LT223_WHT.html",
     "description": "Free Shipping with our free loyalty program. Bring some cozy comfort to your workout routine wearing Skechers SKECHLUXE Elevate&#153; Performance Crew. This super soft sweatshirt is made from our premium SKECHLUXE Elevate&#153; fabric and features a ribbed neckband, raglan sleeve seams, and Skechers",
     "h1": "SKECHLUXE Elevate Performance Crew",
     "title": "SKECHLUXE Elevate Performance Crew"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "a426aa66f317"
   },
   "https://www.skechers.com/skechtech-fleece-pace-hoodie/HD159.html": {
@@ -27904,14 +28080,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:18:56+00:00",
+   "lastmod": "2026-12-11T14:13:51+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/skechtech-fleece-pace-hoodie/HD159_NVY.html",
     "description": "Free Shipping with our free loyalty program. Add essential comfort to your daily rotation with Skechers SkechTech Fleece Pace Hoodie. This hooded pullover sweatshirt is made with our breathable SkechTech Fleece fabric and features a kangaroo pocket, self bottom hem and sleeve cuffs, plus a Skechers ",
     "h1": "SkechTech Fleece Pace Hoodie",
     "title": "SkechTech Fleece Pace Hoodie"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "34783fba4cf3"
   },
   "https://www.skechers.com/skechtech-rally-hoodie/HD123.html": {
@@ -27928,7 +28104,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:20:18+00:00",
+   "lastmod": "2026-12-11T14:15:14+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/skechweave-diamond-colorblocked-hat/SKCH5003_NPPK.html",
     "description": "Free Shipping with our free loyalty program. Get a sportier look with the Skechweave&#153; Diamond Colorblocked Hat. This baseball cap is made from our moisture-wicking SKECHWEAVE&#153; fabric and features contrast bill trim, an adjustable slide buckle, and an embroidered Skechers&reg; Diamond logo ",
@@ -28412,7 +28588,7 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:50+00:00",
+   "lastmod": "2026-12-11T14:16:50+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/square-soft-touch-sunglasses/ZE00279_BLK.html",
     "description": "Free Shipping with our free loyalty program. Elevate your eyewear with Skechers Men's Square Soft Touch Sunglasses. This everyday pair features soft touch frames, square rims, and orange tinted lenses. Includes a Skechers pouch that doubles as a cleaning cloth.",
@@ -28736,14 +28912,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:20:37+00:00",
+   "lastmod": "2026-12-11T14:15:34+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/stride-performance-tee/TP162_SLPR.html",
     "description": "Free Shipping with our free loyalty program. Find your new work-out staple in Skechers Stride Performance Tee. This lightweight short sleeve tee is made from our moisture-wicking and quick-drying GO DRI STRIDE&#153; fabric and features a crew neck, raglan sleeves, and reflective detail at the should",
     "h1": "Stride Performance Tee",
     "title": "Stride Performance Tee"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "bb519b5463d5"
   },
   "https://www.skechers.com/stride-performance-tee/TP162_BLK.html": {
@@ -29316,14 +29492,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:20:09+00:00",
+   "lastmod": "2026-12-11T14:15:02+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/tempo-4-inch-run-short/SH202_BLK.html",
     "description": "Free Shipping with our free loyalty program. Go the distance in stylish performance wearing Skechers Performance&#153; Tempo 4 Inch Run Short. This pair of performance running shorts features our quick-drying, active 4-way SKECHWEAVE&#153; fabric with an adjustable interior drawcord and a built-in l",
     "h1": "Tempo 4 Inch Run Short",
     "title": "Tempo 4 Inch Run Short"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "c38cb0b3687a"
   },
   "https://www.skechers.com/tempo-4-inch-run-short/SH202_BLK.html": {
@@ -29344,14 +29520,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:18:47+00:00",
+   "lastmod": "2026-12-11T14:13:43+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/tempo-bra/BR57_BLK.html",
     "description": "Free Shipping with our free loyalty program. Stay motivated in supportive comfort and sleek style wearing Skechers Tempo Bra. This racerback sports bra is made from our supportive GO SCULPT&#153; fabric and features contoured bra pads with adjustable branded straps and an adjustable hook & eye back ",
     "h1": "Tempo Bra",
     "title": "Tempo Bra"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "dec6fd13d792"
   },
   "https://www.skechers.com/tempo-bra/BR57_BLGD.html": {
@@ -29582,6 +29758,10 @@
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
+  "https://www.skechers.com/track---leshur/232758_BBK.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "lastmod": null
+  },
   "https://www.skechers.com/track---pohlter/233064.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
@@ -29616,6 +29796,10 @@
   },
   "https://www.skechers.com/tres-air-uno---casairal/183090W_BBK.html": {
    "first_seen": "2026-09-25T11:29:53Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/tres-air-uno---casairal/183090_BBK.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/turbo-tee/TS310.html": {
@@ -29828,14 +30012,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T14:21:45+00:00",
+   "lastmod": "2026-12-11T14:16:45+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/university-baseball-hat/ZBB14_NVY.html",
     "description": "Free Shipping with our free loyalty program. Top off your look with clean collegiate style in the Skechers University Baseball Hat. This monochromatic baseball cap features a cotton body with stitching accents, a bold Skechers patch front, and an adjustable snap back closure.",
     "h1": "University Baseball Hat",
     "title": "University Baseball Hat"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "064598230fdd"
   },
   "https://www.skechers.com/university-baseball-hat/ZBB14_NVY.html": {
@@ -29980,6 +30164,10 @@
   },
   "https://www.skechers.com/uno---suited-on-air/183004_NVY.html": {
    "first_seen": "2026-09-25T11:29:53Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/uno---suited-on-air/183004_WNVR.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/uno---vintage-steps/183366.html": {
@@ -30254,8 +30442,8 @@
    "first_seen": "2026-11-06T12:38:57Z",
    "lastmod": null
   },
-  "https://www.skechers.com/uno-rugged---fall-mode/167992_BBK.html": {
-   "first_seen": "2026-12-09T18:38:05Z",
+  "https://www.skechers.com/uno-rugged---fall-mode/167992_CSNT.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/uno-rugged---fall-mode/167992_NAT.html": {
@@ -30448,7 +30636,7 @@
   },
   "https://www.skechers.com/washed-triple-s-hat/ZKCH3159.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": "2026-12-10T14:21:56+00:00"
+   "lastmod": "2026-12-11T14:16:56+00:00"
   },
   "https://www.skechers.com/waterproof-arch-fit-pond---misty-path/168326.html": {
    "first_seen": "2026-10-05T05:19:00Z",
@@ -30504,14 +30692,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-10T13:34:42+00:00",
+   "lastmod": "2026-12-11T13:33:57+00:00",
    "seo": {
     "canonical": "https://www.skechers.com/waterproof-go-golf-jasmine-2-gf/123099_GYMN.html",
     "description": "Free Shipping with our free loyalty program. Put on your best game with Skechers Waterproof: GO GOLF&reg; Jasmine 2 GF. This waterproof lace-up features a synthetic upper with a Move Foam&#153; comfort insole, lightweight ECO FLIGHT&#153; cushioning, plus a GRIPFLEX&#153; spikeless outsole.",
     "h1": "Waterproof: GO GOLF Jasmine 2 GF",
     "title": "Waterproof: GO GOLF Jasmine 2 GF"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
+   "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "fbb90e84e6a7"
   },
   "https://www.skechers.com/waterproof-go-golf-jasmine-2-gf/123099_BKPK.html": {
@@ -30628,6 +30816,10 @@
   },
   "https://www.skechers.com/waterproof-relaxed-fit-easy-going/168205_BBK.html": {
    "first_seen": "2026-11-06T12:38:57Z",
+   "lastmod": null
+  },
+  "https://www.skechers.com/waterproof-relaxed-fit-garlan---deno/205235.html": {
+   "first_seen": "2026-12-11T21:38:13Z",
    "lastmod": null
   },
   "https://www.skechers.com/waterproof-relaxed-fit-garlan---pryor/205234.html": {
@@ -30747,10 +30939,6 @@
    "lastmod": null
   },
   "https://www.skechers.com/waterproof-relaxed-fit-trego---trail-destination/180005_NVGY.html": {
-   "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/waterproof-storm-blazer---hydropolis/303461L.html": {
    "first_seen": "2026-09-25T11:29:53Z",
    "lastmod": null
   },
@@ -31700,10 +31888,6 @@
   },
   "https://www.skechers.com/work-slip-resistant-max-cushioning-endeavour/108367.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
-  },
-  "https://www.skechers.com/work-slip-resistant-max-cushioning-endeavour/200466.html": {
-   "first_seen": "2026-11-27T14:34:53Z",
    "lastmod": null
   },
   "https://www.skechers.com/work-slip-resistant-max-cushioning-premier-2.0/200486.html": {

@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-10T20:29:21Z",
+  "last_run": "2026-12-11T21:38:13Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -12824,43 +12824,163 @@
   },
   "https://www.nike.com/il/a/how-to-get-stains-out-white-shirts": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-get-stains-out-white-shirts",
+    "description": "Follow these easy tips to get all kinds of stubborn stains out of a white shirt, from coffee stains to yellow armpit marks to stubborn oil-based stains.",
+    "h1": "How to Get Stains Out of White Tops",
+    "title": "How To Get Stains Out of White Shirts. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "04e49bbe0588"
   },
   "https://www.nike.com/il/a/how-to-give-your-kids-cues-theyll-understand": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-give-your-kids-cues-theyll-understand",
+    "description": "Learn how to communicate effectively during physical activities with your children. So they can stay safe and have fun.",
+    "h1": "How to Give Your Kids Cues They'll Understand",
+    "title": "How to Give Your Kids Cues They'll Understand. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "7316c037cb77"
   },
   "https://www.nike.com/il/a/how-to-hand-wash-clothes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-hand-wash-clothes",
+    "description": "Hand-washing can keep your clothes in top condition. Check out these tips for hand-washing clothes in the sink or bathtub.",
+    "h1": "How to Hand Wash Clothes",
+    "title": "How to Hand Wash Clothes. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "0363b843c313"
   },
   "https://www.nike.com/il/a/how-to-increase-running-mileage": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-increase-running-mileage",
+    "description": "Try the acute-to-chronic workload ratio to increase the distance and frequency of your runs while lowering your risk of injury. Experts say the guideline could be safer than the traditional 10-percent rule.",
+    "h1": "Run Further—Without Getting Hurt",
+    "title": "How to Increase Your Running Mileage Safely. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "cf818e7d207f"
   },
   "https://www.nike.com/il/a/how-to-kick-a-soccer-ball": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-kick-a-soccer-ball",
+    "description": "Coaches explain how to kick a football via three different beginner-friendly moves—and suggest drills to practise for each.",
+    "h1": "How to Kick a Football, According to Coaches: Step-by-Step Guide to Low Pass, Chip and Goal Shot Techniques",
+    "title": "How to Kick a Football. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "0f38c0570af0"
   },
   "https://www.nike.com/il/a/how-to-layer-clothes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-layer-clothes",
+    "description": "Stay comfortable in any type of weather with these layering tips.",
+    "h1": "How to Layer Clothes for Every Season",
+    "title": "How to Layer Clothes for Every Season. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "bce16a869c74"
   },
   "https://www.nike.com/il/a/how-to-listen-to-your-body": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-listen-to-your-body",
+    "description": "Tapping into your body's cues via the mind-body connection is a learnable skill that can improve your training and recovery. Here's how to do it right.",
+    "h1": "What \"Listen to Your Body\" Really Means",
+    "title": "What Trainers Mean When They Say “Listen to Your Body”. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "65fe9648ed3c"
   },
   "https://www.nike.com/il/a/how-to-make-a-new-habit-stick": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-make-a-new-habit-stick",
+    "description": "You may be happy in the moment, but do you feel something is still missing? Here's a psychologist-approved plan for creating more authentic happiness in your life, starting now.",
+    "h1": "The Shortcut to Happiness",
+    "title": "3 Ways to Live a Happier Life, According to Psychologists. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "7133db353bb6"
   },
   "https://www.nike.com/il/a/how-to-make-new-habits-stick": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-make-new-habits-stick",
+    "description": "Set yourself up for success by finding out how to turn a behaviour into an ingrained habit and why new attempts often fail. Then use these three expert-backed tips to help form good habits that you can actually maintain.",
+    "h1": "Actually Stick With That New Good Habit",
+    "title": "3 Tips for Making New Habits Stick, According to Experts. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "d4f9037fc97d"
   },
   "https://www.nike.com/il/a/how-to-make-running-shoes-last-longer": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-make-running-shoes-last-longer",
+    "description": "Runners share tips on getting started with simple, daily gear care. The best part? These hacks can help you reduce waste and be a more mindful runner.",
+    "h1": "Maximum Mileage: 12 Easy Ways to Extend the Life of Your Running Shoes",
+    "title": "12 Ways to Make Your Running Shoes Last Longer. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "5f2412904140"
   },
   "https://www.nike.com/il/a/how-to-manage-food-cravings": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -18586,6 +18706,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/launch/t/garment-study-gyakusou-with-arnaud-lajoie-organiclabzip-pt1": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/garment-study-gyakusou-with-arnaud-lajoie-organiclabzip-pt1",
+    "description": null,
+    "h1": null,
+    "title": "Garment Study: Gyakusou with Arnaud Lajoie [organiclab.zip]. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "b0c050292178"
+  },
   "https://www.nike.com/il/launch/t/give-fresh-air-air-max-day-2022": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -22360,22 +22496,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/24-7-impossiblysoft-light-mens-dri-fit-long-sleeved-top-dbieEchO": {
-   "first_seen": "2026-12-04T05:41:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/24-7-impossiblysoft-light-mens-dri-fit-long-sleeved-top-dbieEchO",
-    "description": "Find the Nike 24.7 ImpossiblySoft Light Men's Dri-FIT Long-Sleeved Top at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike 24.7 ImpossiblySoft Light",
-    "title": "Nike 24.7 ImpossiblySoft Light Men's Dri-FIT Long-Sleeved Top. Nike IL"
-   },
-   "seo_checked": "2026-12-04T05:41:05Z",
-   "seo_hash": "2cced8982370"
-  },
   "https://www.nike.com/il/t/24-7-impossiblysoft-light-womens-dri-fit-short-sleeve-t-shirt-c5vpG9o4": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -23088,22 +23208,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/acg-fly-unstructured-cap-bbOsKOZk": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/acg-fly-unstructured-cap-bbOsKOZk",
-    "description": "Find the Nike ACG Fly Unstructured Cap at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike ACG Fly",
-    "title": "Nike ACG Fly Unstructured Cap. Nike IL"
-   },
-   "seo_checked": "2026-12-03T04:30:43Z",
-   "seo_hash": "23bb21158bd7"
-  },
   "https://www.nike.com/il/t/acg-high-stakes-mens-hiking-trousers-YXdLYfcx": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -23347,10 +23451,6 @@
    },
    "seo_checked": "2026-11-30T16:28:05Z",
    "seo_hash": "7bd884afbd21"
-  },
-  "https://www.nike.com/il/t/acg-misery-ridge-storm-fit-adv-gore-tex-jacket-MzPw7x": {
-   "first_seen": "2026-11-20T13:46:16Z",
-   "lastmod": null
   },
   "https://www.nike.com/il/t/acg-misery-ridge-womens-storm-fit-adv-gore-tex-3l-hiking-jacket-hU9ZdZeK": {
    "first_seen": "2026-11-03T12:33:32Z",
@@ -26920,22 +27020,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/brasilia-backpack-extra-large-30l-OMt4XIz2": {
-   "first_seen": "2026-12-08T16:08:47Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/brasilia-backpack-extra-large-30l-OMt4XIz2",
-    "description": "Find the Nike Brasilia Backpack (Extra Large, 30L) at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Brasilia",
-    "title": "Nike Brasilia Backpack (Extra Large, 30L). Nike IL"
-   },
-   "seo_checked": "2026-12-08T16:08:47Z",
-   "seo_hash": "71163c942962"
-  },
   "https://www.nike.com/il/t/brasilia-backpack-medium-24l-0Ep9xfhG": {
    "first_seen": "2026-10-02T05:06:40Z",
    "http": {
@@ -29624,10 +29708,6 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/fc-barcelona-strike-away-older-kids-kobe-dri-fit-football-knit-trousers-yMyR8UjP": {
-   "first_seen": "2026-11-27T14:34:53Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/fc-barcelona-strike-away-older-kids-kobe-dri-fit-football-pre-match-drill-top-DBFkvn": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -31152,6 +31232,22 @@
    "seo_checked": "2026-11-02T12:59:39Z",
    "seo_hash": "dd07b29d0f93"
   },
+  "https://www.nike.com/il/t/inter-milan-mens-nike-football-synthetic-fill-jacket-V0SrXXt7": {
+   "first_seen": "2026-12-11T21:38:13Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/inter-milan-mens-nike-football-synthetic-fill-jacket-V0SrXXt7",
+    "description": "Find the Inter Milan Men's Nike Football Synthetic-Fill Jacket at Nike.com. Shop online at Nike.com.",
+    "h1": "Inter Milan",
+    "title": "Inter Milan Men's Nike Football Synthetic-Fill Jacket. Nike IL"
+   },
+   "seo_checked": "2026-12-11T21:38:13Z",
+   "seo_hash": "a2c8990505ca"
+  },
   "https://www.nike.com/il/t/inter-milan-mens-nike-repel-i96-tracksuit-bottoms-BAslOEMn": {
    "first_seen": "2026-12-09T18:38:05Z",
    "http": {
@@ -31550,10 +31646,6 @@
   },
   "https://www.nike.com/il/t/jordan-1-low-se-baby-toddler-shoes-xcw1WtYO": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/jordan-1-low-se-little-kids-shoes-bwXlarkj": {
-   "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/jordan-1-mid-older-kids-shoes-4jVrbm": {
@@ -32901,10 +32993,6 @@
    "seo_hash": "05850aac6db6"
   },
   "https://www.nike.com/il/t/jordan-flight-mens-t-shirt-9YWtdtvx": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/jordan-flight-mens-t-shirt-CM9z7r2C": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -34596,22 +34684,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/kobe-mens-pullover-basketball-hoodie-3Mni7qXT": {
-   "first_seen": "2026-12-09T18:38:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/kobe-mens-pullover-basketball-hoodie-3Mni7qXT",
-    "description": "Find the Kobe Men's Pullover Basketball Hoodie at Nike.com. Shop online at Nike.com.",
-    "h1": "Kobe",
-    "title": "Kobe Men's Pullover Basketball Hoodie. Nike IL"
-   },
-   "seo_checked": "2026-12-09T18:38:05Z",
-   "seo_hash": "7cceaa5ee936"
-  },
   "https://www.nike.com/il/t/kobe-nike-mens-basketball-jacket-qWb1HTfe": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -35723,22 +35795,6 @@
    },
    "seo_checked": "2026-11-06T12:38:57Z",
    "seo_hash": "7478a5b3ef71"
-  },
-  "https://www.nike.com/il/t/miler-aerolayer-mens-therma-fit-running-jacket-TUJc2KUc": {
-   "first_seen": "2026-12-08T16:08:47Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/miler-aerolayer-mens-therma-fit-running-jacket-TUJc2KUc",
-    "description": "Find the Nike Miler Aerolayer Men's Therma-FIT Running Jacket at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Miler Aerolayer",
-    "title": "Nike Miler Aerolayer Men's Therma-FIT Running Jacket. Nike IL"
-   },
-   "seo_checked": "2026-12-08T16:08:47Z",
-   "seo_hash": "85a6f1486de5"
   },
   "https://www.nike.com/il/t/miler-kids-repel-uv-training-jacket-DIhfD7tQ": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -38654,10 +38710,6 @@
   },
   "https://www.nike.com/il/t/paris-saint-germain-tech-fleece-mens-nike-football-joggers-NJqCNI7X": {
    "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/paris-saint-germain-tech-fleece-mens-nike-football-pants-v0DVrTbh": {
-   "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/paris-saint-germain-tech-fleece-mens-nike-football-shorts-ylWVC5TG": {
@@ -43770,10 +43822,6 @@
   },
   "https://www.nike.com/il/t/tottenham-hotspur-tech-fleece-older-kids-boys-nike-football-trousers-nsfiKod6": {
    "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/tottenham-hotspur-tech-mens-nike-football-woven-pants-Pls0O4mZ": {
-   "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/tottenham-hotspur-tech-windrunner-mens-nike-football-woven-full-zip-jacket-aCa8I96S": {
