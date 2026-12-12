@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-11T21:38:13Z",
+  "last_run": "2026-12-12T20:20:04Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -5445,6 +5445,22 @@
    },
    "seo_checked": "2026-10-24T05:18:00Z",
    "seo_hash": "f3348a9983cd"
+  },
+  "https://www.nike.com/il/a/best-soccer-cleats-for-women": {
+   "first_seen": "2026-12-12T20:20:04Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/best-soccer-cleats-for-women",
+    "description": "Mercurial for speed, Phantom for precision, Tiempo for ball touch and control. Compare Nike football boots for women and girls by position, surface and foot shape.",
+    "h1": "The Best Football Boots for Women and Girls",
+    "title": "The Best Nike Football Boots for Women and Girls, by Position, Surface and Foot Shape. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "ca28616bc6e1"
   },
   "https://www.nike.com/il/a/best-soccer-shin-guards": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -12918,6 +12934,22 @@
    "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "bce16a869c74"
   },
+  "https://www.nike.com/il/a/how-to-layer-for-cold-weather": {
+   "first_seen": "2026-12-12T20:20:04Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-layer-for-cold-weather",
+    "description": "Learn how to layer for cold weather with base, mid and outer layers, plus All Conditions Gear (ACG) layering combinations for rain, cold and wind on the trail.",
+    "h1": "How to Layer for Cold Weather: The ACG Layering System",
+    "title": "How to Layer for Cold Weather: The ACG Layering System. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "99e216cc70e1"
+  },
   "https://www.nike.com/il/a/how-to-listen-to-your-body": {
    "first_seen": "2026-09-24T08:34:55Z",
    "http": {
@@ -12984,43 +13016,163 @@
   },
   "https://www.nike.com/il/a/how-to-manage-food-cravings": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-manage-food-cravings",
+    "description": "Most of us crave unhealthy foods like ice cream, pizza and chips, but we aren't always sure when to give in to temptation. These five tips from nutrition experts will help you navigate cravings so you never feel deprived or guilty again.",
+    "h1": "Manage Cravings Like a Pro",
+    "title": "5 Tips for Managing Food Cravings, According to Experts. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "b328d3f1993b"
   },
   "https://www.nike.com/il/a/how-to-measure-bra-size": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-measure-bra-size",
+    "description": "A Nike Sports Bra technical designer weighs in on how to find and measure the perfect sports bra for you.",
+    "h1": "How to measure your Nike sports bra",
+    "title": "How to measure your Nike Sports Bra. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "b61a6471ecef"
   },
   "https://www.nike.com/il/a/how-to-measure-foot-size": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-measure-foot-size",
+    "description": "How to measure shoe size at home: trace both feet, measure heel to longest toe in centimetres, then match your number to the Nike size chart. Check out the full guide here.",
+    "h1": "How to measure your foot to find the right shoe size",
+    "title": "How To Measure Your Shoe Size and Foot Size at Home. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "c366e99a65d6"
   },
   "https://www.nike.com/il/a/how-to-measure-glove-size": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-measure-glove-size",
+    "description": "Check out this guide to learn how to measure your hand size for different types of gloves, including everyday gloves, golf gloves, American football gloves and more.",
+    "h1": "How to find your glove size",
+    "title": "How to measure your hand to find your glove size. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "151c0165f58c"
   },
   "https://www.nike.com/il/a/how-to-measure-hat-size": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-measure-hat-size",
+    "description": "Learn how to measure for hat size and find the Nike hats that will fit you best.",
+    "h1": "How to measure your head to find your hat size",
+    "title": "How to measure your hat size. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "f8fee10569a6"
   },
   "https://www.nike.com/il/a/how-to-measure-womens-pant-size": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-measure-womens-pant-size",
+    "description": "In this guide, learn how to measure your waist and hips to find your Nike trouser size.",
+    "h1": "How to Find Your Size in Nike Women's Trousers",
+    "title": "How to Measure Your Trouser Size for Nike Women's Trousers . Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "ee99426ae70a"
   },
   "https://www.nike.com/il/a/how-to-motivate-your-kids-to-move": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-motivate-your-kids-to-move",
+    "description": "You can't just convince your kids to exercise, you have to make it fun. Inspire your kids to move every day by doing fun activities with them that get their heart going.",
+    "h1": "How to Motivate Your Kids to Move",
+    "title": "How to Motivate Your Kids to Move. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "8fed9f4b49c0"
   },
   "https://www.nike.com/il/a/how-to-motivate-yourself": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-motivate-yourself",
+    "description": "Lost your get-up-and-go? Find your fire, fast with these performance-psychology tactics to help get you moving.",
+    "h1": "Never Run Out of Motivation",
+    "title": "How to Motivate Yourself to Work Out. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "f41ef3337928"
   },
   "https://www.nike.com/il/a/how-to-overcome-performance-anxiety-coach-patrick-sang": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-overcome-performance-anxiety-coach-patrick-sang",
+    "description": "Patrick Sang, Eliud Kipchoge’s coach, has helped runners perform their best in some of the most high-pressure races on the planet. In this advice column, he uses his experience to help a young runner overcome their performance anxiety.",
+    "h1": "Ask the Coach: \"How Can I Calm My Starting-Line Panic?\"",
+    "title": "How to Overcome Performance Anxiety, According to Coach Patrick Sang. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "c7db8244d5bf"
   },
   "https://www.nike.com/il/a/how-to-overcome-your-biggest-fears-lewis-howes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-overcome-your-biggest-fears-lewis-howes",
+    "description": "The keynote speaker, author of The School of Greatness and former pro athlete opens up about the challenges of vulnerability and how he works to overcome fears by truly embracing them. Find out how you can turn insecurity into confidence and find strength in your weaknesses.",
+    "h1": "Trained Podcast: Becoming Fearless With Lewis Howes",
+    "title": "How to Overcome Your Biggest Fears, According to Author Lewis Howes. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "676a2be8aa29"
   },
   "https://www.nike.com/il/a/how-to-pack-shoes": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -13785,6 +13937,22 @@
   "https://www.nike.com/il/a/meg-thee-stallion-new-hotties": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/a/megan-rapinoe-nike-victory-collection": {
+   "first_seen": "2026-12-12T20:20:04Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/megan-rapinoe-nike-victory-collection",
+    "description": "The Nike Victory Collection, designed with Megan Rapinoe, brings football style off the pitch in seven limited-edition pieces. Shop the collection.",
+    "h1": "Megan Rapinoe and Nike Launch the Victory Collection",
+    "title": "The Nike Victory Collection, Designed With Megan Rapinoe. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "bc6e01aa0c9a"
   },
   "https://www.nike.com/il/a/megan-rapinoe-sue-bird-new-victors": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -18721,6 +18889,22 @@
    },
    "seo_checked": "2026-12-11T21:38:13Z",
    "seo_hash": "b0c050292178"
+  },
+  "https://www.nike.com/il/launch/t/garment-study-gyakusou-with-arnaud-lajoie-organiclabzip-pt2": {
+   "first_seen": "2026-12-12T20:20:04Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/garment-study-gyakusou-with-arnaud-lajoie-organiclabzip-pt2",
+    "description": null,
+    "h1": null,
+    "title": "Garment Study: Gyakusou with Arnaud Lajoie [organiclab.zip]. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "ac5a5bbc13cd"
   },
   "https://www.nike.com/il/launch/t/give-fresh-air-air-max-day-2022": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -34540,6 +34724,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/kobe-ad-protro-basketball-shoes-ulc2J7dR": {
+   "first_seen": "2026-12-12T20:20:04Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/kobe-ad-protro-basketball-shoes-ulc2J7dR",
+    "description": "Find the Kobe A.D. Protro Basketball Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Kobe A.D. Protro",
+    "title": "Kobe A.D. Protro Basketball Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "e5a85e870433"
+  },
   "https://www.nike.com/il/t/kobe-christmas-kids-dri-fit-basketball-t-shirt-5d2l3uOF": {
    "first_seen": "2026-12-01T23:22:43Z",
    "http": {
@@ -34879,6 +35079,22 @@
   "https://www.nike.com/il/t/lebron-xxiii-motor-king-older-kids-basketball-shoes-advKSVsh": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/lebron-xxiv-stars-basketball-shoes-j0ag614Z": {
+   "first_seen": "2026-12-12T20:20:04Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/lebron-xxiv-stars-basketball-shoes-j0ag614Z",
+    "description": "Find the LeBron XXIV 'Stars' Basketball Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "LeBron XXIV 'Stars'",
+    "title": "LeBron XXIV 'Stars' Basketball Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_hash": "44851eee7e07"
   },
   "https://www.nike.com/il/t/lebron-xxiv-stars-older-kids-basketball-shoes-yBrUb1lg": {
    "first_seen": "2026-11-17T14:02:01Z",

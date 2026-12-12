@@ -7,6 +7,83 @@
  "events": [
   {
    "asset_type": "product",
+   "date": "2026-12-12T20:20:04Z",
+   "keywords": [
+    "basketball"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "Kobe A.D. Protro",
+    "title": "Kobe A.D. Protro Basketball Shoes. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/kobe-ad-protro-basketball-shoes-ulc2J7dR"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-12T20:20:04Z",
+   "keywords": [
+    "basketball"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "LeBron XXIV 'Stars'",
+    "title": "LeBron XXIV 'Stars' Basketball Shoes. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/lebron-xxiv-stars-basketball-shoes-j0ag614Z"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-12T20:20:04Z",
+   "lastmod": null,
+   "page": {
+    "title": "Garment Study: Gyakusou with Arnaud Lajoie [organiclab.zip]. Nike SNKRS"
+   },
+   "section": "/launch",
+   "type": "added",
+   "url": "https://www.nike.com/il/launch/t/garment-study-gyakusou-with-arnaud-lajoie-organiclabzip-pt2"
+  },
+  {
+   "asset_type": "blog",
+   "date": "2026-12-12T20:20:04Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Megan Rapinoe and Nike Launch the Victory Collection",
+    "title": "The Nike Victory Collection, Designed With Megan Rapinoe. Nike IL"
+   },
+   "section": "/a",
+   "type": "added",
+   "url": "https://www.nike.com/il/a/megan-rapinoe-nike-victory-collection"
+  },
+  {
+   "asset_type": "blog",
+   "date": "2026-12-12T20:20:04Z",
+   "lastmod": null,
+   "page": {
+    "h1": "How to Layer for Cold Weather: The ACG Layering System",
+    "title": "How to Layer for Cold Weather: The ACG Layering System. Nike IL"
+   },
+   "section": "/a",
+   "type": "added",
+   "url": "https://www.nike.com/il/a/how-to-layer-for-cold-weather"
+  },
+  {
+   "asset_type": "blog",
+   "date": "2026-12-12T20:20:04Z",
+   "lastmod": null,
+   "page": {
+    "h1": "The Best Football Boots for Women and Girls",
+    "title": "The Best Nike Football Boots for Women and Girls, by Position, Surface and Foot Shape. Nike IL"
+   },
+   "section": "/a",
+   "type": "added",
+   "url": "https://www.nike.com/il/a/best-soccer-cleats-for-women"
+  },
+  {
+   "asset_type": "product",
    "date": "2026-12-11T21:38:13Z",
    "lastmod": null,
    "page": {
@@ -54409,6 +54486,15 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "added": 6,
+    "keyword_hits": 2
+   },
+   "date": "2026-12-12T20:20:04Z",
+   "status": "ok",
+   "total_urls": 11160
+  },
   {
    "counts": {
     "added": 2,
