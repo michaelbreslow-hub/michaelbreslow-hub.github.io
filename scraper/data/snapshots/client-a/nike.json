@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-12T20:20:04Z",
+  "last_run": "2026-12-13T19:40:00Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -13176,43 +13176,163 @@
   },
   "https://www.nike.com/il/a/how-to-pack-shoes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-pack-shoes",
+    "description": "Save space and avoid unnecessary scuffs with these tips to organise shoes in moving boxes or luggage.",
+    "h1": "How to Pack Shoes for Moving or Travelling",
+    "title": "How to Pack Shoes for Moving and Travelling. Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "b94bbc0cd2b7"
   },
   "https://www.nike.com/il/a/how-to-perfect-your-process": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-perfect-your-process",
+    "description": "We don’t all have a strategic mindset, but you can develop one. Find out how trusting the process can create healthy habits.",
+    "h1": "Take Control of Your Process",
+    "title": "How to Perfect Your Process. Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "100aae447fff"
   },
   "https://www.nike.com/il/a/how-to-pick-the-right-nike-fleece": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-pick-the-right-nike-fleece",
+    "description": "Studio Fleece comes in three weights: light, medium and heavy. Here's how to choose the right one for every facet of your lifestyle.",
+    "h1": "How to Pick the Right Nike Fleece: Your Studio Fleece Guide",
+    "title": "How to Pick the Right Nike Fleece: Your Studio Fleece Guide. Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "f82d95575d9e"
   },
   "https://www.nike.com/il/a/how-to-pick-the-right-running-shoes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-pick-the-right-running-shoes",
+    "description": "These pro pointers will help you find a shoe that fits like a glove, is designed for the workout you’re doing and feels great from the first step of your run to the last.",
+    "h1": "How to Choose the Right Running Shoes: Fit, Cushioning and Support Explained",
+    "title": "How to Pick the Right Running Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "ccbb4bea6a69"
   },
   "https://www.nike.com/il/a/how-to-play-football": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-play-football",
+    "description": "In this beginner's guide to American football, learn the fundamentals of the game, from first downs to extra points.",
+    "h1": "Introduction to American Football: How to Play the Game",
+    "title": "American Football 101: How to Play the Game. Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "ba5cf22dd501"
   },
   "https://www.nike.com/il/a/how-to-play-pickleball": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-play-pickleball",
+    "description": "Experts explain everything to know about pickleball and provide tips on how to play.",
+    "h1": "What Is Pickleball? And how do you play it?",
+    "title": "What Is Pickleball? And How Do You Play It?. Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "69cdb607a6e5"
   },
   "https://www.nike.com/il/a/how-to-play-soccer": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-play-soccer",
+    "description": "Football coaches explain the basics of how to play football.",
+    "h1": "How to Play Football: Rules, Positions and Basics, Explained by Coaches",
+    "title": "How to Play Football, According to Football Coaches. Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "c5be02b6e37d"
   },
   "https://www.nike.com/il/a/how-to-play-volleyball": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-play-volleyball",
+    "description": "Seasoned players provide a quick lesson on how to play volleyball.",
+    "h1": "How to Play Volleyball, According to Pros",
+    "title": "How to Play Volleyball, According to Pros. Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "16dd711ea781"
   },
   "https://www.nike.com/il/a/how-to-prevent-blisters-running": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-prevent-blisters-running",
+    "description": "Plus, learn how to treat them.",
+    "h1": "How to prevent blisters while running",
+    "title": "How to prevent blisters while running . Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "d36a7ed24fa3"
   },
   "https://www.nike.com/il/a/how-to-prevent-common-running-injuries": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-prevent-common-running-injuries",
+    "description": "Runners love to push their mileage and pace, but the more they run, the more likely they are to get injured. Learn the five common mistakes to avoid and how, in order to run healthy for life.",
+    "h1": "Toughen Your Running Bod Against Injury",
+    "title": "How to Prevent Common Running Injuries, According to Experts. Nike IL"
+   },
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "1749a25d65cb"
   },
   "https://www.nike.com/il/a/how-to-prevent-plantar-fasciitis": {
    "first_seen": "2026-09-24T08:34:55Z",

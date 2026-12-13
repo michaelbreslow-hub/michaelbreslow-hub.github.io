@@ -54487,6 +54487,12 @@
  ],
  "runs": [
   {
+   "counts": {},
+   "date": "2026-12-13T19:40:00Z",
+   "status": "ok",
+   "total_urls": 11160
+  },
+  {
    "counts": {
     "added": 6,
     "keyword_hits": 2

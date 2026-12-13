@@ -6,6 +6,53 @@
  },
  "events": [
   {
+   "after": "2026-12-13T08:38:07+00:00",
+   "asset_type": "category",
+   "before": "2026-12-03T07:50:36+00:00",
+   "date": "2026-12-13T19:40:00Z",
+   "page": {
+    "h1": "Up to 60%",
+    "title": "Up to 60% - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Special_Price"
+  },
+  {
+   "after": "2026-12-13T12:00:03+00:00",
+   "asset_type": "other",
+   "before": "2026-12-12T12:00:03+00:00",
+   "date": "2026-12-13T19:40:00Z",
+   "page": {
+    "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/home"
+  },
+  {
+   "after": {
+    "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על Up to 60%, צפו בקטלוג והזמינו בחנות אונליין.",
+    "h1": "Up to 60%",
+    "title": "Up to 60% - New Balance"
+   },
+   "asset_type": "category",
+   "before": {
+    "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על Special Price, צפו בקטלוג והזמינו בחנות אונליין.",
+    "h1": "Special Price",
+    "title": "Special Price - New Balance"
+   },
+   "date": "2026-12-13T19:40:00Z",
+   "fields": [
+    "title",
+    "description",
+    "h1"
+   ],
+   "section": "/shop",
+   "type": "seo_changed",
+   "url": "https://www.newbalance.co.il/en/shop/Special_Price"
+  },
+  {
    "after": "2026-12-12T12:00:03+00:00",
    "asset_type": "other",
    "before": "2026-12-11T12:00:03+00:00",
@@ -3920,6 +3967,15 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "seo_changed": 1,
+    "updated": 2
+   },
+   "date": "2026-12-13T19:40:00Z",
+   "status": "ok",
+   "total_urls": 233
+  },
   {
    "counts": {
     "updated": 1

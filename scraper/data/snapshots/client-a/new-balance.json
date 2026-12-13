@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-25T11:29:53Z",
-  "last_run": "2026-12-12T20:20:04Z",
+  "last_run": "2026-12-13T19:40:00Z",
   "pending_drop": null,
   "sitemaps_fetched": 4
  },
@@ -76,14 +76,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-12T12:00:03+00:00",
+   "lastmod": "2026-12-13T12:00:03+00:00",
    "seo": {
     "canonical": null,
     "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על חנות נעליים, צפו בקטלוג והזמינו בחנות אונליין.",
     "h1": null,
     "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
    },
-   "seo_checked": "2026-12-12T20:20:04Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "9aecbc3943db"
   },
   "https://www.newbalance.co.il/en/inst": {
@@ -1344,15 +1344,15 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-03T07:50:36+00:00",
+   "lastmod": "2026-12-13T08:38:07+00:00",
    "seo": {
     "canonical": "https://www.newbalance.co.il/en/shop/Special_Price",
-    "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על Special Price, צפו בקטלוג והזמינו בחנות אונליין.",
-    "h1": "Special Price",
-    "title": "Special Price - New Balance"
+    "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על Up to 60%, צפו בקטלוג והזמינו בחנות אונליין.",
+    "h1": "Up to 60%",
+    "title": "Up to 60% - New Balance"
    },
-   "seo_checked": "2026-12-04T05:41:05Z",
-   "seo_hash": "3724877a2e55"
+   "seo_checked": "2026-12-13T19:40:00Z",
+   "seo_hash": "05126dc6de68"
   },
   "https://www.newbalance.co.il/en/shop/Special_Price/Special_Lifestyle": {
    "first_seen": "2026-12-04T05:41:05Z",
@@ -1783,7 +1783,7 @@
     "h1": "Hats",
     "title": "Hats - New Balance"
    },
-   "seo_checked": "2026-11-20T13:46:16Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "3fe3d1dcd471"
   },
   "https://www.newbalance.co.il/en/shop/men/Accessories/Socks": {
@@ -1799,7 +1799,7 @@
     "h1": "Socks",
     "title": "Socks - New Balance"
    },
-   "seo_checked": "2026-11-20T13:46:16Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "1dddc98ac078"
   },
   "https://www.newbalance.co.il/en/shop/men/clothing": {
@@ -1815,7 +1815,7 @@
     "h1": "CLOTHING",
     "title": "CLOTHING - New Balance"
    },
-   "seo_checked": "2026-11-20T13:46:16Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "bda9dd44f868"
   },
   "https://www.newbalance.co.il/en/shop/men/clothing/Matching%20Sets": {
@@ -1831,7 +1831,7 @@
     "h1": "Matching Sets",
     "title": "Matching Sets - New Balance"
    },
-   "seo_checked": "2026-11-21T13:11:27Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "e941a3a7a395"
   },
   "https://www.newbalance.co.il/en/shop/men/clothing/New%20Collection": {
@@ -1847,7 +1847,7 @@
     "h1": "New Collection",
     "title": "New Collection - New Balance"
    },
-   "seo_checked": "2026-11-21T13:11:27Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "420649b3afc6"
   },
   "https://www.newbalance.co.il/en/shop/men/clothing/Tech%20Collection": {
@@ -1863,7 +1863,7 @@
     "h1": "Tech Collection",
     "title": "Tech Collection - New Balance"
    },
-   "seo_checked": "2026-11-21T13:11:27Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "74c7fdcf3551"
   },
   "https://www.newbalance.co.il/en/shop/men/clothing/allclothing": {
@@ -1879,7 +1879,7 @@
     "h1": "All clothing",
     "title": "All clothing - New Balance"
    },
-   "seo_checked": "2026-11-21T13:11:27Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "7a2955c8015d"
   },
   "https://www.newbalance.co.il/en/shop/men/clothing/hoodies%26sweatshirts": {
@@ -1895,7 +1895,7 @@
     "h1": "Hoodies & Sweatshirts",
     "title": "Hoodies & Sweatshirts - New Balance"
    },
-   "seo_checked": "2026-11-21T13:11:27Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "fdc4a8df1048"
   },
   "https://www.newbalance.co.il/en/shop/men/clothing/jackets": {
@@ -1911,7 +1911,7 @@
     "h1": "Jackets",
     "title": "Jackets - New Balance"
    },
-   "seo_checked": "2026-11-21T13:11:27Z",
+   "seo_checked": "2026-12-13T19:40:00Z",
    "seo_hash": "9fe867647df0"
   },
   "https://www.newbalance.co.il/en/shop/men/clothing/longsleeveshirts": {
