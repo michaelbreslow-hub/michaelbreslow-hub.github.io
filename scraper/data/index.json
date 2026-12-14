@@ -19,15 +19,19 @@
       "/size-fit"
      ],
      "excluded_urls": 2571,
-     "last_checked": "2026-12-13T19:40:00Z",
-     "last_counts": {},
+     "last_checked": "2026-12-14T21:54:16Z",
+     "last_counts": {
+      "added": 11,
+      "keyword_hits": 11,
+      "removed": 21
+     },
      "name": "Nike",
      "notes": [],
      "sitemap_errors": [],
      "sitemaps_fetched": 13,
      "slug": "nike",
      "status": "ok",
-     "total_urls": 11160
+     "total_urls": 11150
     },
     {
      "asset_types": {},
@@ -39,9 +43,8 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-13T19:40:00Z",
+     "last_checked": "2026-12-14T21:54:16Z",
      "last_counts": {
-      "seo_changed": 1,
       "updated": 2
      },
      "name": "New Balance",
@@ -62,7 +65,7 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-13T19:40:00Z",
+     "last_checked": "2026-12-14T21:54:16Z",
      "last_counts": {},
      "name": "Asics",
      "notes": [
@@ -84,10 +87,10 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-13T19:40:00Z",
+     "last_checked": "2026-12-14T21:54:16Z",
      "last_counts": {
       "keyword_hits": 164,
-      "updated": 1917
+      "updated": 1925
      },
      "name": "Reebok",
      "notes": [],
@@ -107,11 +110,11 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-13T19:40:00Z",
+     "last_checked": "2026-12-14T21:54:16Z",
      "last_counts": {
-      "added": 4,
-      "removed": 17,
-      "updated": 36
+      "added": 1,
+      "removed": 12,
+      "updated": 38
      },
      "name": "Skechers",
      "notes": [],
@@ -119,7 +122,7 @@
      "sitemaps_fetched": 9,
      "slug": "skechers",
      "status": "ok",
-     "total_urls": 5642
+     "total_urls": 5631
     }
    ],
    "id": "client-a",
@@ -133,6 +136,6 @@
    "name": "Client A"
   }
  ],
- "generated_at": "2026-12-13T19:40:00Z",
+ "generated_at": "2026-12-14T21:54:16Z",
  "repo": "michaelbreslow-hub/michaelbreslow-hub.github.io"
 }
