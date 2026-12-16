@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-16T00:52:48Z",
+  "last_run": "2026-12-16T15:44:32Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -13656,43 +13656,163 @@
   },
   "https://www.nike.com/il/a/how-to-start-running": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-start-running",
+    "description": "Creating a running routine might be easier than you'd think. Learn how to get started with these expert-backed tips.",
+    "h1": "How To Start Running: A Beginner's Guide",
+    "title": "The Best Tips To Start Running. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "1b55de9c7fd2"
   },
   "https://www.nike.com/il/a/how-to-start-running-again": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-start-running-again",
+    "description": "Whether you're just starting or returning to action, getting in running shape doesn't have to be a daunting process. Here are some expert tips to help you get (re)started.",
+    "h1": "How to Start Running Again After a Break",
+    "title": "How to Start Running (or Get Back Into It After a Long Break). Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "eee0db595ef1"
   },
   "https://www.nike.com/il/a/how-to-stop-nipples-from-showing-through-sports-bra-naqs": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-stop-nipples-from-showing-through-sports-bra-naqs",
+    "description": "How do I stop my nipples from showing through a sports bra? And how can I support my curves when working out?",
+    "h1": null,
+    "title": "How To Stop Nipples Showing Through Sports Bras. NAQs. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "f1e9102e38dc"
   },
   "https://www.nike.com/il/a/how-to-stop-shoes-from-squeaking": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-stop-shoes-from-squeaking",
+    "description": "Whether the squeak is caused by moisture or stiff seams, use these five solutions to fix squeaking shoes.",
+    "h1": "5 solutions to stop shoes from squeaking",
+    "title": "How to Stop Shoes from Squeaking. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "80915401bd51"
   },
   "https://www.nike.com/il/a/how-to-store-shoes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-store-shoes",
+    "description": "Finding the best way to store your shoes not only reduces clutter and keeps you organised—it can also help you take better care of your footwear.",
+    "h1": "20 expert-approved ideas for storing shoes",
+    "title": "How to Store Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "64a4fd1a4b8c"
   },
   "https://www.nike.com/il/a/how-to-style-baseball-jersey": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-style-baseball-jersey",
+    "description": "Consider this your guide to constructing a fashionable spectator uniform.",
+    "h1": "How to Style a Nike Baseball Jersey",
+    "title": "How to Style a Nike Baseball Jersey. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "d90014788c07"
   },
   "https://www.nike.com/il/a/how-to-style-beanie": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-style-beanie",
+    "description": "Not sure how to style a beanie with your cool-weather fit? Look no further.",
+    "h1": "5 cute outfits with beanies by Nike",
+    "title": "5 cute outfits with beanies by Nike. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "38ddcc32f505"
   },
   "https://www.nike.com/il/a/how-to-style-cargo-pants": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-style-cargo-pants",
+    "description": "All the pockets, please.",
+    "h1": "How to style cargo trousers",
+    "title": "How to style cargo trousers. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "1885997beac5"
   },
   "https://www.nike.com/il/a/how-to-style-hoodie": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-style-hoodie",
+    "description": "Comfort meets style with these cosy hoodies by Nike.",
+    "h1": "How to style a hoodie",
+    "title": "How to style a hoodie . Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "ba126d02f743"
   },
   "https://www.nike.com/il/a/how-to-style-joggers": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-style-joggers",
+    "description": "Jazz up your joggers for a cosy, yet professional look with the help of this guide on how to style joggers for work.",
+    "h1": "How to Style Nike Joggers for Work",
+    "title": "How to Style Joggers for Work. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "2467bf108e26"
   },
   "https://www.nike.com/il/a/how-to-style-leggings": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -17678,6 +17798,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/launch/t/air-force-1-dinner-street-snkrs-shot-in-paris": {
+   "first_seen": "2026-12-16T15:44:32Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/air-force-1-dinner-street-snkrs-shot-in-paris",
+    "description": null,
+    "h1": "Air Force 1 Dinner in Paris",
+    "title": "Air Force 1 Dinner Street SNKRS shot in Paris. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "a9966f7245ec"
+  },
   "https://www.nike.com/il/launch/t/air-force-1-high-alyx-triple-white": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -18113,22 +18249,6 @@
   "https://www.nike.com/il/launch/t/air-jordan-6-travis-scott": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/launch/t/air-jordan-6-white-infrared-white-and-light-crimson-snkrs": {
-   "first_seen": "2026-10-28T10:56:07Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/launch/t/air-jordan-6-white-infrared-white-and-light-crimson-snkrs",
-    "description": null,
-    "h1": "Air Jordan 6 'White Infrared'",
-    "title": "Air Jordan 6 \"White Infrared\" 'White and Light Crimson' (CT8529-105) Release Date. Nike SNKRS"
-   },
-   "seo_checked": "2026-10-28T10:56:07Z",
-   "seo_hash": "250ffde6020e"
   },
   "https://www.nike.com/il/launch/t/air-jordan-9-black-particle-grey-emea": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -23144,10 +23264,6 @@
    "seo_checked": "2026-11-26T14:38:22Z",
    "seo_hash": "d26934d7a58b"
   },
-  "https://www.nike.com/il/t/24-7-perfectstretch-mens-dri-fit-regular-chino-trousers-2f98Tl": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/24-7-perfectstretch-mens-dri-fit-slim-chino-trousers-Z6hPv1": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -25680,6 +25796,22 @@
    "seo_checked": "2026-12-03T04:30:43Z",
    "seo_hash": "75a08735289f"
   },
+  "https://www.nike.com/il/t/air-jordan-1-retro-high-og-womens-shoes-Cik9jll4": {
+   "first_seen": "2026-12-16T15:44:32Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-jordan-1-retro-high-og-womens-shoes-Cik9jll4",
+    "description": "Find the Air Jordan 1 Retro High OG Women's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Air Jordan 1 Retro High OG",
+    "title": "Air Jordan 1 Retro High OG Women's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "7b708f81f8e6"
+  },
   "https://www.nike.com/il/t/air-jordan-3-retro-space-jam-older-kids-shoes-drvidzJH": {
    "first_seen": "2026-10-23T05:20:33Z",
    "http": {
@@ -27576,39 +27708,11 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/brasilia-backpack-medium-24l-0Ep9xfhG": {
-   "first_seen": "2026-10-02T05:06:40Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/brasilia-backpack-medium-24l-0Ep9xfhG",
-    "description": "Find the Nike Brasilia Backpack (Medium, 24L) at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Brasilia",
-    "title": "Nike Brasilia Backpack (Medium, 24L). Nike IL"
-   },
-   "seo_checked": "2026-10-02T05:06:40Z",
-   "seo_hash": "9fccf75766f4"
-  },
-  "https://www.nike.com/il/t/brasilia-drawstring-bag-18l-8olZLi53": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/brasilia-jdi-older-kids-mini-backpack-11l-vJv3Q8": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/brasilia-kids-backpack-18l-l6P4R5": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/brasilia-shoe-bag-FD6TJhJt": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/brasilia-training-duffel-bag-large-95l-Fkek0agd": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -28211,10 +28315,6 @@
    },
    "seo_checked": "2026-10-23T05:20:33Z",
    "seo_hash": "b2af7d7a0dec"
-  },
-  "https://www.nike.com/il/t/chelsea-fc-older-kids-nike-football-synthetic-fill-hooded-jacket-VYZbafNN": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
   },
   "https://www.nike.com/il/t/chelsea-fc-older-kids-nike-football-t-shirt-IEBVTBWV": {
    "first_seen": "2026-10-22T05:21:45Z",
@@ -30740,22 +30840,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/fly-leather-trapper-cap-eSWYjugs": {
-   "first_seen": "2026-10-06T05:07:18Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/fly-leather-trapper-cap-eSWYjugs",
-    "description": "Find the Nike Fly Leather Trapper Cap at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Fly",
-    "title": "Nike Fly Leather Trapper Cap. Nike IL"
-   },
-   "seo_checked": "2026-10-06T05:07:18Z",
-   "seo_hash": "999538009e38"
-  },
   "https://www.nike.com/il/t/fly-unstructured-nike-tech-cap-ISsdJAcI": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -32520,10 +32604,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/jordan-brooklyn-mens-diamond-mesh-shorts-VvZCtiYT": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/jordan-brooklyn-mens-draft-trousers-xjt9nN": {
    "first_seen": "2026-11-11T12:19:35Z",
    "lastmod": null
@@ -33711,22 +33791,6 @@
    },
    "seo_checked": "2026-11-23T15:35:51Z",
    "seo_hash": "5d0ed3fb66d2"
-  },
-  "https://www.nike.com/il/t/jordan-flight-womens-long-sleeve-mesh-top-6rQOJGOP": {
-   "first_seen": "2026-10-13T05:09:48Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/jordan-flight-womens-long-sleeve-mesh-top-6rQOJGOP",
-    "description": "Find the Jordan Flight Women's Long-Sleeve Mesh Top at Nike.com. Shop online at Nike.com.",
-    "h1": "Jordan Flight",
-    "title": "Jordan Flight Women's Long-Sleeve Mesh Top. Nike IL"
-   },
-   "seo_checked": "2026-10-13T05:09:48Z",
-   "seo_hash": "aa46371177d1"
   },
   "https://www.nike.com/il/t/jordan-flight-womens-long-sleeve-waffle-realtree-top-uLckolkq": {
    "first_seen": "2026-11-17T14:02:01Z",
@@ -34932,6 +34996,22 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/kd-x-nocta-mens-single-leg-tights-right-KmHCiK9L": {
+   "first_seen": "2026-12-16T15:44:32Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/kd-x-nocta-mens-single-leg-tights-right-KmHCiK9L",
+    "description": "Find the KD x NOCTA Men's Single-Leg Tights (Right) at Nike.com. Shop online at Nike.com.",
+    "h1": "KD x NOCTA",
+    "title": "KD x NOCTA Men's Single-Leg Tights (Right). Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "d5a89d3f66da"
+  },
   "https://www.nike.com/il/t/kd-x-nocta-nike-mens-2-in-1-shorts-UmcnlakU": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -35763,6 +35843,22 @@
    },
    "seo_checked": "2026-10-20T05:19:59Z",
    "seo_hash": "9fb165c896ad"
+  },
+  "https://www.nike.com/il/t/los-angeles-lakers-standard-issue-mens-fleece-basketball-hoodie-JuG5SkN5": {
+   "first_seen": "2026-12-16T15:44:32Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/los-angeles-lakers-standard-issue-mens-fleece-basketball-hoodie-JuG5SkN5",
+    "description": "Find the Los Angeles Lakers Standard Issue Men's Fleece Basketball Hoodie at Nike.com. Shop online at Nike.com.",
+    "h1": "Los Angeles Lakers Standard Issue",
+    "title": "Los Angeles Lakers Standard Issue Men's Fleece Basketball Hoodie. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "c4a92f41995d"
   },
   "https://www.nike.com/il/t/los-angeles-lakers-standard-issue-mens-fleece-basketball-trousers-ZLK5Bh8U": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -39252,6 +39348,22 @@
    "seo_checked": "2026-11-23T15:35:51Z",
    "seo_hash": "3be2eb7031d6"
   },
+  "https://www.nike.com/il/t/paris-saint-germain-strike-third-mens-jordan-dri-fit-football-knit-shorts-q4vPklqX": {
+   "first_seen": "2026-12-16T15:44:32Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/paris-saint-germain-strike-third-mens-jordan-dri-fit-football-knit-shorts-q4vPklqX",
+    "description": "Find the Paris Saint-Germain Strike Third Men's Jordan Dri-FIT Football Knit Shorts at Nike.com. Shop online at Nike.com.",
+    "h1": "Paris Saint-Germain Strike Third",
+    "title": "Paris Saint-Germain Strike Third Men's Jordan Dri-FIT Football Knit Shorts. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "67b203425c55"
+  },
   "https://www.nike.com/il/t/paris-saint-germain-strike-third-mens-jordan-dri-fit-football-short-sleeve-top-NqyXqsuU": {
    "first_seen": "2026-11-23T15:35:51Z",
    "http": {
@@ -40376,10 +40488,6 @@
    "seo_checked": "2026-11-18T13:36:41Z",
    "seo_hash": "b5061b9902b7"
   },
-  "https://www.nike.com/il/t/rival-womens-ultrahigh-support-padded-sports-bra-aGaHvd5c": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/romaleos-4-weightlifting-shoes-f1nCw3": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -41279,22 +41387,6 @@
    },
    "seo_checked": "2026-12-07T16:34:17Z",
    "seo_hash": "8bf1ef134f0d"
-  },
-  "https://www.nike.com/il/t/sportswear-club-mens-therma-fit-parka-VbcL6F": {
-   "first_seen": "2026-12-07T16:34:17Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/sportswear-club-mens-therma-fit-parka-VbcL6F",
-    "description": "Find the Nike Sportswear Club Men's Therma-FIT Parka at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Sportswear Club",
-    "title": "Nike Sportswear Club Men's Therma-FIT Parka. Nike IL"
-   },
-   "seo_checked": "2026-12-07T16:34:17Z",
-   "seo_hash": "a599240bcbe2"
   },
   "https://www.nike.com/il/t/sportswear-club-mens-therma-fit-top-iqoy9M8b": {
    "first_seen": "2026-11-03T12:33:32Z",
@@ -42232,10 +42324,6 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/sportswear-womens-oversized-fleece-top-Po8C4CmR": {
-   "first_seen": "2026-10-22T05:21:45Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/sportswear-womens-oversized-high-waisted-balloon-tracksuit-bottoms-YvznzeIc": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -43132,10 +43220,6 @@
    "seo_checked": "2026-11-05T12:52:43Z",
    "seo_hash": "3a2123a0b5cc"
   },
-  "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-full-zip-hoodie-b5mXSpmP": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-high-rise-oversized-cuffed-trousers-bkaitP1a": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -43580,9 +43664,21 @@
    "seo_checked": "2026-10-11T05:07:15Z",
    "seo_hash": "9dbf46ff47fc"
   },
-  "https://www.nike.com/il/t/swoosh-womens-medium-support-non-padded-sports-bra-FW1i93IK": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+  "https://www.nike.com/il/t/swoosh-womens-dri-fit-running-trousers-OSzEgret": {
+   "first_seen": "2026-12-16T15:44:32Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/swoosh-womens-dri-fit-running-trousers-OSzEgret",
+    "description": "Find the Nike Swoosh Women's Dri-FIT Running Trousers at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Swoosh",
+    "title": "Nike Swoosh Women's Dri-FIT Running Trousers. Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "6944bd3429f3"
   },
   "https://www.nike.com/il/t/swoosh-womens-medium-support-padded-sports-bra-plus-size-sXgBV2": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -44896,10 +44992,6 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/utility-elite-backpack-37l-FLcfhJ": {
-   "first_seen": "2026-11-26T14:38:22Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/utility-power-2-duffel-bag-small-31l-6m16CF": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -45084,6 +45176,22 @@
    "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "a1018d05398e"
   },
+  "https://www.nike.com/il/t/vaporfast-grip-crew-football-socks-1-pair-Rw7Bs0uw": {
+   "first_seen": "2026-12-16T15:44:32Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/vaporfast-grip-crew-football-socks-1-pair-Rw7Bs0uw",
+    "description": "Find the Nike VaporFast Grip Crew Football Socks (1 Pair) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike VaporFast Grip",
+    "title": "Nike VaporFast Grip Crew Football Socks (1 Pair). Nike IL"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "b06a1d5263c6"
+  },
   "https://www.nike.com/il/t/vaporfly-4-glam-mens-road-racing-shoes-ClbmqftI": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -45218,10 +45326,6 @@
   },
   "https://www.nike.com/il/t/victory-womens-dress-ZbBFNz": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/victory-womens-dri-fit-1-4-zip-golf-top-g7wnqF": {
-   "first_seen": "2026-12-04T05:41:05Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/victory-womens-dri-fit-flouncy-tennis-skirt-dKTPjF": {

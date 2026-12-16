@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-25T11:29:53Z",
-  "last_run": "2026-12-16T00:52:48Z",
+  "last_run": "2026-12-16T15:44:32Z",
   "pending_drop": null,
   "sitemaps_fetched": 9
  },
@@ -10512,35 +10512,131 @@
   },
   "https://www.skechers.com/comfy-flex-4.0---dream-stride/304061L.html": {
    "first_seen": "2026-10-12T05:09:45Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/comfy-flex-4.0---dream-stride/304061L_BLMT.html",
+    "description": "Free Shipping with our free loyalty program. Play all-day with sporty comfort in Skechers Comfy Flex 4.0 - Dream Stride. This Skechers adaptive closure design features a sparkle mesh and glitter synthetic patent upper with fixed stretch laces and an adjustable instep strap.",
+    "h1": "Comfy Flex 4.0 - Dream Stride",
+    "title": "Comfy Flex 4.0 - Dream Stride"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "cc8e33a9e770"
   },
   "https://www.skechers.com/community-discounts": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": "2024-10-04T18:29:13+00:00"
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": "2024-10-04T18:29:13+00:00",
+   "seo": {
+    "canonical": "https://www.skechers.com/community-discounts",
+    "description": "SKECHERS 20% off for community heroes & students! Exclusive online discount for military, healthcare, first responders, teachers & students. Verify with ID.me",
+    "h1": "COMMUNITY DISCOUNTS",
+    "title": "Discounts for Military, Students, Teachers, & Nurses | SKECHERS"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "45841c5e6e2d"
   },
   "https://www.skechers.com/commuter-backpack/SKCHP003.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/commuter-backpack/SKCHP003_NVY.html",
+    "description": "Free Shipping with our free loyalty program. Organize your essentials in sporty everyday comfort and support with Skechers Commuter Backpack. This multi-compartment backpack features a zipped main compartment as well as 3 front compartments with internal zipped mesh pockets, mesh water bottle pocket",
+    "h1": "Commuter Backpack",
+    "title": "Commuter Backpack"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "3043044378fe"
   },
   "https://www.skechers.com/commuter-backpack/SKCHP003_NVY.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/commuter-backpack/SKCHP003_NVY.html",
+    "description": "Free Shipping with our free loyalty program. Organize your essentials in sporty everyday comfort and support with Skechers Commuter Backpack. This multi-compartment backpack features a zipped main compartment as well as 3 front compartments with internal zipped mesh pockets, mesh water bottle pocket",
+    "h1": "Commuter Backpack",
+    "title": "Commuter Backpack"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "3043044378fe"
   },
   "https://www.skechers.com/construction-styles": {
    "first_seen": "2026-10-04T10:58:27Z",
-   "lastmod": "2026-10-23T18:57:15+00:00"
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": "2026-10-23T18:57:15+00:00",
+   "seo": {
+    "canonical": "https://www.skechers.com/construction-styles",
+    "description": "Free Shipping & more with Skechers Plus, our free loyalty program. Comfortable & innovative footwear for men, women, & kids. From casual to performance or school to work, Skechers has you covered.",
+    "h1": null,
+    "title": "Construction Styles | SKECHERS"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "ec5545b692cd"
   },
   "https://www.skechers.com/contour-foam---cozy-fit%C2%A0soft-serenity/150927.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/contour-foam---cozy-fit%C2%A0soft-serenity/150927_TPE.html",
+    "description": "Free Shipping with our free loyalty program. Slide into innovative style and ultimate comfort with Skechers Contour Foam&#153; - Cozy Fit&reg; Soft Serenity. This breathable open-back mule sneaker features an air-quilted corduroy and synthetic overlay upper with no-tie stretch laces, Contour Foam&#1",
+    "h1": "Contour Foam - Cozy Fit Soft Serenity",
+    "title": "Contour Foam - Cozy Fit Soft Serenity"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "555b82b3fe81"
   },
   "https://www.skechers.com/contour-foam---cozy-fit-forever-dream/150509.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/contour-foam---cozy-fit-forever-dream/150509_WTRG.html",
+    "description": "Free Shipping with our free loyalty program. Slide into innovative style and ultimate comfort with Skechers Contour Foam&#153; - Cozy Fit&reg; Forever Dream. This open-back mule sneaker features a duraleather and air-quilted Cozy Fit&reg; upper with tied-off stretch laces, Contour Foam&#153; midsole",
+    "h1": "Contour Foam - Cozy Fit Forever Dream",
+    "title": "Contour Foam - Cozy Fit Forever Dream"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "60866d2f13ef"
   },
   "https://www.skechers.com/contour-foam---cozy-fit-pure-comfort/150926.html": {
    "first_seen": "2026-09-25T11:29:53Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.skechers.com/contour-foam---cozy-fit-pure-comfort/150926_NAT.html",
+    "description": "Free Shipping with our free loyalty program. Slide into innovative style and ultimate comfort with Skechers Contour Foam&#153; - Cozy Fit&reg; Pure Comfort. This open-back mule sneaker features a Cozy Fit&reg; corduroy and suede upper with tied-off stretch laces, Contour Foam&#153; midsole cushionin",
+    "h1": "Contour Foam - Cozy Fit Pure Comfort",
+    "title": "Contour Foam - Cozy Fit Pure Comfort"
+   },
+   "seo_checked": "2026-12-16T15:44:32Z",
+   "seo_hash": "24a0857ed47b"
   },
   "https://www.skechers.com/contour-foam---cozy-fit-pure-comfort/150926_BBK.html": {
    "first_seen": "2026-09-25T11:29:53Z",

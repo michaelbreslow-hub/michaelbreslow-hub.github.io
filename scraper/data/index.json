@@ -19,10 +19,11 @@
       "/size-fit"
      ],
      "excluded_urls": 2571,
-     "last_checked": "2026-12-16T00:52:48Z",
+     "last_checked": "2026-12-16T15:44:32Z",
      "last_counts": {
-      "added": 10,
-      "keyword_hits": 4
+      "added": 7,
+      "keyword_hits": 7,
+      "removed": 17
      },
      "name": "Nike",
      "notes": [],
@@ -30,7 +31,7 @@
      "sitemaps_fetched": 13,
      "slug": "nike",
      "status": "ok",
-     "total_urls": 11160
+     "total_urls": 11150
     },
     {
      "asset_types": {},
@@ -42,7 +43,7 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-16T00:52:48Z",
+     "last_checked": "2026-12-16T15:44:32Z",
      "last_counts": {
       "updated": 1
      },
@@ -64,7 +65,7 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-16T00:52:48Z",
+     "last_checked": "2026-12-16T15:44:32Z",
      "last_counts": {},
      "name": "Asics",
      "notes": [
@@ -86,11 +87,10 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-16T00:52:48Z",
+     "last_checked": "2026-12-16T15:44:32Z",
      "last_counts": {
-      "keyword_hits": 165,
-      "seo_changed": 1,
-      "updated": 1929
+      "keyword_hits": 163,
+      "updated": 1914
      },
      "name": "Reebok",
      "notes": [],
@@ -110,13 +110,8 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-16T00:52:48Z",
-     "last_counts": {
-      "added": 27,
-      "keyword_hits": 3,
-      "removed": 43,
-      "updated": 36
-     },
+     "last_checked": "2026-12-16T15:44:32Z",
+     "last_counts": {},
      "name": "Skechers",
      "notes": [],
      "sitemap_errors": [],
@@ -137,6 +132,6 @@
    "name": "Client A"
   }
  ],
- "generated_at": "2026-12-16T00:52:48Z",
+ "generated_at": "2026-12-16T15:44:32Z",
  "repo": "michaelbreslow-hub/michaelbreslow-hub.github.io"
 }
