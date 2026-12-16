@@ -7,6 +7,138 @@
  "events": [
   {
    "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "keywords": [
+    "basketball"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "Kobe",
+    "title": "Kobe Men's Pullover Basketball Hoodie. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/kobe-mens-pullover-basketball-hoodie-3Mni7qXT"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "keywords": [
+    "running"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Miler Aerolayer",
+    "title": "Nike Miler Aerolayer Men's Therma-FIT Running Jacket. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/miler-aerolayer-mens-therma-fit-running-jacket-TUJc2KUc"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "lastmod": null,
+   "page": {
+    "h1": "NikeSKIMS Crunchy Nylon",
+    "title": "NikeSKIMS Crunchy Nylon Women's Cropped Jacket. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/nikeskims-crunchy-nylon-womens-cropped-jacket-oNtlHoAG"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "lastmod": null,
+   "page": {
+    "h1": "NikeSKIMS Sherpa",
+    "title": "NikeSKIMS Sherpa Women's Oversized Full-Zip Hooded Jacket. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/nikeskims-sherpa-womens-oversized-full-zip-hooded-jacket-FQ3lgk05"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "lastmod": null,
+   "page": {
+    "h1": "NikeSKIMS Stretch Knit",
+    "title": "NikeSKIMS Stretch Knit Women's Oversized Wide-Leg Trousers. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/nikeskims-stretch-knit-womens-oversized-wide-leg-trousers-vJ8C3BYk"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Varsity Elite",
+    "title": "Nike Varsity Elite Printed Backpack (32L). Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/varsity-elite-printed-backpack-32l-dM3OQlPJ"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "keywords": [
+    "running"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "Nike AeroSwift",
+    "title": "Nike AeroSwift Men's Dri-FIT ADV Running Vest. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/aeroswift-mens-dri-fit-adv-running-vest-eV5cQVI2"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "keywords": [
+    "running"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Miler",
+    "title": "Nike Miler Men's Dri-FIT UV Protection Winterized Running Top. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/miler-mens-dri-fit-uv-protection-winterized-running-top-o6d6TsqX"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike P-6000",
+    "title": "Nike P-6000 Men's Shoes. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/p-6000-mens-shoes-lCgMxpmH"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-16T00:52:48Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Studio Fleece Medium Weight",
+    "title": "Nike Studio Fleece Medium Weight Women's Oversized Full-Zip Cropped Hoodie. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-oversized-full-zip-cropped-hoodie-WmRCtrPa"
+  },
+  {
+   "asset_type": "product",
    "date": "2026-12-14T21:54:16Z",
    "keywords": [
     "jordan"
@@ -54863,6 +54995,15 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "added": 10,
+    "keyword_hits": 4
+   },
+   "date": "2026-12-16T00:52:48Z",
+   "status": "ok",
+   "total_urls": 11160
+  },
   {
    "counts": {
     "added": 11,

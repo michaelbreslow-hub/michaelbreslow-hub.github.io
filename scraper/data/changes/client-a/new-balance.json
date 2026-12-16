@@ -6,6 +6,18 @@
  },
  "events": [
   {
+   "after": "2026-12-15T12:00:03+00:00",
+   "asset_type": "other",
+   "before": "2026-12-14T12:00:05+00:00",
+   "date": "2026-12-16T00:52:48Z",
+   "page": {
+    "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/home"
+  },
+  {
    "after": "2026-12-13T12:41:19+00:00",
    "asset_type": "category",
    "before": "2026-12-13T08:38:07+00:00",
@@ -3992,6 +4004,14 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "updated": 1
+   },
+   "date": "2026-12-16T00:52:48Z",
+   "status": "ok",
+   "total_urls": 233
+  },
   {
    "counts": {
     "updated": 2
