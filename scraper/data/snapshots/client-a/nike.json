@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-16T15:44:32Z",
+  "last_run": "2026-12-17T11:23:49Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -13816,43 +13816,163 @@
   },
   "https://www.nike.com/il/a/how-to-style-leggings": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-style-leggings",
+    "description": "Check out these six outfit ideas that feature the most versatile comfy trousers.",
+    "h1": "How to Style Leggings for a Day Out",
+    "title": "How to Style Leggings for a Day Out. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "8027157c1a83"
   },
   "https://www.nike.com/il/a/how-to-style-oversized-shirt": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-style-oversized-shirt",
+    "description": "Follow these five tips on how to style an oversized T-shirt, so you can head into the gym, your favourite restaurant or work with utmost confidence in your look.",
+    "h1": "How to Style Your Nike Oversized T-shirt",
+    "title": "How to Style a Nike Oversized T-shirt. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "96ac21ed4e5b"
   },
   "https://www.nike.com/il/a/how-to-style-sweatpants": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-style-sweatpants",
+    "description": "Learn how to style tracksuit bottoms for just about any occasion, here.",
+    "h1": "How to Style Nike Tracksuit Bottoms",
+    "title": "What to Wear With Tracksuit Bottoms. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "b4399cd7118d"
   },
   "https://www.nike.com/il/a/how-to-swim-faster": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-swim-faster",
+    "description": "How can you get faster at swimming? Here’s what to do to improve your speed in the water.",
+    "h1": "How To Swim Faster, According to Coaches",
+    "title": "How To Swim Faster, According to Coaches. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "06588f81cbb6"
   },
   "https://www.nike.com/il/a/how-to-tape-an-ankle": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-tape-an-ankle",
+    "description": "You may have noticed athletes wearing strips of tape around their ankles, knees or shoulders. But what is kinesiology tape—and how should you use it?",
+    "h1": "What Is Kinesiology Tape and How Should You Use It?",
+    "title": "What's Kinesiology Tape and How Should You Use It?. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "c38110444e0e"
   },
   "https://www.nike.com/il/a/how-to-tie-shoelaces": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-tie-shoelaces",
+    "description": "Here are 4 of the most common ways to tie shoelaces. Follow this visual guide to learn the basics of tying a secure knot for casual shoes.",
+    "h1": "4 Common Ways to Tie Shoelaces for a Casual, Secure Fit",
+    "title": "How to Tie Shoelaces. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "c50c93655ec9"
   },
   "https://www.nike.com/il/a/how-to-train-for-a-triathlon": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-train-for-a-triathlon",
+    "description": "Experts explain exactly how long you should plan to train for a triathlon and even offer sample plans to help get you started.",
+    "h1": "How To Train for a Triathlon, According to Coaches",
+    "title": "How to Train for a Triathlon, According to Coaches. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "75ca8058afa1"
   },
   "https://www.nike.com/il/a/how-to-train-in-a-mask": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-train-in-a-mask",
+    "description": "During indoor exercise, masks are even more important to reduce the spread of airborne particles throughout a gym. Here's how to make the most of it.",
+    "h1": "Make the Most of Training in a Mask",
+    "title": "How to Workout in a Face Mask. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "104b21cfd197"
   },
   "https://www.nike.com/il/a/how-to-uncrease-shoes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-uncrease-shoes",
+    "description": "The bad news about wearing your shoes: you’re going to crease them. The good news: you don’t have to settle for a shoe crease. You can make them disappear.",
+    "h1": "How to Remove Creases and Wrinkles from Shoes",
+    "title": "How to Remove Creases and Wrinkles From Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "76d0f7e316e6"
   },
   "https://www.nike.com/il/a/how-to-use-compression-sleeve": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-use-compression-sleeve",
+    "description": "What do compression sleeves do? What are the benefits? How do you wear them? We answer these questions and more.",
+    "h1": "7 Common Questions About Using a Compression Sleeve",
+    "title": "How to Use a Compression Sleeve. Nike IL"
+   },
+   "seo_checked": "2026-12-17T11:23:49Z",
+   "seo_hash": "dec899e76fc2"
   },
   "https://www.nike.com/il/a/how-to-use-foam-roller": {
    "first_seen": "2026-09-24T08:34:55Z",
