@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-18T10:54:17Z",
+  "last_run": "2026-12-19T10:25:47Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -14136,43 +14136,163 @@
   },
   "https://www.nike.com/il/a/how-to-wash-white-clothes": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-to-wash-white-clothes",
+    "description": "Follow these easy cleaning tips to keep white clothes looking fresh.",
+    "h1": "How to Wash White Clothes",
+    "title": "How to Wash White Clothes. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "f066b07dab26"
   },
   "https://www.nike.com/il/a/how-we-play-road-tennis": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-we-play-road-tennis",
+    "description": "This episode of How We Play features ‘Road Tennis.’ A lively alternative to playing tennis on the lawn, but more importantly, a vital part of Barbados street culture.",
+    "h1": "How We Play: Road Tennis",
+    "title": "How We Play: Road Tennis in Barbados . Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "311716d35973"
   },
   "https://www.nike.com/il/a/how-we-play-six-man-football": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-we-play-six-man-football",
+    "description": "Six-man football, a high-scoring version of typical American football, keeps Friday night traditions alive in Marfa, a Texas town that’s changing fast. Read about the history of the game and how it’s keeping this close-knit community connected.",
+    "h1": "How We Play: 6-Man American Football",
+    "title": "How We Play: Six-Man Football . Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "69a91d8908dd"
   },
   "https://www.nike.com/il/a/how-weight-and-bmi-impacts-fertility": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-weight-and-bmi-impacts-fertility",
+    "description": "Body mass index, or BMI, isn’t necessarily a legitimate factor in fertility, and obsessing over it can be counterproductive. These experts tell us why eating nutrient-rich foods, learning to cope with stress and allowing your body to effectively recover from exercise should be the focus instead.",
+    "h1": "It's Time to Drop BMI From the Fertility Conversation",
+    "title": "Why You Shouldn’t Focus on BMI When Trying to Conceive. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "0302f0ee6c4a"
   },
   "https://www.nike.com/il/a/how-working-late-affects-sleep": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/how-working-late-affects-sleep",
+    "description": "If your workload has you plugging away up until bedtime, try these three expert-backed tips to get more and better sleep.",
+    "h1": "Stop Letting Work Sabotage Your Sleep",
+    "title": "How to Get Better Sleep Even If You’re Working Late. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "58e776a38b53"
   },
   "https://www.nike.com/il/a/huarache-history": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/huarache-history",
+    "description": "All the details of this most unique basketball shoe.",
+    "h1": "The history of the Huarache",
+    "title": "The history of the Nike Huarache. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "f35a956a5bff"
   },
   "https://www.nike.com/il/a/i-am-first-nathan-feliot": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/i-am-first-nathan-feliot",
+    "description": "In this episode of I Am First, learn how Nathan Féliot found himself, silenced stereotypes and became the first dancer in his family.",
+    "h1": "To Reach the Stage, This Dancer First Found Himself, Then Silenced Stereotypes",
+    "title": "I Am First: Nathan Féliot Found Himself Through Dance . Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "90e9fb636554"
   },
   "https://www.nike.com/il/a/ice-bath-recovery": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/ice-bath-recovery",
+    "description": "Here's how cold water immersion can support athletic performance—and overall health.",
+    "h1": "5 ice bath recovery benefits you need to know about",
+    "title": "5 ice bath recovery benefits you need to know about. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "e418be08a14b"
   },
   "https://www.nike.com/il/a/improve-agility-to-prevent-injury-and-maximise-performance": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/improve-agility-to-prevent-injury-and-maximise-performance",
+    "description": "Agility training is a key element to keeping your mental and physical skills sharp. Get tips to improve your agility to help prevent injury and allow you to play in top form.",
+    "h1": "The Skill You Need to Stay Forever Young",
+    "title": "How Improving Agility Can Prevent Injury and Maximise Performance. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "0671e99add4a"
   },
   "https://www.nike.com/il/a/improve-your-gut-health": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/improve-your-gut-health",
+    "description": "Discover the power of your GI tract, then use it to maximise your wellness potential with these six expert-backed tips.",
+    "h1": "Get Your Gut in Gear to Feel Great",
+    "title": "How Gut Health Impacts Overall Health. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "a215a79c134e"
   },
   "https://www.nike.com/il/a/in-good-company-female-boxing-club": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -22235,6 +22355,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/launch/t/tekken-king-collection-snkrs": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/tekken-king-collection-snkrs",
+    "description": null,
+    "h1": null,
+    "title": "Nike x Tekken 'King' Collection . Nike SNKRS"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "31d36513c4fa"
+  },
   "https://www.nike.com/il/launch/t/test-shirt-emea": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -24684,6 +24820,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/acg-stuff-sack-3-pack-djA9ovWs": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/acg-stuff-sack-3-pack-djA9ovWs",
+    "description": "Find the ACG Stuff Sack 3-Pack at Nike.com. Shop online at Nike.com.",
+    "h1": "ACG",
+    "title": "ACG Stuff Sack 3-Pack. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "77e3c81b5818"
+  },
   "https://www.nike.com/il/t/acg-trailwind-mens-storm-fit-adv-jacket-ZMzsWCo9": {
    "first_seen": "2026-11-20T13:46:16Z",
    "http": {
@@ -25096,22 +25248,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/aeroswift-mens-storm-fit-aerogami-running-jacket-GwZmSW": {
-   "first_seen": "2026-11-03T12:33:32Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/aeroswift-mens-storm-fit-aerogami-running-jacket-GwZmSW",
-    "description": "Find the Nike AeroSwift Men's Storm-FIT Aerogami Running Jacket at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike AeroSwift",
-    "title": "Nike AeroSwift Men's Storm-FIT Aerogami Running Jacket. Nike IL"
-   },
-   "seo_checked": "2026-11-03T12:33:32Z",
-   "seo_hash": "0c3a406e4da6"
-  },
   "https://www.nike.com/il/t/aeroswift-womens-dri-fit-adv-brief-lined-running-shorts-GzZYdqhA": {
    "first_seen": "2026-11-09T13:31:40Z",
    "http": {
@@ -25171,22 +25307,6 @@
   "https://www.nike.com/il/t/af1-type-mens-shoe-0jhCP9": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/t/afc-richmond-2026-stadium-third-womens-nike-dri-fit-football-replica-shirt-CCtFynlZ": {
-   "first_seen": "2026-09-25T05:05:45Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/afc-richmond-2026-stadium-third-womens-nike-dri-fit-football-replica-shirt-CCtFynlZ",
-    "description": "Find the AFC Richmond 2026 Stadium Third Women's Nike Dri-FIT Football Replica Shirt at Nike.com. Shop online at Nike.com.",
-    "h1": "AFC Richmond 2026 Stadium Third",
-    "title": "AFC Richmond 2026 Stadium Third Women's Nike Dri-FIT Football Replica Shirt. Nike IL"
-   },
-   "seo_checked": "2026-09-25T05:05:45Z",
-   "seo_hash": "cce3c5db9cf8"
   },
   "https://www.nike.com/il/t/after-dark-tour-unstructured-dri-fit-club-cap-L9NtTz": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -27296,10 +27416,6 @@
    "seo_checked": "2026-11-14T11:53:15Z",
    "seo_hash": "9c5f25c2e290"
   },
-  "https://www.nike.com/il/t/apex-dri-fit-bucket-hat-dkr7v1": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/apex-futura-washed-bucket-hat-Hpx12f": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -28636,22 +28752,6 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/chelsea-fc-club-mens-nike-football-joggers-X764I8Jz": {
-   "first_seen": "2026-11-18T13:36:41Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/chelsea-fc-club-mens-nike-football-joggers-X764I8Jz",
-    "description": "Find the Chelsea F.C. Club Men's Nike Football Joggers at Nike.com. Shop online at Nike.com.",
-    "h1": "Chelsea F.C. Club",
-    "title": "Chelsea F.C. Club Men's Nike Football Joggers. Nike IL"
-   },
-   "seo_checked": "2026-11-18T13:36:41Z",
-   "seo_hash": "8c18fdc16792"
-  },
   "https://www.nike.com/il/t/chelsea-fc-club-mens-nike-football-pullover-hoodie-SOOLpTfU": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -29403,6 +29503,22 @@
   "https://www.nike.com/il/t/club-rules-mens-trench-coat-2QkGHHBa": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/club-structured-dri-fit-cap-with-metal-futura-logo-R2CW2zku": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/club-structured-dri-fit-cap-with-metal-futura-logo-R2CW2zku",
+    "description": "Find the Nike Club Structured Dri-FIT Cap with Metal Futura Logo at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Club",
+    "title": "Nike Club Structured Dri-FIT Cap with Metal Futura Logo. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "f0171a4749cf"
   },
   "https://www.nike.com/il/t/club-structured-racing-cap-R2VEf7dd": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -30248,10 +30364,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/erling-haaland-academy-older-kids-nike-dri-fit-football-shorts-7VW3Q79y": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/erling-haaland-academy-older-kids-nike-dri-fit-football-top-GB8j8rkN": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -30498,10 +30610,6 @@
   },
   "https://www.nike.com/il/t/fairway-fresh-mens-dri-fit-golf-shorts-cJggUcNg": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/fairway-fresh-mens-dri-fit-oversized-golf-wind-vest-gWzZ7yIB": {
-   "first_seen": "2026-11-26T14:38:22Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/fairway-fresh-mens-dri-fit-panel-loose-golf-polo-lHc4fNUj": {
@@ -30905,10 +31013,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/fc-barcelona-strike-away-mens-kobe-dri-fit-football-knit-drill-top-P8BPEBEl": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/fc-barcelona-strike-away-mens-kobe-dri-fit-football-knit-pre-match-drill-top-Gugdkx7h": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -31428,6 +31532,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/fly-dri-fit-unstructured-running-swoosh-cap-3rtOcozf": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/fly-dri-fit-unstructured-running-swoosh-cap-3rtOcozf",
+    "description": "Find the Nike Fly Dri-FIT Unstructured Running Swoosh Cap at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Fly",
+    "title": "Nike Fly Dri-FIT Unstructured Running Swoosh Cap. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "7a4876f16fc6"
+  },
   "https://www.nike.com/il/t/fly-dri-fit-unstructured-swoosh-cap-sHKtCV": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -31736,10 +31856,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/fundamental-weighted-skipping-rope-4lgVKM": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/giannis-antetokounmpo-greece-limited-road-mens-nike-basketball-replica-jersey-W6Gd0p": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -31963,10 +32079,6 @@
    },
    "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "0f2786e36eb0"
-  },
-  "https://www.nike.com/il/t/gt-cut-4-cade-cunningham-basketball-shoes-dQdFSLQM": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
   },
   "https://www.nike.com/il/t/gt-cut-4-paige-bueckers-basketball-shoes-ZEnOLmqg": {
    "first_seen": "2026-11-26T14:38:22Z",
@@ -32566,10 +32678,6 @@
   },
   "https://www.nike.com/il/t/inter-milan-strike-older-kids-nike-dri-fit-football-knit-shorts-r1gFYO6W": {
    "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/inter-milan-strike-older-kids-nike-dri-fit-football-knit-tracksuit-OEGjJ9YF": {
-   "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/inter-milan-strike-older-kids-nike-football-dri-fit-short-sleeve-top-Ar0wPGDg": {
@@ -34144,10 +34252,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/jordan-everyday-elevated-no-show-socks-3-pairs-uWFzRRXL": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/jordan-first-1-baby-toddler-shoes-fnF9x1n1": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -34801,10 +34905,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/jordan-older-kids-flight-cotton-essentials-boxer-briefs-3-pack-mbmBkp1v": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/jordan-peak-beanie-5vBrwKhR": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
@@ -36048,10 +36148,6 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/kobe-mens-nike-dri-fit-basketball-t-shirt-QobqTc7o": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/kobe-mens-nike-dri-fit-basketball-t-shirt-p97npMyf": {
    "first_seen": "2026-11-17T14:02:01Z",
    "http": {
@@ -36071,22 +36167,6 @@
   "https://www.nike.com/il/t/kobe-mens-nike-dri-fit-pullover-basketball-hoodie-o5pJ4x8h": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/t/kobe-mens-pullover-basketball-hoodie-3Mni7qXT": {
-   "first_seen": "2026-12-16T00:52:48Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/kobe-mens-pullover-basketball-hoodie-3Mni7qXT",
-    "description": "Find the Kobe Men's Pullover Basketball Hoodie at Nike.com. Shop online at Nike.com.",
-    "h1": "Kobe",
-    "title": "Kobe Men's Pullover Basketball Hoodie. Nike IL"
-   },
-   "seo_checked": "2026-12-16T00:52:48Z",
-   "seo_hash": "7cceaa5ee936"
   },
   "https://www.nike.com/il/t/kobe-nike-mens-basketball-jacket-qWb1HTfe": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -36489,10 +36569,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/los-angeles-lakers-nike-mens-basketball-t-shirt-tUCm7jjN": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/los-angeles-lakers-nike-mens-nba-long-sleeve-t-shirt-KGKjcBSQ": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -38800,6 +38876,22 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/nikeskims-vintage-sport-fleece-womens-full-zip-fleece-hoodie-KB6ymzNP": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/nikeskims-vintage-sport-fleece-womens-full-zip-fleece-hoodie-KB6ymzNP",
+    "description": "Find the NikeSKIMS Vintage Sport Fleece Women's Full-Zip Fleece Hoodie at Nike.com. Shop online at Nike.com.",
+    "h1": "NikeSKIMS Vintage Sport Fleece",
+    "title": "NikeSKIMS Vintage Sport Fleece Women's Full-Zip Fleece Hoodie. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "90c04ca7b5f0"
+  },
   "https://www.nike.com/il/t/nikeskims-vintage-sport-fleece-womens-micro-shorts-tSHmS0Up": {
    "first_seen": "2026-11-13T12:45:29Z",
    "lastmod": null
@@ -39081,10 +39173,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/one-backpack-25l-62xqJp": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/one-duffel-bag-35l-3ndc9k": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
@@ -39384,22 +39472,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/p-6000-older-kids-shoes-Xr3kV6CI": {
-   "first_seen": "2026-12-10T20:29:21Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/p-6000-older-kids-shoes-Xr3kV6CI",
-    "description": "Find the Nike P-6000 Older Kids' Shoes at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike P-6000",
-    "title": "Nike P-6000 Older Kids' Shoes. Nike IL"
-   },
-   "seo_checked": "2026-12-10T20:29:21Z",
-   "seo_hash": "dd82bf703478"
-  },
   "https://www.nike.com/il/t/p-6000-older-kids-shoes-bkRyfPqb": {
    "first_seen": "2026-12-18T10:54:17Z",
    "lastmod": null
@@ -39620,10 +39692,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/paris-saint-germain-2026-27-stadium-goalkeeper-older-kids-nike-dri-fit-football-replica-shirt-KaiKQEl4": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/paris-saint-germain-2026-27-stadium-goalkeeper-older-kids-nike-dri-fit-football-replica-shorts-xieMwOK6": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -39806,10 +39874,6 @@
   },
   "https://www.nike.com/il/t/paris-saint-germain-away-womens-nike-dri-fit-football-pre-match-top-wfh5aBT9": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/paris-saint-germain-awf-mens-nike-dri-fit-football-jacket-RvpqxbWS": {
-   "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/paris-saint-germain-awf-mens-nike-winterized-football-jacket-E5LWDvEE": {
@@ -40260,10 +40324,6 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/paris-saint-germain-tech-fleece-older-kids-boys-nike-football-full-zip-hoodie-mOAxlfyg": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/paris-saint-germain-tech-fleece-older-kids-boys-nike-football-full-zip-hoodie-qTXh1j6G": {
    "first_seen": "2026-11-04T12:43:37Z",
    "http": {
@@ -40482,10 +40542,6 @@
   },
   "https://www.nike.com/il/t/peak-older-kids-beanie-5NpibTmF": {
    "first_seen": "2026-12-04T05:41:05Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/peak-older-kids-beanie-b8qDfx": {
-   "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/peak-older-kids-beanie-e9UPPYvW": {
@@ -41148,10 +41204,6 @@
    "first_seen": "2026-11-03T12:33:32Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/puffle-3-tote-30l-WQAaIJNN": {
-   "first_seen": "2026-10-15T05:19:12Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/pumas-unam-2025-26-stadium-home-mens-nike-dri-fit-football-replica-shirt-83G10v": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -41304,10 +41356,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/run-midweight-running-crew-socks-1-pair-oXzzDSYb": {
-   "first_seen": "2026-11-26T14:38:22Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/run-midweight-running-micro-crew-socks-1-pair-DK6gs5": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -41315,22 +41363,6 @@
   "https://www.nike.com/il/t/run-midweight-running-no-show-socks-1-pair-z08ST2": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/t/run-wool-running-crew-socks-1-pair-Isp6g8Iv": {
-   "first_seen": "2026-12-07T16:34:17Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/run-wool-running-crew-socks-1-pair-Isp6g8Iv",
-    "description": "Find the Nike Run Wool Running Crew Socks (1 Pair) at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Run Wool",
-    "title": "Nike Run Wool Running Crew Socks (1 Pair). Nike IL"
-   },
-   "seo_checked": "2026-12-07T16:34:17Z",
-   "seo_hash": "f1c83376af15"
   },
   "https://www.nike.com/il/t/run-wool-running-micro-crew-socks-1-pair-rj5uph6H": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -41744,22 +41776,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/solo-fleece-mens-loose-crew-neck-sweatshirt-flcidsFx": {
-   "first_seen": "2026-12-09T18:38:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/solo-fleece-mens-loose-crew-neck-sweatshirt-flcidsFx",
-    "description": "Find the Nike Solo Fleece Men's Loose Crew-Neck Sweatshirt at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Solo Fleece",
-    "title": "Nike Solo Fleece Men's Loose Crew-Neck Sweatshirt. Nike IL"
-   },
-   "seo_checked": "2026-12-09T18:38:05Z",
-   "seo_hash": "b0b70b9578c2"
-  },
   "https://www.nike.com/il/t/solo-fleece-mens-loose-cuffed-trousers-eZMbyuu8": {
    "first_seen": "2026-10-06T05:07:18Z",
    "http": {
@@ -41959,6 +41975,22 @@
   "https://www.nike.com/il/t/sportswear-chill-knit-womens-loose-sleeveless-jumper-0vCfBnaR": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-chill-knit-womens-loose-v-neck-jumper-jbZ9VK49": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sportswear-chill-knit-womens-loose-v-neck-jumper-jbZ9VK49",
+    "description": "Find the Nike Sportswear Chill Knit Women's Loose V-Neck Jumper at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Sportswear Chill Knit",
+    "title": "Nike Sportswear Chill Knit Women's Loose V-Neck Jumper. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "d6c85f627980"
   },
   "https://www.nike.com/il/t/sportswear-chill-knit-womens-mid-rise-shorts-T3k2egLl": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -42484,10 +42516,6 @@
    "seo_checked": "2026-11-30T16:28:05Z",
    "seo_hash": "e95966e8723c"
   },
-  "https://www.nike.com/il/t/sportswear-mens-t-shirt-U9OVMLV6": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/sportswear-mens-t-shirt-UJeqJRiT": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -42522,10 +42550,6 @@
   },
   "https://www.nike.com/il/t/sportswear-mens-t-shirt-nkF8xpBP": {
    "first_seen": "2026-11-11T12:19:35Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/sportswear-mens-woven-tracksuit-jacket-5ECIiqsA": {
-   "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/sportswear-mens-woven-trousers-qT8wmCBf": {
@@ -43164,6 +43188,22 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/sportswear-womens-oversized-fleece-top-Po8C4CmR": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sportswear-womens-oversized-fleece-top-Po8C4CmR",
+    "description": "Find the Nike Sportswear Women's Oversized Fleece Top at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Sportswear",
+    "title": "Nike Sportswear Women's Oversized Fleece Top. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "06a741b477dd"
+  },
   "https://www.nike.com/il/t/sportswear-womens-oversized-high-waisted-balloon-tracksuit-bottoms-YvznzeIc": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -43186,10 +43226,6 @@
   },
   "https://www.nike.com/il/t/sportswear-womens-oversized-mid-rise-fleece-trousers-Zl2ajvMo": {
    "first_seen": "2026-10-22T05:21:45Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/sportswear-womens-oversized-mid-rise-parachute-shorts-4GyWBU8n": {
-   "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/sportswear-womens-oversized-plaid-high-pile-fleece-jacket-Jj8tvEjb": {
@@ -44112,6 +44148,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-mid-rise-open-hem-trousers-EU27gVaG": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-mid-rise-open-hem-trousers-EU27gVaG",
+    "description": "Find the Nike Studio Fleece Medium Weight Women's Mid-Rise Open-Hem Trousers at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Studio Fleece Medium Weight",
+    "title": "Nike Studio Fleece Medium Weight Women's Mid-Rise Open-Hem Trousers. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "2b6acf5c0106"
+  },
   "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-mid-rise-shorts-7V2B4fBu": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -44243,6 +44295,22 @@
    },
    "seo_checked": "2026-12-16T00:52:48Z",
    "seo_hash": "c88958291a78"
+  },
+  "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-oversized-full-zip-cropped-hoodie-aN9JLZVG": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-oversized-full-zip-cropped-hoodie-aN9JLZVG",
+    "description": "Find the Nike Studio Fleece Medium Weight Women's Oversized Full-Zip Cropped Hoodie at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Studio Fleece Medium Weight",
+    "title": "Nike Studio Fleece Medium Weight Women's Oversized Full-Zip Cropped Hoodie. Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "9a7aea4b7bc6"
   },
   "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-oversized-full-zip-hoodie-gfVJ227j": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -44399,6 +44467,22 @@
    },
    "seo_checked": "2026-10-07T05:08:09Z",
    "seo_hash": "887f2e25c168"
+  },
+  "https://www.nike.com/il/t/swift-womens-dri-fit-high-waisted-18cm-running-shorts-approx-p3Cav54x": {
+   "first_seen": "2026-12-19T10:25:47Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/swift-womens-dri-fit-high-waisted-18cm-running-shorts-approx-p3Cav54x",
+    "description": "Find the Nike Swift Women's Dri-FIT High-Waisted 18cm Running Shorts (Approx.) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Swift",
+    "title": "Nike Swift Women's Dri-FIT High-Waisted 18cm Running Shorts (Approx.). Nike IL"
+   },
+   "seo_checked": "2026-12-19T10:25:47Z",
+   "seo_hash": "a5ea642b82d0"
   },
   "https://www.nike.com/il/t/swift-womens-dri-fit-mid-rise-6-5cm-approx-brief-lined-running-shorts-SXFiP3OU": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -45420,10 +45504,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/tottenham-hotspur-strike-third-older-kids-nike-dri-fit-football-knit-drill-top-GNQBXfnd": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/tottenham-hotspur-strike-third-older-kids-nike-dri-fit-football-knit-pants-UPsKobii": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -46096,22 +46176,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/varsity-elite-printed-backpack-32l-dM3OQlPJ": {
-   "first_seen": "2026-12-16T00:52:48Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/varsity-elite-printed-backpack-32l-dM3OQlPJ",
-    "description": "Find the Nike Varsity Elite Printed Backpack (32L) at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Varsity Elite",
-    "title": "Nike Varsity Elite Printed Backpack (32L). Nike IL"
-   },
-   "seo_checked": "2026-12-16T00:52:48Z",
-   "seo_hash": "f090306c5ce9"
-  },
   "https://www.nike.com/il/t/velocity-mens-dri-fit-chest-logo-golf-polo-CNJwkLVC": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -46137,10 +46201,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/t/velocity-mens-therma-fit-golf-hoodie-7qvCgAGT": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/victor-wembanyama-mens-nike-nba-t-shirt-9UZ8tnkp": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },

@@ -6,6 +6,44 @@
  },
  "events": [
   {
+   "after": "2026-12-17T12:13:15+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T11:33:55+00:00",
+   "date": "2026-12-19T10:25:47Z",
+   "page": {
+    "h1": "Shoes",
+    "title": "Shoes - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/sale-men/sale-men-shoes"
+  },
+  {
+   "after": "2026-12-17T12:13:15+00:00",
+   "asset_type": "category",
+   "before": "2026-05-13T11:33:55+00:00",
+   "date": "2026-12-19T10:25:47Z",
+   "page": {
+    "h1": "MEN",
+    "title": "MEN - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/sale-men"
+  },
+  {
+   "after": "2026-12-18T12:00:03+00:00",
+   "asset_type": "other",
+   "before": "2026-12-17T12:00:05+00:00",
+   "date": "2026-12-19T10:25:47Z",
+   "page": {
+    "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/home"
+  },
+  {
    "after": "2026-12-17T12:00:05+00:00",
    "asset_type": "other",
    "before": "2026-12-16T12:00:03+00:00",
@@ -4028,6 +4066,14 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "updated": 3
+   },
+   "date": "2026-12-19T10:25:47Z",
+   "status": "ok",
+   "total_urls": 233
+  },
   {
    "counts": {
     "updated": 1
