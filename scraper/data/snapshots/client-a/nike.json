@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-19T10:25:47Z",
+  "last_run": "2026-12-20T10:31:22Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -14296,43 +14296,163 @@
   },
   "https://www.nike.com/il/a/in-good-company-female-boxing-club": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/in-good-company-female-boxing-club",
+    "description": "This episode of In Good Company features an all-female boxing club in Shanghai. These fighters bond over breaking gender norms and finding their inner strength.",
+    "h1": "Enemies in The Ring, Friends Outside It",
+    "title": "In Good Company: Enemies in the Ring, Friends Outside It . Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "a47b010285f3"
   },
   "https://www.nike.com/il/a/in-good-company-harlem-swimming-club": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/in-good-company-harlem-swimming-club",
+    "description": "For more than 40 years, a synchronized swimming club in Harlem has helped keep members active in the water and in their community. Meet NYC's Harlem Honeys and Bears in this episode of Nike's In Good Company.",
+    "h1": "Saving Lives One Routine at a Time",
+    "title": "Harlem Honeys & Bears. Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "afd7afe072e8"
   },
   "https://www.nike.com/il/a/in-good-company-sudanese-ballers-in-australia": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/in-good-company-sudanese-ballers-in-australia",
+    "description": "This episode of In Good Company features Sudanese refugees in Australia who love to play ball. The happiness, camaraderie and hope it gives them just proves - it’s so much more than a game.",
+    "h1": "Home Is Where The Court Is",
+    "title": "In Good Company: Home Is Where the Court Is . Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "f2eefa4cb17d"
   },
   "https://www.nike.com/il/a/increase-stamina-endurance-for-running": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/increase-stamina-endurance-for-running",
+    "description": "Run longer distances by building stamina and endurance. Here’s how you can adjust your training plan to keep you going for longer.",
+    "h1": "How to Increase Running Stamina and Endurance",
+    "title": "How to Increase Stamina and Endurance for Running. Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "acc2e5c5b1e3"
   },
   "https://www.nike.com/il/a/indian-gymkhana-football-club": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/indian-gymkhana-football-club",
+    "description": "Celebrate the power of true community-led football with West London's Gymkhana FC, where players are breaking stereotypes and making way for an all-new future of football.",
+    "h1": "Indian Gymkhana FC",
+    "title": "Meet London's Indian Gymkhana Football Club. Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "91d1614a1ed2"
   },
   "https://www.nike.com/il/a/infrared-sauna-benefits": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/infrared-sauna-benefits",
+    "description": "Several experts break down the science supporting infrared sauna use and how they can improve overall health.",
+    "h1": "5 Health Benefits of Infrared Saunas, According to Experts",
+    "title": "5 Health Benefits of Infrared Saunas, According to Experts. Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "422bdea28936"
   },
   "https://www.nike.com/il/a/inspire-bravery-through-sports": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/inspire-bravery-through-sports",
+    "description": "Encouraging risk taking teaches bravery in girls—a skill which will help boost her confidence in sport and throughout life.",
+    "h1": "Strive for brave",
+    "title": "Inspire bravery in girls through sport. Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "07ef521c65ea"
   },
   "https://www.nike.com/il/a/interval-training-running-benefits": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/interval-training-running-benefits",
+    "description": "Interval workouts can help runners build fitness, lose fat, improve their pace and can provide other benefits.",
+    "h1": "What Are the Benefits of Interval Running?",
+    "title": "What Are the Benefits of Interval Running?. Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "a1a0996fff69"
   },
   "https://www.nike.com/il/a/interview-clearbear-brothers-indigenous-culture-embracing-outdoors": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/interview-clearbear-brothers-indigenous-culture-embracing-outdoors",
+    "description": "An interview with twin brothers ClearBear and Haatepah about how nature, and people’s relationship with it, keeps people together.",
+    "h1": "The ClearBears Want Us to Embrace Nature",
+    "title": "Indigenous Twin Brothers ClearBear and Haatepah Discuss Their Relationship with Nature. Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "ca7495b8118f"
   },
   "https://www.nike.com/il/a/interview-madison-keys-and-sloane-stephens": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/interview-madison-keys-and-sloane-stephens",
+    "description": "An interview with tennis stars Madison Keys and Sloane Stephens on their relationship, their sport and how they're using their platform for good.",
+    "h1": "One-on-One: Sloane Stephens x Madison Keys",
+    "title": "An Interview with Madison Keys and Sloane Stephens . Nike IL"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "66886e4cc262"
   },
   "https://www.nike.com/il/a/intuitive-eating-for-guilt-free-eating": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -18858,10 +18978,6 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/launch/t/air-max-rk61-x-air-afrique-black-1": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/launch/t/air-max-sndr-deep-shades": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -19322,6 +19438,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/launch/t/blueberry-factori-x-street-souk": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/blueberry-factori-x-street-souk",
+    "description": null,
+    "h1": null,
+    "title": "BLUEBERRY FACTORI X STREET SOUK. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "dab993f928f8"
+  },
   "https://www.nike.com/il/launch/t/bnyx-x-odumodublvck-x-bxks-music-video": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -19341,6 +19473,22 @@
   "https://www.nike.com/il/launch/t/carte-blanche-highlights-episode-5": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/launch/t/clapped-mob-x-street-souk": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/clapped-mob-x-street-souk",
+    "description": null,
+    "h1": null,
+    "title": "CLAPPED MOB x Street Souk . Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "f3cbb9fc8546"
   },
   "https://www.nike.com/il/launch/t/classic-cat-923": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -19894,6 +20042,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/launch/t/ireti-presents-street-souk-powered-by-snkrs-pt1-web": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/ireti-presents-street-souk-powered-by-snkrs-pt1-web",
+    "description": null,
+    "h1": null,
+    "title": "Ireti Presents: Street Souk - Powered by SNKRS. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "0ada8c0aa55c"
+  },
   "https://www.nike.com/il/launch/t/ireti-presents-street-souk-powered-by-snkrs-web": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -19909,6 +20073,22 @@
   "https://www.nike.com/il/launch/t/itv-slam-jam": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/launch/t/iyoo-cartel-x-street-souk": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/iyoo-cartel-x-street-souk",
+    "description": null,
+    "h1": null,
+    "title": "IYOO Cartel x Street Souk . Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "d4827800a728"
   },
   "https://www.nike.com/il/launch/t/jordan-1-high-85-neutral-grey": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -20311,6 +20491,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/launch/t/love-n-angels-x-street-souk": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/love-n-angels-x-street-souk",
+    "description": null,
+    "h1": null,
+    "title": "LOVE N ANGELS X STREET SOUK. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "a4d2c0d0e886"
+  },
   "https://www.nike.com/il/launch/t/love-you-forever-drake-af1": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -20334,6 +20530,38 @@
   "https://www.nike.com/il/launch/t/member-days-jrc-x-talking-crews-emea": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/launch/t/mendell-studio-x-street-souk-emea": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/mendell-studio-x-street-souk-emea",
+    "description": null,
+    "h1": null,
+    "title": "MENDELL STUDIO X STREET SOUK. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "c793ce899fad"
+  },
+  "https://www.nike.com/il/launch/t/moyin-archives-x-street-souk": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/moyin-archives-x-street-souk",
+    "description": null,
+    "h1": null,
+    "title": "MOYIN ARCHIVES X STREET SOUK. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "96b3ef017054"
   },
   "https://www.nike.com/il/launch/t/mx-draw-test-2-bv6171-010": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -20671,6 +20899,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/launch/t/pop-wave-x-street-souk": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/pop-wave-x-street-souk",
+    "description": null,
+    "h1": null,
+    "title": "POP WAVE X STREET SOUK. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "9bd9ece944e9"
+  },
   "https://www.nike.com/il/launch/t/q54-snkrs-live-highlights-emea": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -20932,10 +21176,6 @@
    "lastmod": null
   },
   "https://www.nike.com/il/launch/t/shox-ride-2-coming-soon": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/launch/t/shox-ride-2-light-graphite-and-black1": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
@@ -22106,6 +22346,70 @@
   "https://www.nike.com/il/launch/t/street-snrks-london-fashion-week": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/launch/t/street-souk-6-nine": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/street-souk-6-nine",
+    "description": null,
+    "h1": null,
+    "title": "NINE X STREET SOUK. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "a6abb9ebed49"
+  },
+  "https://www.nike.com/il/launch/t/street-souk-9-snug-wrld": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/street-souk-9-snug-wrld",
+    "description": null,
+    "h1": null,
+    "title": "Street Souk 9 SNUG WRLD. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "5f98557006e1"
+  },
+  "https://www.nike.com/il/launch/t/street-souk-x-nike-air-force-1-low": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/street-souk-x-nike-air-force-1-low",
+    "description": null,
+    "h1": null,
+    "title": "Street Souk x Nike Air Force 1 Low. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "342347d7c39a"
+  },
+  "https://www.nike.com/il/launch/t/street-souk-x-nike-air-force-1-low-slime-green": {
+   "first_seen": "2026-12-20T10:31:22Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/street-souk-x-nike-air-force-1-low-slime-green",
+    "description": null,
+    "h1": null,
+    "title": "Street Souk x Nike Air Force 1 Low : \"Slime Green\". Nike SNKRS"
+   },
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "497b682ae439"
   },
   "https://www.nike.com/il/launch/t/street-style-watercat-emea": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -26280,21 +26584,21 @@
    "first_seen": "2026-12-18T10:54:17Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/air-jordan-1-retro-high-og-womens-shoes-Cik9jll4": {
-   "first_seen": "2026-12-16T15:44:32Z",
+  "https://www.nike.com/il/t/air-jordan-1-retro-high-og-metal-womens-shoes-Cik9jll4": {
+   "first_seen": "2026-12-20T10:31:22Z",
    "http": {
     "redirect": null,
     "status": 200
    },
    "lastmod": null,
    "seo": {
-    "canonical": "https://www.nike.com/il/t/air-jordan-1-retro-high-og-womens-shoes-Cik9jll4",
-    "description": "Find the Air Jordan 1 Retro High OG Women's Shoes at Nike.com. Shop online at Nike.com.",
-    "h1": "Air Jordan 1 Retro High OG",
-    "title": "Air Jordan 1 Retro High OG Women's Shoes. Nike IL"
+    "canonical": "https://www.nike.com/il/t/air-jordan-1-retro-high-og-metal-womens-shoes-Cik9jll4",
+    "description": "Find the Air Jordan 1 Retro High OG 'Metal' Women's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Air Jordan 1 Retro High OG 'Metal'",
+    "title": "Air Jordan 1 Retro High OG 'Metal' Women's Shoes. Nike IL"
    },
-   "seo_checked": "2026-12-16T15:44:32Z",
-   "seo_hash": "7b708f81f8e6"
+   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_hash": "4afa7c0f3ac7"
   },
   "https://www.nike.com/il/t/air-jordan-3-retro-space-jam-older-kids-shoes-drvidzJH": {
    "first_seen": "2026-10-23T05:20:33Z",
