@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-20T10:31:22Z",
+  "last_run": "2026-12-21T12:30:56Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -14456,43 +14456,163 @@
   },
   "https://www.nike.com/il/a/intuitive-eating-for-guilt-free-eating": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/intuitive-eating-for-guilt-free-eating",
+    "description": "Instead of obsessing over what to eat, follow your gut and you might just enjoy eating healthily.",
+    "h1": "The Flexible Eating Strategy That Can Help You Enjoy Food Again",
+    "title": "Enjoy Food with Intuitive Eating. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "3a7cc0ca7197"
   },
   "https://www.nike.com/il/a/is-it-bad-to-eat-before-bed": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/is-it-bad-to-eat-before-bed",
+    "description": "A sleep specialist and two registered dietitians debunk the myth that eating before bed is bad for your health.",
+    "h1": "Is It Unhealthy to Eat Before Bed? Experts Explain",
+    "title": "Is It Unhealthy to Eat Before Bed? Experts Explain. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "0178e59e7e5f"
   },
   "https://www.nike.com/il/a/is-it-bad-to-sleep-in-a-bra": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/is-it-bad-to-sleep-in-a-bra",
+    "description": "Health professionals debunk the myth that sleeping in a bra is bad for breasts by identifying potential benefits of wearing one to bed.",
+    "h1": "Is It OK to Wear a Bra to Sleep? Experts Weigh In",
+    "title": "Should You Sleep in a Bra? Experts Weigh In. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "0fb3a5e6d3e3"
   },
   "https://www.nike.com/il/a/is-juicing-healthy": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/is-juicing-healthy",
+    "description": "Nutrition experts pinpoint the benefits of juicing—and debunk unbacked claims.",
+    "h1": "Is Juicing Healthy? Registered Dietitians Explain",
+    "title": "Is Juicing Healthy? Qualified Dietitians Explain. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "4a1137ecab07"
   },
   "https://www.nike.com/il/a/is-pickle-juice-good-for-you": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/is-pickle-juice-good-for-you",
+    "description": "A qualified dietitian explains the potential benefits of gherkin juice on athletes observed in small-scale studies.",
+    "h1": "Is Pickle Juice Good for You? A Registered Dietitian Explains Potential Benefits",
+    "title": "Is Gherkin Juice Good for You? A Dietitian Explains Its Potential Benefits. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "be48a5ee2586"
   },
   "https://www.nike.com/il/a/is-running-bad-for-knees": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/is-running-bad-for-knees",
+    "description": "Contrary to popular belief, running isn’t all that bad for your knees. But if you do experience knee pain, there are a few factors that may be to blame.",
+    "h1": "Is Running Really That Bad for Your Knees?",
+    "title": "Is Running Bad for Your Knees?. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "b98c060649e7"
   },
   "https://www.nike.com/il/a/is-running-good-for-you": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/is-running-good-for-you",
+    "description": "If you've ever asked the question, \"Is running good for you?\" look no further. Experts and research demonstrate how running can support your physical and mental health—from your brain to your gut.",
+    "h1": "Is Running Good for You? Benefits, Risks and How Often to Run",
+    "title": "Is Running Good for You?. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "6c9a44365632"
   },
   "https://www.nike.com/il/a/is-swimming-good-exercise": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/is-swimming-good-exercise",
+    "description": "Swimming workouts can help with joint pain, balance issues and more.",
+    "h1": "Is Swimming Good Exercise? Experts Explain",
+    "title": "Is Swimming Good Exercise?. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "35dcb7a171b3"
   },
   "https://www.nike.com/il/a/is-tenacity-born-or-made": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/is-tenacity-born-or-made",
+    "description": "The ability to gut it out stems from your genes, but new research shows that stamina is coachable. Here's how to train yourself.",
+    "h1": "Is Tenacity Born or Made?",
+    "title": "Is Tenacity Born or Made. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "324b095c7462"
   },
   "https://www.nike.com/il/a/is-yoga-strength-training": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/is-yoga-strength-training",
+    "description": "Find out what experts have to say about just how fit yoga can really get you — and where it may fall short.",
+    "h1": "Is Doing Yoga Enough to Maintain Your Strength?",
+    "title": "Can Yoga Count as Strength Training?. Nike IL"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "976867626520"
   },
   "https://www.nike.com/il/a/ispa-link-axis-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",

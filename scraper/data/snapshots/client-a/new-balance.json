@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-25T11:29:53Z",
-  "last_run": "2026-12-20T10:31:22Z",
+  "last_run": "2026-12-21T12:30:56Z",
   "pending_drop": null,
   "sitemaps_fetched": 4
  },
@@ -19,7 +19,7 @@
     "h1": "Frequently Asked Questions",
     "title": "FAQ"
    },
-   "seo_checked": "2026-11-30T16:28:05Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "517deb3d8f5e"
   },
   "https://www.newbalance.co.il/en/blog": {
@@ -76,14 +76,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-19T12:00:03+00:00",
+   "lastmod": "2026-12-21T12:00:03+00:00",
    "seo": {
     "canonical": null,
     "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על חנות נעליים, צפו בקטלוג והזמינו בחנות אונליין.",
     "h1": null,
     "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
    },
-   "seo_checked": "2026-12-20T10:31:22Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "9aecbc3943db"
   },
   "https://www.newbalance.co.il/en/inst": {
@@ -119,7 +119,7 @@
     "h1": "Matching sets",
     "title": "Matching sets - New Balance"
    },
-   "seo_checked": "2026-12-01T23:22:43Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "e0c7f9847d4b"
   },
   "https://www.newbalance.co.il/en/shop/1080_Collection": {
@@ -343,7 +343,7 @@
     "h1": "Accessories",
     "title": "Accessories - New Balance"
    },
-   "seo_checked": "2026-11-30T16:28:05Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "8d8642eb5bad"
   },
   "https://www.newbalance.co.il/en/shop/All%20white": {
@@ -375,7 +375,7 @@
     "h1": "Clothing",
     "title": "Clothing - New Balance"
    },
-   "seo_checked": "2026-12-01T23:22:43Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "1bb477650831"
   },
   "https://www.newbalance.co.il/en/shop/All_Lifestyle": {
@@ -503,7 +503,7 @@
     "h1": "Clothing",
     "title": "Clothing - New Balance"
    },
-   "seo_checked": "2026-11-30T16:28:05Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "d789cae7f83b"
   },
   "https://www.newbalance.co.il/en/shop/Clothing_Sale": {
@@ -1354,20 +1354,36 @@
    "seo_checked": "2026-12-14T21:54:16Z",
    "seo_hash": "05126dc6de68"
   },
+  "https://www.newbalance.co.il/en/shop/Special_Price/Special_Clothing": {
+   "first_seen": "2026-12-21T12:30:56Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": "2026-12-21T09:05:48+00:00",
+   "seo": {
+    "canonical": "https://www.newbalance.co.il/en/shop/Special_Price/Special_Clothing",
+    "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על Clothing, צפו בקטלוג והזמינו בחנות אונליין.",
+    "h1": "Clothing",
+    "title": "Clothing - New Balance"
+   },
+   "seo_checked": "2026-12-21T12:30:56Z",
+   "seo_hash": "7fd137fc7f3b"
+  },
   "https://www.newbalance.co.il/en/shop/Special_Price/Special_Lifestyle": {
    "first_seen": "2026-12-04T05:41:05Z",
    "http": {
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-03T07:50:36+00:00",
+   "lastmod": "2026-12-21T08:50:45+00:00",
    "seo": {
     "canonical": "https://www.newbalance.co.il/en/shop/Special_Price/Special_Lifestyle",
     "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על Lifestyle, צפו בקטלוג והזמינו בחנות אונליין.",
     "h1": "Lifestyle",
     "title": "Lifestyle - New Balance"
    },
-   "seo_checked": "2026-12-04T05:41:05Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "c8be0f3b97de"
   },
   "https://www.newbalance.co.il/en/shop/Special_Price/Special_Running": {
@@ -1376,14 +1392,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-03T07:36:48+00:00",
+   "lastmod": "2026-12-21T08:51:03+00:00",
    "seo": {
     "canonical": "https://www.newbalance.co.il/en/shop/Special_Price/Special_Running",
     "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על Running, צפו בקטלוג והזמינו בחנות אונליין.",
     "h1": "Running",
     "title": "Running - New Balance"
    },
-   "seo_checked": "2026-12-04T05:41:05Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "f6a2c13da513"
   },
   "https://www.newbalance.co.il/en/shop/Tennis_shoes": {
@@ -3431,7 +3447,7 @@
     "h1": "Wide Shoes",
     "title": "Wide Shoes - New Balance"
    },
-   "seo_checked": "2026-11-30T16:28:05Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "77a66c9481c8"
   },
   "https://www.newbalance.co.il/en/shop/women/women-shopbystyle": {
@@ -3463,7 +3479,7 @@
     "h1": "550",
     "title": "550 - New Balance"
    },
-   "seo_checked": "2026-11-30T16:28:05Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "04669fb9b09d"
   },
   "https://www.newbalance.co.il/en/shop/women/women-shopbystyle/women-shopbystyle-1080": {
@@ -3479,7 +3495,7 @@
     "h1": "1080",
     "title": "1080 - New Balance"
    },
-   "seo_checked": "2026-11-30T16:28:05Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "80352b49c73c"
   },
   "https://www.newbalance.co.il/en/shop/women/women-shopbystyle/women-shopbystyle-327": {
@@ -3559,7 +3575,7 @@
     "h1": "860",
     "title": "860 - New Balance"
    },
-   "seo_checked": "2026-11-30T16:28:05Z",
+   "seo_checked": "2026-12-21T12:30:56Z",
    "seo_hash": "e358648a9fb4"
   },
   "https://www.newbalance.co.il/en/shop/women/women-shopbystyle/women-shopbystyle-880": {

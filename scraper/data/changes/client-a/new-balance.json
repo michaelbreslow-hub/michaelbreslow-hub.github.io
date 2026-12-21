@@ -6,6 +6,59 @@
  },
  "events": [
   {
+   "asset_type": "category",
+   "date": "2026-12-21T12:30:56Z",
+   "lastmod": "2026-12-21T09:05:48+00:00",
+   "page": {
+    "h1": "Clothing",
+    "title": "Clothing - New Balance"
+   },
+   "section": "/shop",
+   "type": "added",
+   "url": "https://www.newbalance.co.il/en/shop/Special_Price/Special_Clothing"
+  },
+  {
+   "after": "2026-12-21T08:50:45+00:00",
+   "asset_type": "category",
+   "before": "2026-12-03T07:50:36+00:00",
+   "date": "2026-12-21T12:30:56Z",
+   "page": {
+    "h1": "Lifestyle",
+    "title": "Lifestyle - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Special_Price/Special_Lifestyle"
+  },
+  {
+   "after": "2026-12-21T08:51:03+00:00",
+   "asset_type": "category",
+   "before": "2026-12-03T07:36:48+00:00",
+   "date": "2026-12-21T12:30:56Z",
+   "keywords": [
+    "running"
+   ],
+   "page": {
+    "h1": "Running",
+    "title": "Running - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Special_Price/Special_Running"
+  },
+  {
+   "after": "2026-12-21T12:00:03+00:00",
+   "asset_type": "other",
+   "before": "2026-12-19T12:00:03+00:00",
+   "date": "2026-12-21T12:30:56Z",
+   "page": {
+    "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/home"
+  },
+  {
    "after": "2026-12-19T12:00:03+00:00",
    "asset_type": "other",
    "before": "2026-12-18T12:00:03+00:00",
@@ -4078,6 +4131,16 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "added": 1,
+    "keyword_hits": 1,
+    "updated": 3
+   },
+   "date": "2026-12-21T12:30:56Z",
+   "status": "ok",
+   "total_urls": 234
+  },
   {
    "counts": {
     "updated": 1
