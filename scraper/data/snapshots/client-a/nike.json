@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-21T12:30:56Z",
+  "last_run": "2026-12-22T12:21:19Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -14616,43 +14616,163 @@
   },
   "https://www.nike.com/il/a/ispa-link-axis-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/ispa-link-axis-release-info",
+    "description": "Every part of the shoe can be recycled—and is made with as few materials as possible.",
+    "h1": "Nike marks first exploration into circular design with ISPA Link Axis shoe",
+    "title": "Nike marks first exploration into circular design with ISPA Link Axis shoe. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "e03cba6ced05"
   },
   "https://www.nike.com/il/a/it-band-syndrome": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/it-band-syndrome",
+    "description": "Experts explain how you can identify and treat IT band syndrome.",
+    "h1": "Everything You Need To Know About IT Band Syndrome, According to Experts",
+    "title": "IT Band Syndrome: What It Is, How to Treat It and Exercises To Avoid. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "4222f4a73399"
   },
   "https://www.nike.com/il/a/ja-2-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/ja-2-release-info",
+    "description": "Discover the details behind the debut of Nike's Ja 2.",
+    "h1": "The Ja 2 Shoe and Apparel Collection brings a new era of style on and off the court",
+    "title": "Ja 2 shoe and apparel collection releases and bolsters hoopsters' style of play. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "ab791f78ac51"
   },
   "https://www.nike.com/il/a/ja-3-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/ja-3-release-info",
+    "description": "Ja Morant and Nike created a shoe that looks (and feels) like Ja's own.",
+    "h1": "The Ja 3: Next-Era Design To Make Them Watch",
+    "title": "The JA 3 release is Morant's most personalised shoe to date. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "52870537a181"
   },
   "https://www.nike.com/il/a/ja-4-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/ja-4-release-info",
+    "description": "The Nike Ja 4 arrives in August 2026 with updated cushioning, traction and design features. Here's what's changed from the Ja 3, some info on sizing and where to buy it.",
+    "h1": "Nike Ja 4: The Latest Stop on Ja's Footwear Journey",
+    "title": "Nike Ja 4: The Latest Stop on Ja's Footwear Journey. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "aa7676c010ac"
   },
   "https://www.nike.com/il/a/jackie-groenen-football-stories": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/jackie-groenen-football-stories",
+    "description": "Find out how Dutch midfielder Jackie Groenen chose professional football over judo—and went on to win a major tournament with her country.",
+    "h1": null,
+    "title": "Football Stories: Jackie Groenen. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "40f4a5617813"
   },
   "https://www.nike.com/il/a/jaelin-howell-on-becoming-a-professional-soccer-player": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/jaelin-howell-on-becoming-a-professional-soccer-player",
+    "description": "Nike athlete and rookie midfielder, Jaelin Howell, shares her journey to becoming an international footballer. Learn about her transition from club to playing in the NCAA for Florida State to playing for Racing Louisville FC and the U.S. National Women’s Team. Also learn about the physical and menta",
+    "h1": "Trained Podcast: The Future of Football With Jaelin Howell",
+    "title": "The Transition to Professional Football, According to Jaelin Howell. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "bb4e47d17f79"
   },
   "https://www.nike.com/il/a/jakob-ingebrigtsen": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/jakob-ingebrigtsen",
+    "description": "Jakob Ingebrigtsen is a long-distance runner with remarkable records. Discover more about his achievements and impact on the running world.",
+    "h1": "Jakob Ingebrigtsen",
+    "title": "Nike Athlete: Jakob Ingebrigtsen. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "efa728a38bdc"
   },
   "https://www.nike.com/il/a/jennifer-heisz-on-benefits-of-exercise-for-mental-health": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/jennifer-heisz-on-benefits-of-exercise-for-mental-health",
+    "description": "Exercise is about more than just physical strength. According to Dr Jennifer Heisz, a brain-health expert and the director of the NeuroFit Lab, it also helps fight anxiety and depression. That’s why she applied her science to her own life by completing a solo Ironman after the pandemic closed gyms a",
+    "h1": "Trained Podcast: Mental Health Mini-Series: Jennifer Heisz, PhD",
+    "title": "How Exercise Improves Mental Health, According to Dr Jennifer Heisz. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "b805faf55894"
   },
   "https://www.nike.com/il/a/jj-roble-coaching-girls-football": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/jj-roble-coaching-girls-football",
+    "description": "Discover how JJ Roble, the UK's first Muslim female referee, built her career around football and went on to coach girls to play the game.",
+    "h1": null,
+    "title": "JJ Roble: Coaching Girls to Play Football. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "b0f951ea7cb6"
   },
   "https://www.nike.com/il/a/jordan-1-chicago-lost-and-found-inspiration": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -19922,6 +20042,22 @@
    "seo_checked": "2026-12-09T18:38:05Z",
    "seo_hash": "e2fc57eb35f5"
   },
+  "https://www.nike.com/il/launch/t/ep-44-snkrs-service": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/ep-44-snkrs-service",
+    "description": null,
+    "h1": null,
+    "title": "SNKRS Service. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "35754361b6cb"
+  },
   "https://www.nike.com/il/launch/t/fa25-story-fa25-swoosh-am95-swoosh-am95-trailer-g9gh": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -23079,6 +23215,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/launch/t/visionaries-iretidayo-zaccheaus-founder-of-street-souk-snkrs": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/launch/t/visionaries-iretidayo-zaccheaus-founder-of-street-souk-snkrs",
+    "description": null,
+    "h1": null,
+    "title": "Visionaries: IRETIDAYO ZACCHEAUS - FOUNDER OF STREET SOUK. Nike SNKRS"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "1ef1a606bd4c"
+  },
   "https://www.nike.com/il/launch/t/visionaries-julia-lebossé-emea": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -25335,6 +25487,38 @@
    },
    "seo_checked": "2026-12-03T04:30:43Z",
    "seo_hash": "b537472f1567"
+  },
+  "https://www.nike.com/il/t/acg-ultralight-phone-sling-KhNBR81Q": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/acg-ultralight-phone-sling-KhNBR81Q",
+    "description": "Find the ACG Ultralight Phone Sling at Nike.com. Shop online at Nike.com.",
+    "h1": "ACG",
+    "title": "ACG Ultralight Phone Sling. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "faded011dfd8"
+  },
+  "https://www.nike.com/il/t/acg-ultralight-pouch-wallet-0DUWGDAo": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/acg-ultralight-pouch-wallet-0DUWGDAo",
+    "description": "Find the ACG Ultralight Pouch Wallet at Nike.com. Shop online at Nike.com.",
+    "h1": "ACG",
+    "title": "ACG Ultralight Pouch Wallet. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "0a2d8715f5de"
   },
   "https://www.nike.com/il/t/acg-vault-dri-fit-long-sleeve-top-iYNcl4lH": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -28496,6 +28680,22 @@
    "seo_checked": "2026-10-20T05:19:59Z",
    "seo_hash": "1a7c8eeb0af7"
   },
+  "https://www.nike.com/il/t/boston-celtics-nike-standard-issue-mens-woven-basketball-trousers-FIs5om3F": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/boston-celtics-nike-standard-issue-mens-woven-basketball-trousers-FIs5om3F",
+    "description": "Find the Boston Celtics Nike Standard Issue Men's Woven Basketball Trousers at Nike.com. Shop online at Nike.com.",
+    "h1": "Boston Celtics Nike Standard Issue",
+    "title": "Boston Celtics Nike Standard Issue Men's Woven Basketball Trousers. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "848148b769f2"
+  },
   "https://www.nike.com/il/t/boston-celtics-standard-issue-mens-15cm-approx-nba-shorts-8S0GoINC": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -30984,6 +31184,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/everyday-elevated-sport-ankle-socks-3-pairs-FJVkeoO5": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/everyday-elevated-sport-ankle-socks-3-pairs-FJVkeoO5",
+    "description": "Find the Nike Everyday Elevated Sport Ankle Socks (3 Pairs) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Everyday Elevated Sport",
+    "title": "Nike Everyday Elevated Sport Ankle Socks (3 Pairs). Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "cd9c87d72211"
+  },
   "https://www.nike.com/il/t/everyday-kids-cushioned-ankle-socks-6-pairs-BdRD6v": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -32600,6 +32816,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/heritage-air-max-backpack-25l-Hrg0v9yg": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/heritage-air-max-backpack-25l-Hrg0v9yg",
+    "description": "Find the Nike Heritage Air Max Backpack (25L) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Heritage Air Max",
+    "title": "Nike Heritage Air Max Backpack (25L). Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "ec0dc33a1e80"
+  },
   "https://www.nike.com/il/t/heritage-backpack-2-23l-wt2LyOGR": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -34180,9 +34412,41 @@
    "seo_checked": "2026-10-22T05:21:45Z",
    "seo_hash": "cb620d00be18"
   },
+  "https://www.nike.com/il/t/jordan-brooklyn-mens-tricot-tracksuit-bottoms-Ue77ntBJ": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-brooklyn-mens-tricot-tracksuit-bottoms-Ue77ntBJ",
+    "description": "Find the Jordan Brooklyn Men's Tricot Tracksuit Bottoms at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan Brooklyn",
+    "title": "Jordan Brooklyn Men's Tricot Tracksuit Bottoms. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "7b7e934c3997"
+  },
   "https://www.nike.com/il/t/jordan-brooklyn-mens-trousers-GHijwRaj": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/jordan-brooklyn-mens-waffle-crew-neck-sweatshirt-kZ8tv2yp": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-brooklyn-mens-waffle-crew-neck-sweatshirt-kZ8tv2yp",
+    "description": "Find the Jordan Brooklyn Men's Waffle Crew-Neck Sweatshirt at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan Brooklyn",
+    "title": "Jordan Brooklyn Men's Waffle Crew-Neck Sweatshirt. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "bc6335198bb9"
   },
   "https://www.nike.com/il/t/jordan-brooklyn-mens-woven-cargo-trousers-YFzYAMME": {
    "first_seen": "2026-10-01T05:07:14Z",
@@ -35767,6 +36031,22 @@
   "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-sleeveless-base-layer-tank-top-ts1XHT": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-woven-training-jacket-AlrqknDP": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-woven-training-jacket-AlrqknDP",
+    "description": "Find the Jordan Sport Men's Dri-FIT Woven Training Jacket at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan Sport",
+    "title": "Jordan Sport Men's Dri-FIT Woven Training Jacket. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "f03355c21d37"
   },
   "https://www.nike.com/il/t/jordan-sport-mens-midweight-jacket-Znw6EPSH": {
    "first_seen": "2026-11-09T13:31:40Z",
@@ -39668,6 +39948,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/one-womens-dri-fit-light-support-padded-sports-bra-top-KRdIlB29": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/one-womens-dri-fit-light-support-padded-sports-bra-top-KRdIlB29",
+    "description": "Find the Nike One Women's Dri-FIT Light-Support Padded Sports Bra Top at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike One",
+    "title": "Nike One Women's Dri-FIT Light-Support Padded Sports Bra Top. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "d2e949887941"
+  },
   "https://www.nike.com/il/t/one-womens-dri-fit-short-sleeve-top-cGxeaxDs": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -41448,6 +41744,15 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/pro-older-kids-boys-dri-fit-tights-GSGMoW63": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 404
+   },
+   "lastmod": null,
+   "seo_checked": "2026-12-22T12:21:19Z"
+  },
   "https://www.nike.com/il/t/pro-older-kids-boys-dri-fit-tights-jbfqhYPe": {
    "first_seen": "2026-09-29T05:06:47Z",
    "http": {
@@ -41547,6 +41852,22 @@
   "https://www.nike.com/il/t/pro-training-mens-dri-fit-trousers-4LW8xd": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/pro-training-sling-bag-7l-yP2MlDql": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/pro-training-sling-bag-7l-yP2MlDql",
+    "description": "Find the Nike Pro Training Sling Bag (7L) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Pro",
+    "title": "Nike Pro Training Sling Bag (7L). Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "ee61b72adc3c"
   },
   "https://www.nike.com/il/t/pro-warm-mens-long-sleeve-top-sTQjQ3": {
    "first_seen": "2026-10-02T05:06:40Z",
@@ -41959,6 +42280,22 @@
    },
    "seo_checked": "2026-11-05T12:52:43Z",
    "seo_hash": "7b01220fa32b"
+  },
+  "https://www.nike.com/il/t/san-antonio-spurs-standard-issue-mens-nike-fleece-basketball-trousers-xvNuBNf1": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/san-antonio-spurs-standard-issue-mens-nike-fleece-basketball-trousers-xvNuBNf1",
+    "description": "Find the San Antonio Spurs Standard Issue Men's Nike Fleece Basketball Trousers at Nike.com. Shop online at Nike.com.",
+    "h1": "San Antonio Spurs Standard Issue",
+    "title": "San Antonio Spurs Standard Issue Men's Nike Fleece Basketball Trousers. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "55657f584f05"
   },
   "https://www.nike.com/il/t/san-antonio-spurs-standard-issue-mens-nike-sleeveless-basketball-top-2w40pvIM": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -42704,6 +43041,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/sportswear-collection-older-kids-canvas-trousers-pdaOgF2Y": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sportswear-collection-older-kids-canvas-trousers-pdaOgF2Y",
+    "description": "Find the Nike Sportswear Collection Older Kids' Canvas Trousers at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Sportswear Collection",
+    "title": "Nike Sportswear Collection Older Kids' Canvas Trousers. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "1d50a53a90e0"
+  },
   "https://www.nike.com/il/t/sportswear-collection-older-kids-denim-cargo-trousers-swTQDIz8": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -42783,6 +43136,22 @@
   "https://www.nike.com/il/t/sportswear-mens-football-shirt-qNjOGD6y": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-mens-full-zip-hoodie-6Prm4lMB": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sportswear-mens-full-zip-hoodie-6Prm4lMB",
+    "description": "Find the Nike Sportswear Men's Full-Zip Hoodie at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Sportswear",
+    "title": "Nike Sportswear Men's Full-Zip Hoodie. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "732eb6082db3"
   },
   "https://www.nike.com/il/t/sportswear-mens-graphic-track-jacket-NyHPRmHQ": {
    "first_seen": "2026-09-30T05:07:22Z",
@@ -43523,6 +43892,22 @@
   "https://www.nike.com/il/t/sportswear-womens-high-waisted-trousers-UeBGKC2U": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-womens-loose-heavyweight-fleece-denim-jacket-dRUhb8Mc": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sportswear-womens-loose-heavyweight-fleece-denim-jacket-dRUhb8Mc",
+    "description": "Find the Nike Sportswear Women's Loose Heavyweight Fleece Denim Jacket at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Sportswear",
+    "title": "Nike Sportswear Women's Loose Heavyweight Fleece Denim Jacket. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "cc891579fc8b"
   },
   "https://www.nike.com/il/t/sportswear-womens-loose-lace-polo-jersey-top-72oZv3cM": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -44500,6 +44885,22 @@
    "seo_checked": "2026-09-29T05:06:47Z",
    "seo_hash": "035559c6a943"
   },
+  "https://www.nike.com/il/t/studio-fleece-lightweight-older-kids-girls-boxy-crew-neck-sweatshirt-6uFfx0KV": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/studio-fleece-lightweight-older-kids-girls-boxy-crew-neck-sweatshirt-6uFfx0KV",
+    "description": "Find the Nike Studio Fleece Lightweight Older Kids' (Girls') Boxy Crew-Neck Sweatshirt at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Studio Fleece Lightweight",
+    "title": "Nike Studio Fleece Lightweight Older Kids' (Girls') Boxy Crew-Neck Sweatshirt. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "637964458050"
+  },
   "https://www.nike.com/il/t/studio-fleece-medium-weight-graphic-pack-womens-oversized-cuffed-logo-trousers-LryUmn9f": {
    "first_seen": "2026-11-05T12:52:43Z",
    "http": {
@@ -45404,6 +45805,22 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/tech-older-kids-boys-fleece-tapered-trousers-KZ017684": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/tech-older-kids-boys-fleece-tapered-trousers-KZ017684",
+    "description": "Find the Nike Tech Older Kids' (Boys') Fleece Tapered Trousers at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Tech",
+    "title": "Nike Tech Older Kids' (Boys') Fleece Tapered Trousers. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "7d2b15a3c44f"
+  },
   "https://www.nike.com/il/t/tech-older-kids-boys-woven-jacket-DjtDZk": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -46300,6 +46717,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/unlimited-mens-therma-fit-repel-hooded-jacket-rlv6468W": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/unlimited-mens-therma-fit-repel-hooded-jacket-rlv6468W",
+    "description": "Find the Nike Unlimited Men's Therma-FIT Repel Hooded Jacket at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Unlimited",
+    "title": "Nike Unlimited Men's Therma-FIT Repel Hooded Jacket. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "9690d7ff99ed"
+  },
   "https://www.nike.com/il/t/unlimited-mens-therma-fit-versatile-jacket-bztrWt": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -47023,6 +47456,22 @@
   "https://www.nike.com/il/t/womens-cropped-tennis-t-shirt-ckXf3y1k": {
    "first_seen": "2026-11-27T14:34:53Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/womens-fleece-running-hat-and-gloves-set-VHX8Vz": {
+   "first_seen": "2026-12-22T12:21:19Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/womens-fleece-running-hat-and-gloves-set-VHX8Vz",
+    "description": "Find the Nike Women's Fleece Running Hat and Gloves Set at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike",
+    "title": "Nike Women's Fleece Running Hat and Gloves Set. Nike IL"
+   },
+   "seo_checked": "2026-12-22T12:21:19Z",
+   "seo_hash": "1d85e0a907ae"
   },
   "https://www.nike.com/il/t/womens-long-sleeve-full-zip-jacket-EvVFsqmG": {
    "first_seen": "2026-11-23T15:35:51Z",
