@@ -6,6 +6,941 @@
  },
  "events": [
   {
+   "after": "2026-12-23T13:59:00+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:29:37+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Tempo Bra",
+    "title": "Tempo Bra"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/tempo-bra/BR57.html"
+  },
+  {
+   "after": "2026-12-23T13:59:07+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:29:52+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Cozy Luxe Velour Hoodie",
+    "title": "Cozy Luxe Velour Hoodie"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/cozy-luxe-velour-hoodie/HD74.html"
+  },
+  {
+   "after": "2026-12-23T13:59:26+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:30:27+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "GO FLEX Full-Length High-Waisted Fleece Legging",
+    "title": "GO FLEX Full-Length High-Waisted Fleece Legging"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/go-flex-full-length-high-waisted-fleece-legging/LG99.html"
+  },
+  {
+   "after": "2026-12-23T14:01:06+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:33:52+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Pacer Run Hat",
+    "title": "Pacer Run Hat"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/pacer-run-hat/ZCM6.html"
+  },
+  {
+   "after": "2026-12-23T13:59:06+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:29:50+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "SkechTech Fleece Pace Hoodie",
+    "title": "SkechTech Fleece Pace Hoodie"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/skechtech-fleece-pace-hoodie/HD159.html"
+  },
+  {
+   "asset_type": "other",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Diamond Ottoman Jacket",
+    "title": "Diamond Ottoman Jacket"
+   },
+   "section": "(other pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/diamond-ottoman-jacket/JA247.html"
+  },
+  {
+   "after": "2026-12-23T13:59:19+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:30:13+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Go SHIELD Traverse Parka",
+    "title": "Go SHIELD Traverse Parka"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/go-shield-traverse-parka/JA392.html"
+  },
+  {
+   "after": "2026-12-23T13:59:20+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:30:15+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "GO WALK Diamond Jacket - Cozy Fit",
+    "title": "GO WALK Diamond Jacket - Cozy Fit"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/go-walk-diamond-jacket---cozy-fit/JA496.html"
+  },
+  {
+   "after": "2026-12-23T13:59:26+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:30:28+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "GO DRI All Day Long Sleeve Tee",
+    "title": "GO DRI All Day Long Sleeve Tee"
+   },
+   "section": "/go-dri-all-day-long-sleeve-tee",
+   "type": "updated",
+   "url": "https://www.skechers.com/go-dri-all-day-long-sleeve-tee/LT115.html"
+  },
+  {
+   "after": "2026-12-23T13:59:30+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:30:36+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "SKECHLUXE Elevate Performance Crew",
+    "title": "SKECHLUXE Elevate Performance Crew"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/skechluxe-elevate-performance-crew/LT223.html"
+  },
+  {
+   "after": "2026-12-23T13:59:32+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:30:41+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Godri All Day Thermal 1/2 Zip",
+    "title": "Godri All Day Thermal 1/2 Zip"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/godri-all-day-thermal-1%2F2-zip/LT292.html"
+  },
+  {
+   "after": "2026-12-23T13:59:44+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:31:06+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Cozy Luxe Velour Pant",
+    "title": "Cozy Luxe Velour Pant"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/cozy-luxe-velour-pant/PT178.html"
+  },
+  {
+   "after": "2026-12-23T13:59:48+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:31:13+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Skechers Fleece Jogger",
+    "title": "Skechers Fleece Jogger"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/skechers-fleece-jogger/PT369.html"
+  },
+  {
+   "after": "2026-12-23T13:59:57+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:31:29+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "GO STRETCH Ultra Performance 7 Inch Short",
+    "title": "GO STRETCH Ultra Performance 7 Inch Short"
+   },
+   "section": "/go-stretch-ultra-performance-7-inch-short",
+   "type": "updated",
+   "url": "https://www.skechers.com/go-stretch-ultra-performance-7-inch-short/SH172.html"
+  },
+  {
+   "after": "2026-12-23T13:59:58+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:31:31+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Tempo 4 Inch Run Short",
+    "title": "Tempo 4 Inch Run Short"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/tempo-4-inch-run-short/SH202.html"
+  },
+  {
+   "after": "2026-12-23T13:59:59+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:31:32+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "GO Flex Harmony 8 Inch Bike Short",
+    "title": "GO Flex Harmony 8 Inch Bike Short"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/go-flex-harmony-8-inch-bike-short/SH244.html"
+  },
+  {
+   "after": "2026-12-23T14:00:19+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:32:08+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Stride Performance Tee",
+    "title": "Stride Performance Tee"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/stride-performance-tee/TP162.html"
+  },
+  {
+   "after": "2026-12-23T14:00:37+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:32:40+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Ace Performance Tank",
+    "title": "Ace Performance Tank"
+   },
+   "section": "/ace-performance-tank",
+   "type": "updated",
+   "url": "https://www.skechers.com/ace-performance-tank/TT118.html"
+  },
+  {
+   "after": "2026-12-23T14:00:39+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:32:44+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "On The Court Tank",
+    "title": "On The Court Tank"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/on-the-court-tank/TT168.html"
+  },
+  {
+   "after": "2026-12-23T14:01:05+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:33:49+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "University Baseball Hat",
+    "title": "University Baseball Hat"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/university-baseball-hat/ZBB14.html"
+  },
+  {
+   "after": "2026-12-23T14:01:05+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:33:51+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Collegiate Baseball Hat",
+    "title": "Collegiate Baseball Hat"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/collegiate-baseball-hat/ZBB56.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Arch Fit Virtue - Imagine",
+    "title": "Arch Fit Virtue - Imagine"
+   },
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/arch-fit-virtue--%C2%A0imagine/104951.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Foamies: Arch Fit Upbeat - Sunrise",
+    "title": "Foamies: Arch Fit Upbeat - Sunrise"
+   },
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/foamies-arch-fit-upbeat---sunrise/111257.html"
+  },
+  {
+   "after": "2026-12-23T13:29:56+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T13:32:18+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "BOBS Wander Luxe - Blooming Walk",
+    "title": "BOBS Wander Luxe - Blooming Walk"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/bobs-wander-luxe---blooming-walk/114251.html"
+  },
+  {
+   "after": "2026-12-23T13:32:18+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T13:36:05+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Waterproof: GO GOLF Jasmine 2 GF",
+    "title": "Waterproof: GO GOLF Jasmine 2 GF"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/waterproof-go-golf-jasmine-2-gf/123099.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Skechers Slip-ins: Glide-Step Vortex - Rapid Edge",
+    "title": "Skechers Slip-ins: Glide-Step Vortex - Rapid Edge"
+   },
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-glide-step-vortex---rapid-edge/129827.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Skechers Slip-ins Waterproof: Glide-Step Pro - Rainy Daze",
+    "title": "Skechers Slip-ins Waterproof: Glide-Step Pro - Rainy Daze"
+   },
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-waterproof-glide-step-pro---rainy-daze/150486.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "D'Lites - Radiant Pop",
+    "title": "D'Lites - Radiant Pop"
+   },
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/dlites---radiant-pop/150967.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Reggae - Irie Mon",
+    "title": "Reggae - Irie Mon"
+   },
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/reggae---irie-mon/163013.html"
+  },
+  {
+   "after": "2026-12-23T13:39:47+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T13:50:27+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Relaxed Fit: Easy Going - Cozy Inn",
+    "title": "Relaxed Fit: Easy Going - Cozy Inn"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/relaxed-fit-easy-going---cozy-inn/168049.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-relaxed-fit-viper-court-reload-2/172145.html"
+  },
+  {
+   "after": "2026-12-23T13:43:20+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T13:57:42+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Skechers Slip-ins Work Slip Resistant: Summits - Colsin",
+    "title": "Skechers Slip-ins Work Slip Resistant: Summits - Colsin"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/skechers-slip-ins-work-slip-resistant-summits---colsin/200205.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-relaxed-fit-muralta---nolan/211434.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-golf-waterproof-reserve-sl/214166.html"
+  },
+  {
+   "after": "2026-12-23T14:01:10+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:34:00+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Round Rhinestone Sunglasses",
+    "title": "Round Rhinestone Sunglasses"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/round-rhinestone-sunglasses/ZE9093.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-glide-step---vibe-runner/304013L.html"
+  },
+  {
+   "after": "2026-12-23T13:56:52+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:24:53+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Skechers Slip-ins: Bounder Pro",
+    "title": "Skechers Slip-ins: Bounder Pro"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/skechers-slip-ins-bounder-pro/404208N.html"
+  },
+  {
+   "after": "2026-12-23T14:00:56+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:33:28+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "6 Pack Women's Low Cut Sport Stripe Socks",
+    "title": "6 Pack Women's Low Cut Sport Stripe Socks"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/6-pack-womens-low-cut-sport-stripe-socks/Z108498.html"
+  },
+  {
+   "after": "2026-12-23T14:00:58+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:33:31+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "6 Pack Low Cut Non Terry Socks",
+    "title": "6 Pack Low Cut Non Terry Socks"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/6-pack-low-cut-non-terry-socks/Z112222.html"
+  },
+  {
+   "after": "2026-12-23T14:01:03+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:33:47+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "6 Pack Women's Low Cut Texture Knit Socks",
+    "title": "6 Pack Women's Low Cut Texture Knit Socks"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/6-pack-womens-low-cut-texture-knit-socks/Z601824.html"
+  },
+  {
+   "after": "2026-12-23T14:01:08+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:33:55+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Square Soft Touch Sunglasses",
+    "title": "Square Soft Touch Sunglasses"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/square-soft-touch-sunglasses/ZE00279.html"
+  },
+  {
+   "after": "2026-12-23T14:00:05+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:31:44+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Skechweave Diamond Colorblocked Hat",
+    "title": "Skechweave Diamond Colorblocked Hat"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/skechweave-diamond-colorblocked-hat/SKCH5003.html"
+  },
+  {
+   "after": "2026-12-23T14:00:10+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T14:31:50+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/single-loop-backpack/SKCHD483.html"
+  },
+  {
+   "after": "2026-12-23T14:00:12+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:31:53+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "Cinch Bag",
+    "title": "Cinch Bag"
+   },
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/cinch-bag/SKSP7635.html"
+  },
+  {
+   "after": "2026-12-23T14:01:12+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:34:05+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/washed-triple-s-hat/ZKCH3159.html"
+  },
+  {
+   "after": "2026-12-23T14:01:14+00:00",
+   "asset_type": "product",
+   "before": "2026-12-22T14:34:12+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/essential-backpack/ZKCH8442.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/foamies-arch-fit-upbeat---sunrise/111257_WHT.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-go-walk-flex---grand-entry/124836_BKW.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-go-walk-glide-step-2.0---maria/125144_WLV.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/go-walk-arch-fit-2.0-sandal---grace/140836_MVE.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Arch Fit 3.0 - Easy Flow",
+    "title": "Arch Fit 3.0 - Easy Flow"
+   },
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/arch-fit-3.0---easy-flow/150884_NVY.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-aero-burst/172210_WLB.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/max-cushioning-endeavour/129470_LTGY.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-max-cushioning-endeavour---hallandale/129473_BKBL.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/max-cushioning-elite-3---valares/129721W_BBK.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/relaxed-fit-easy-going---clear-days/159416_NVMT.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-aero-burst/172210_NVAQ.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-aero-burst/172215_LGBL.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-aero-pulse/172220_BKYB.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-bounder-pro/303690L_LAV.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-contour-foam---cozy-fit/403892L_BKW.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/s-lights-sola-glow---color-breeze/303713L_LVMT.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/s-lights-sola-glow-2.0---dazzle-steps/303729L_BKLV.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/elite-sport-pulse/304210L_BKHP.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/twinkle-toes-twinkle-sparks---butterfly-sky/314470L_LVMT.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "added",
+   "url": "https://www.skechers.com/skechers-slip-ins-go-run-consistent-2.0---brisk-pacer/404201L_CHAR.html"
+  },
+  {
+   "after": "2026-12-22T22:41:17+00:00",
+   "asset_type": "other",
+   "before": "2026-12-21T22:11:46+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "section": "/women",
+   "type": "updated",
+   "url": "https://www.skechers.com/women/shop-by-activity/walking"
+  },
+  {
+   "after": "2026-12-22T23:08:27+00:00",
+   "asset_type": "category",
+   "before": "2026-12-21T23:22:18+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "section": "/technologies",
+   "type": "updated",
+   "url": "https://www.skechers.com/technologies/collections/go-golf"
+  },
+  {
+   "after": "2026-12-22T21:20:17+00:00",
+   "asset_type": "product",
+   "before": "2026-11-19T16:09:51+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "section": "(product pages)",
+   "type": "updated",
+   "url": "https://www.skechers.com/us-kid-clp-2026.html"
+  },
+  {
+   "after": "2026-12-23T17:18:34+00:00",
+   "asset_type": "other",
+   "before": "2026-12-22T17:19:26+00:00",
+   "date": "2026-12-24T12:03:13Z",
+   "page": {
+    "h1": "20% OFF Boots & Outdoor Styles",
+    "title": "SKECHERS | The Comfort Technology Company"
+   },
+   "section": "/",
+   "type": "updated",
+   "url": "https://www.skechers.com/"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/dlites---fresh-start/11931EW_WSL.html"
+  },
+  {
+   "asset_type": "other",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": "2024-04-08T00:36:20+00:00",
+   "section": "(other pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/matt-fitzpatrick-go-golf-blade"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/play-scene-2.0/407640N.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Seager - Stat",
+    "title": "Seager - Stat"
+   },
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/seager---stat/49481.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-arch-fit-court-break---single-vented/183403.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-arch-fit-court-break---single-vented/183403_BLK.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Skechers Slip-ins Britto: Contour Foam - Britto Landscape",
+    "title": "Skechers Slip-ins Britto: Contour Foam - Britto Landscape"
+   },
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-britto-contour-foam---britto-landscape/150839.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-glide-step-comfort---steady-grace/159547_DKNV.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-go-golf-arch-fit---line-up/214110.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-go-golf-arch-fit---line-up/214110_GRY.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Skechers Slip-ins: GO RUN Consistent 2.0 - Endure",
+    "title": "Skechers Slip-ins: GO RUN Consistent 2.0 - Endure"
+   },
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-go-run-consistent-2.0---endure/128615.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-go-walk-max-cushioning-hyper-burst---nikita/125881_NAT.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-go-walk-max-cushioning-hyper-burst---nikita/125881_NVPK.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-go-walk-now---khloe/125643_NVPK.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Skechers Slip-ins Relaxed Fit: Easy Going - Cozy Weather 4",
+    "title": "Skechers Slip-ins Relaxed Fit: Easy Going - Cozy Weather 4"
+   },
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-relaxed-fit-easy-going---cozy-weather-4/168193.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Skechers Slip-ins Waterproof: Contour Foam - Cozy Fit Misty Veil",
+    "title": "Skechers Slip-ins Waterproof: Contour Foam - Cozy Fit Misty Veil"
+   },
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-waterproof-contour-foam---cozy-fit-misty-veil/150938.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/skechers-slip-ins-waterproof-contour-foam---cozy-fit-misty-veil/150938_BRN.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/waterproof-relaxed-fit-trego---stormie-frost/167886_OLV.html"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-24T12:03:13Z",
+   "lastmod": null,
+   "section": "(product pages)",
+   "type": "removed",
+   "url": "https://www.skechers.com/work-slip-resistant-relaxed-fit-dighton---bricelyn/77200W_BLK.html"
+  },
+  {
    "after": "2026-12-22T14:29:37+00:00",
    "asset_type": "other",
    "before": "2026-12-21T14:08:33+00:00",
@@ -108558,6 +109493,16 @@
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "added": 31,
+    "removed": 19,
+    "updated": 39
+   },
+   "date": "2026-12-24T12:03:13Z",
+   "status": "ok",
+   "total_urls": 5664
+  },
   {
    "counts": {
     "added": 49,
