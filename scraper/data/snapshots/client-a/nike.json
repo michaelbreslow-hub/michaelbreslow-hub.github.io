@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-24T12:03:13Z",
+  "last_run": "2026-12-25T11:53:40Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -15112,43 +15112,163 @@
   },
   "https://www.nike.com/il/a/kelly-starrett-on-preventing-injuries": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/kelly-starrett-on-preventing-injuries",
+    "description": "After CrossFit trainer Kelly Starrett suffered a repetitive strain injury that halted his professional kayaking career, he decided to become a physiotherapist. Now, the co-founder of The Ready State and bestselling author of Becoming a Supple Leopard is showing us how to prevent injuries and reduce ",
+    "h1": "Trained Podcast: Boost Your Mobility With Kelly Starrett",
+    "title": "How to Prevent Injuries, According to Kelly Starrett, DPT. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "8983dc5a009c"
   },
   "https://www.nike.com/il/a/kerolin-nicoli-football-stories": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/kerolin-nicoli-football-stories",
+    "description": "Faced with the possibility of never being able to play football again, Kerolin rose against the odds. Discover how she went from being brilliant in Brazil to a star in the USA.",
+    "h1": null,
+    "title": "Kerolin Nicoli - Football Stories - Nike. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "734f30e3f6c1"
   },
   "https://www.nike.com/il/a/kettlebell-swings": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/kettlebell-swings",
+    "description": "Trainers explain how to do kettlebell swings safely and master the form.",
+    "h1": "Kettlebell Swings: How To Do Them, Muscles Worked and Common Mistakes",
+    "title": "Kettlebell Swings: What They Are and What Muscles They Work. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "945ca35150f5"
   },
   "https://www.nike.com/il/a/kids-leggings": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/kids-leggings",
+    "description": "Explore comfy, versatile Nike leggings for kids in this Nike buying guide.",
+    "h1": "The best Nike leggings for kids",
+    "title": "The Best Kids' Leggings From Nike. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "8de384cc4c46"
   },
   "https://www.nike.com/il/a/kids-of-immigrants-nike-tiempo": {
    "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/kids-of-immigrants-nike-tiempo",
+    "description": "Nike and Kids Of Immigrants bring their partnership to football boots with the Tiempo Maestro Elite and Tiempo Streetgato. Get release dates and details.",
+    "h1": "Nike and Kids Of Immigrants Return With the Tiempo Maestro Elite and Tiempo Streetgato",
+    "title": "Nike x Kids Of Immigrants Tiempo Collection: Release Info. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "8f4fc4a90077"
   },
   "https://www.nike.com/il/a/kimia-alizadeh": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/kimia-alizadeh",
+    "description": "Discover Kimia Alizadeh's story: an Olympic medallist, Nike athlete and advocate for the refugee community. A Taekwondo star defying the odds.",
+    "h1": "Kimia Alizadeh",
+    "title": "Nike Athlete: Kimia Alizadeh. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "60d1527a60cb"
   },
   "https://www.nike.com/il/a/knee-sleeves-for-squats": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/knee-sleeves-for-squats",
+    "description": "During a tough workout, your knees may need a little TLC. While not a replacement for training, knee sleeves can help. See how in this ultimate guide.",
+    "h1": "Get Extra Support for Squats with the Right Knee Sleeves",
+    "title": "How Knee Sleeves Can Improve Your Squats. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "19866ff8a123"
   },
   "https://www.nike.com/il/a/kobe-3-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/kobe-3-release-info",
+    "description": "Reengineered for today's game, the Kobe 3 Protro delivers next-level responsiveness, traction and comfort in a clean, no-frills package built for serious hoopers.",
+    "h1": "Kobe 3 Protro: How Nike retooled an icon with modern-day technology",
+    "title": "Kobe 3 Protro: how Nike retooled an icon with modern-day technology. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "4521da61c61a"
   },
   "https://www.nike.com/il/a/kobe-9-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/kobe-9-release-info",
+    "description": "Discover the details behind the creation of the Kobe 9 Protro.",
+    "h1": "Kobe 9 Protro: how Kobe Bryant's endless pursuit of perfection redefined a masterpiece",
+    "title": "Kobe 9 Protro: how Kobe Bryant's endless pursuit of perfection redefined a masterpiece. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "c71b589dd09d"
   },
   "https://www.nike.com/il/a/kobe-ad-protro-release-info": {
    "first_seen": "2026-10-10T05:07:09Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/kobe-ad-protro-release-info",
+    "description": "The Kobe A.D. Protro will be released on 1 October 2026, starting with the Purple Stardust colourway. See every upgrade, from React cushioning to a ZoomX upgrade.",
+    "h1": "Kobe A.D. Protro: Kobe's First Post-Retirement Shoe Returns, Rebuilt for Today's Game",
+    "title": "Nike Kobe A.D. Protro Release: What's New and How to Get It. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "e069c646393f"
   },
   "https://www.nike.com/il/a/laurea-alvarez-street-football-barcelona": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -24408,9 +24528,29 @@
    "seo_checked": "2026-09-29T05:06:47Z",
    "seo_hash": "608a487c79ff"
   },
+  "https://www.nike.com/il/t/24-7-impossiblysoft-womens-dri-fit-full-zip-top-xkG3mLSd": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/24-7-impossiblysoft-womens-dri-fit-full-zip-tunic-ltWpYTab": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/24-7-impossiblysoft-womens-dri-fit-high-waisted-barrel-trousers-FVHZaDK5": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/24-7-impossiblysoft-womens-dri-fit-high-waisted-barrel-trousers-FVHZaDK5",
+    "description": "Find the Nike 24.7 ImpossiblySoft Women's Dri-FIT High-Waisted Barrel Trousers at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike 24.7 ImpossiblySoft",
+    "title": "Nike 24.7 ImpossiblySoft Women's Dri-FIT High-Waisted Barrel Trousers. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "1a3083aac9e3"
   },
   "https://www.nike.com/il/t/24-7-impossiblysoft-womens-dri-fit-high-waisted-wide-leg-trousers-urwbBpjC": {
    "first_seen": "2026-11-03T12:33:32Z",
@@ -25116,6 +25256,22 @@
    "seo_checked": "2026-12-03T04:30:43Z",
    "seo_hash": "2fa98e37fee3"
   },
+  "https://www.nike.com/il/t/acg-dolomiti-womens-skirt-RKCuoVts": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/acg-dolomiti-womens-skirt-RKCuoVts",
+    "description": "Find the ACG Dolomiti Women's Skirt at Nike.com. Shop online at Nike.com.",
+    "h1": "ACG Dolomiti",
+    "title": "ACG Dolomiti Women's Skirt. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "e86858cf76c4"
+  },
   "https://www.nike.com/il/t/acg-dolomiti-womens-trousers-rM2i3okX": {
    "first_seen": "2026-10-01T05:07:14Z",
    "http": {
@@ -25368,6 +25524,10 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/acg-mens-dri-fit-t-shirt-ZmEK8yZC": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/acg-mens-dri-fit-t-shirt-yPvRQwQY": {
    "first_seen": "2026-11-03T12:33:32Z",
    "http": {
@@ -25556,6 +25716,10 @@
    "seo_checked": "2026-12-23T11:57:05Z",
    "seo_hash": "bd12c2e341c2"
   },
+  "https://www.nike.com/il/t/acg-radical-airflow-mens-aero-fit-short-sleeve-trail-running-top-YT5Q5BuS": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/acg-radical-airflow-mens-dri-fit-trail-running-tank-top-BsmVTAHf": {
    "first_seen": "2026-11-20T13:46:16Z",
    "http": {
@@ -25683,6 +25847,10 @@
    },
    "seo_checked": "2026-12-18T10:54:17Z",
    "seo_hash": "9dde808b62c2"
+  },
+  "https://www.nike.com/il/t/acg-second-sunrise-mens-dri-fit-12-5cm-approx-trail-running-shorts-3c4vlSsa": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
   },
   "https://www.nike.com/il/t/acg-second-sunrise-mens-dri-fit-adv-short-sleeve-trail-running-top-vQjmEGJL": {
    "first_seen": "2026-12-23T11:57:05Z",
@@ -26076,6 +26244,38 @@
    "seo_checked": "2026-09-25T05:05:45Z",
    "seo_hash": "8cef26ab0dc2"
   },
+  "https://www.nike.com/il/t/acg-womens-dri-fit-t-shirt-QdrXd6wR": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/acg-womens-dri-fit-t-shirt-QdrXd6wR",
+    "description": "Find the ACG Women's Dri-FIT T-Shirt at Nike.com. Shop online at Nike.com.",
+    "h1": "ACG",
+    "title": "ACG Women's Dri-FIT T-Shirt. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "c254782e39a1"
+  },
+  "https://www.nike.com/il/t/acg-womens-dri-fit-t-shirt-rWz35Xoy": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/acg-womens-dri-fit-t-shirt-rWz35Xoy",
+    "description": "Find the ACG Women's Dri-FIT T-Shirt at Nike.com. Shop online at Nike.com.",
+    "h1": "ACG",
+    "title": "ACG Women's Dri-FIT T-Shirt. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "7186218d6ff7"
+  },
   "https://www.nike.com/il/t/acg-womens-t-shirt-le66f7Eg": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -26284,6 +26484,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/air-force-1-07-lv8-mens-shoes-KSaHzF8d": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-force-1-07-lv8-mens-shoes-KSaHzF8d",
+    "description": "Find the Nike Air Force 1 '07 LV8 Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Force 1 '07 LV8",
+    "title": "Nike Air Force 1 '07 LV8 Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "e430d33fd547"
+  },
   "https://www.nike.com/il/t/air-force-1-07-lv8-mens-shoes-bXB3QoaD": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -26300,9 +26516,41 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/air-force-1-07-mens-shoes-r0F9qNIn": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-force-1-07-mens-shoes-r0F9qNIn",
+    "description": "Find the Nike Air Force 1 '07 Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Force 1 '07",
+    "title": "Nike Air Force 1 '07 Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "086837bdf090"
+  },
   "https://www.nike.com/il/t/air-force-1-07-mens-shoes-rWtqPn": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/air-force-1-07-mens-shoes-xu3PfF8b": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-force-1-07-mens-shoes-xu3PfF8b",
+    "description": "Find the Nike Air Force 1 '07 Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Force 1 '07",
+    "title": "Nike Air Force 1 '07 Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "4476b3542ed7"
   },
   "https://www.nike.com/il/t/air-force-1-07-mid-womens-shoe-FJgWFP": {
    "first_seen": "2026-09-25T05:05:45Z",
@@ -26323,6 +26571,22 @@
   "https://www.nike.com/il/t/air-force-1-07-next-nature-womens-shoes-lkVhs6": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/air-force-1-07-premium-mens-shoes-HulaLdqN": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-force-1-07-premium-mens-shoes-HulaLdqN",
+    "description": "Find the Nike Air Force 1 '07 Premium Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Force 1 '07 Premium",
+    "title": "Nike Air Force 1 '07 Premium Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "9c1d3a55e553"
   },
   "https://www.nike.com/il/t/air-force-1-07-se-leopard-womens-shoes-RaY0sFlk": {
    "first_seen": "2026-10-09T05:08:23Z",
@@ -26684,6 +26948,22 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/air-jordan-1-low-se-mens-shoes-IxifajK2": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-jordan-1-low-se-mens-shoes-IxifajK2",
+    "description": "Find the Air Jordan 1 Low SE Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Air Jordan 1 Low SE",
+    "title": "Air Jordan 1 Low SE Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "2daa110eb32b"
+  },
   "https://www.nike.com/il/t/air-jordan-1-low-se-mens-shoes-LLj3YXEa": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -26703,6 +26983,22 @@
   "https://www.nike.com/il/t/air-jordan-1-low-se-mens-shoes-ls71jS9k": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/air-jordan-1-low-se-mens-shoes-nCHPOSaV": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-jordan-1-low-se-mens-shoes-nCHPOSaV",
+    "description": "Find the Air Jordan 1 Low SE Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Air Jordan 1 Low SE",
+    "title": "Air Jordan 1 Low SE Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "3ce496a185c0"
   },
   "https://www.nike.com/il/t/air-jordan-1-low-se-mens-shoes-sUrhJ4qZ": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -26875,6 +27171,22 @@
   "https://www.nike.com/il/t/air-jordan-1-mid-se-mens-shoes-8VFEvWYV": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/air-jordan-1-mid-se-mens-shoes-9X0lUaxW": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-jordan-1-mid-se-mens-shoes-9X0lUaxW",
+    "description": "Find the Air Jordan 1 Mid SE Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Air Jordan 1 Mid SE",
+    "title": "Air Jordan 1 Mid SE Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "72266c714b45"
   },
   "https://www.nike.com/il/t/air-jordan-1-mid-se-mens-shoes-Fxadxoyj": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -27067,6 +27379,22 @@
    },
    "seo_checked": "2026-11-18T13:36:41Z",
    "seo_hash": "27de9811d727"
+  },
+  "https://www.nike.com/il/t/air-jordan-1-mid-se-shoes-Xq5SSqty": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-jordan-1-mid-se-shoes-Xq5SSqty",
+    "description": "Find the Air Jordan 1 Mid SE Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Air Jordan 1 Mid SE",
+    "title": "Air Jordan 1 Mid SE Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "f3921de28e46"
   },
   "https://www.nike.com/il/t/air-jordan-1-mid-se-space-jam-mens-shoes-zM8DWmww": {
    "first_seen": "2026-10-10T05:07:09Z",
@@ -27488,6 +27816,10 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/air-max-90-mens-shoes-XJICkoMx": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/air-max-90-mens-shoes-ZkLpPkYi": {
    "first_seen": "2026-12-03T04:30:43Z",
    "http": {
@@ -27507,6 +27839,22 @@
   "https://www.nike.com/il/t/air-max-90-older-kids-shoe-S7RrQb26": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/air-max-90-premium-mens-shoes-HzscVW": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-max-90-premium-mens-shoes-HzscVW",
+    "description": "Find the Nike Air Max 90 Premium Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Max 90 Premium",
+    "title": "Nike Air Max 90 Premium Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "72df1da0933e"
   },
   "https://www.nike.com/il/t/air-max-90-premium-mens-shoes-Rl2i2QVe": {
    "first_seen": "2026-12-18T10:54:17Z",
@@ -28064,6 +28412,22 @@
    "seo_checked": "2026-12-04T05:41:05Z",
    "seo_hash": "1f6f5bffebd0"
   },
+  "https://www.nike.com/il/t/air-max-plus-premium-scorpion-mens-shoes-H9aSRSzp": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-max-plus-premium-scorpion-mens-shoes-H9aSRSzp",
+    "description": "Find the Nike Air Max Plus Premium 'Scorpion' Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Max Plus Premium 'Scorpion'",
+    "title": "Nike Air Max Plus Premium 'Scorpion' Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "d6624863db55"
+  },
   "https://www.nike.com/il/t/air-max-plus-premium-younger-kids-shoes-vtp2DOpI": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -28071,6 +28435,22 @@
   "https://www.nike.com/il/t/air-max-plus-se-older-kids-shoes-6Z2WtqM8": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/air-max-plus-vii-mens-shoes-G64sx7kd": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/air-max-plus-vii-mens-shoes-G64sx7kd",
+    "description": "Find the Nike Air Max Plus VII Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Max Plus VII",
+    "title": "Nike Air Max Plus VII Men's Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "39c5b16f69d2"
   },
   "https://www.nike.com/il/t/air-max-plus-vii-mens-shoes-izcUkOG0": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -28352,6 +28732,22 @@
    "seo_checked": "2026-12-23T11:57:05Z",
    "seo_hash": "64c05a5675d5"
   },
+  "https://www.nike.com/il/t/article-fleece-womens-oversized-cropped-collared-jacket-PsmOi5jG": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/article-fleece-womens-oversized-cropped-collared-jacket-PsmOi5jG",
+    "description": "Find the Nike Article Fleece Women's Oversized Cropped Collared Jacket at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Article Fleece",
+    "title": "Nike Article Fleece Women's Oversized Cropped Collared Jacket. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "1910dd9decab"
+  },
   "https://www.nike.com/il/t/article-fleece-womens-oversized-full-zip-hoodie-jP8iwlVL": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -28391,6 +28787,14 @@
    },
    "seo_checked": "2026-10-03T05:06:03Z",
    "seo_hash": "f207c72433dd"
+  },
+  "https://www.nike.com/il/t/article-womens-loose-mid-rise-poly-taffeta-trousers-35Y44EOw": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/article-womens-mid-rise-cotton-blend-trousers-2vPHgBgQ": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
   },
   "https://www.nike.com/il/t/article-womens-oversized-poly-taffeta-jacket-izRRTihY": {
    "first_seen": "2026-12-24T12:03:13Z",
@@ -30276,6 +30680,22 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/club-mens-crew-neck-jumper-nW9QVYTm": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/club-mens-crew-neck-jumper-nW9QVYTm",
+    "description": "Find the Nike Club Men's Crew-Neck Jumper at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Club",
+    "title": "Nike Club Men's Crew-Neck Jumper. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "3462842eff50"
+  },
   "https://www.nike.com/il/t/club-mens-french-terry-crew-zWJ8Nw": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -30327,6 +30747,42 @@
    },
    "seo_checked": "2026-12-18T10:54:17Z",
    "seo_hash": "f0b4d94771c6"
+  },
+  "https://www.nike.com/il/t/club-mens-loose-long-sleeve-waffle-top-8JaIp5ie": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/club-mens-loose-ribbed-polo-7xlRjDS2": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/club-mens-loose-ribbed-polo-7xlRjDS2",
+    "description": "Find the Nike Club Men's Loose Ribbed Polo at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Club",
+    "title": "Nike Club Men's Loose Ribbed Polo. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "40cf06b1a4a0"
+  },
+  "https://www.nike.com/il/t/club-mens-loose-waffle-top-jirTw4Cm": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/club-mens-loose-waffle-top-jirTw4Cm",
+    "description": "Find the Nike Club Men's Loose Waffle Top at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Club",
+    "title": "Nike Club Men's Loose Waffle Top. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "c4b28fec456b"
   },
   "https://www.nike.com/il/t/club-mens-poly-knit-tracksuit-jQ6X85": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -30564,6 +31020,10 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/cortez-textile-womens-shoes-pUdpEqc7": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/cortez-womens-shoes-8cFEEA8n": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -30618,6 +31078,10 @@
   },
   "https://www.nike.com/il/t/cotton-cushion-quarter-socks-3-pair-JNCWnJ": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/court-advantage-mens-dri-fit-short-sleeve-tennis-top-2zSKMPfj": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/court-borough-low-older-kids-shoes-jALV55lF": {
@@ -30882,6 +31346,10 @@
   },
   "https://www.nike.com/il/t/diamond-standout-mcs-baseball-boots-N2CV9YiG": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/dna-mens-dri-fit-pullover-basketball-hoodie-xP3hY3JD": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/dna-older-kids-12-5cm-approx-basketball-shorts-51X7MX": {
@@ -31396,6 +31864,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/everyday-elevated-camo-ankle-socks-3-pairs-28oXksSB": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/everyday-elevated-camo-ankle-socks-3-pairs-28oXksSB",
+    "description": "Find the Nike Everyday Elevated Camo Ankle Socks (3 Pairs) at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Everyday Elevated",
+    "title": "Nike Everyday Elevated Camo Ankle Socks (3 Pairs). Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "6f830107294d"
+  },
   "https://www.nike.com/il/t/everyday-elevated-crew-socks-2-pairs-JjS46rr3": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -31583,6 +32067,10 @@
    },
    "seo_checked": "2026-11-06T12:38:57Z",
    "seo_hash": "e06a5ed8905d"
+  },
+  "https://www.nike.com/il/t/fairway-fresh-mens-therma-fit-golf-1-4-zip-top-QMseWR7R": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
   },
   "https://www.nike.com/il/t/fast-mens-dri-fit-8cm-approx-brief-lined-running-shorts-WRbqzN": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -31968,19 +32456,11 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/fc-barcelona-strike-away-mens-kobe-dri-fit-football-knit-drill-top-P8BPEBEl": {
-   "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
-  },
   "https://www.nike.com/il/t/fc-barcelona-strike-away-mens-kobe-dri-fit-football-knit-shorts-eVprGvdu": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/fc-barcelona-strike-away-mens-kobe-dri-fit-football-knit-trousers-BG5j8sai": {
-   "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/fc-barcelona-strike-away-mens-kobe-dri-fit-football-short-sleeve-top-n4LIfVhp": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
@@ -32472,12 +32952,16 @@
    "seo_checked": "2026-12-18T10:54:17Z",
    "seo_hash": "ba0b8268f30b"
   },
-  "https://www.nike.com/il/t/flex-train-womens-workout-shoes-7Jw4jb0k": {
-   "first_seen": "2026-09-24T08:34:55Z",
+  "https://www.nike.com/il/t/flex-train-womens-workout-shoes-IzTcQY8A": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/flow-womens-dri-fit-2-in-1-mesh-running-shorts-7iTyThYe": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/flow-womens-dri-fit-2-in-1-running-shorts-FTyxPeXn": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/flow-womens-dri-fit-high-waisted-2-in-1-running-shorts-euPVoGXP": {
@@ -32655,6 +33139,22 @@
    },
    "seo_checked": "2026-11-01T11:36:35Z",
    "seo_hash": "982a1ef940ff"
+  },
+  "https://www.nike.com/il/t/form-mens-dri-fit-18cm-approx-training-shorts-I1Vzzjxq": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/form-mens-dri-fit-18cm-approx-training-shorts-I1Vzzjxq",
+    "description": "Find the Nike Form Men's Dri-FIT 18cm (Approx.) Training Shorts at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Form",
+    "title": "Nike Form Men's Dri-FIT 18cm (Approx.) Training Shorts. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "2f4acd66c4de"
   },
   "https://www.nike.com/il/t/form-mens-dri-fit-18cm-approx-unlined-versatile-shorts-1Kl48s": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -33308,6 +33808,10 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/hybrid-rn-womens-training-shoes-FHGiQ6eU": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/hybrid-rn-womens-training-shoes-vJP9eDts": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -33390,6 +33894,10 @@
   },
   "https://www.nike.com/il/t/initiator-womens-shoes-jKr5LX": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/initiator-womens-shoes-k97p78sp": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/intensity-mens-training-belt-gqPH19": {
@@ -34496,6 +35004,26 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/jordan-brooklyn-mens-long-sleeve-t-shirt-OinF6Aj0": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/jordan-brooklyn-mens-long-sleeve-top-nhq7UV26": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-brooklyn-mens-long-sleeve-top-nhq7UV26",
+    "description": "Find the Jordan Brooklyn Men's Long-Sleeve Top at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan Brooklyn",
+    "title": "Jordan Brooklyn Men's Long-Sleeve Top. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "40700ee763b2"
+  },
   "https://www.nike.com/il/t/jordan-brooklyn-mens-mesh-cat-scratch-shorts-XloJipyJ": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -35108,6 +35636,22 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/jordan-brooklyn-womens-woven-anthem-jacket-XDB2zBvO": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-brooklyn-womens-woven-anthem-jacket-XDB2zBvO",
+    "description": "Find the Jordan Brooklyn Women's Woven Anthem Jacket at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan Brooklyn",
+    "title": "Jordan Brooklyn Women's Woven Anthem Jacket. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "22889137dbe3"
+  },
   "https://www.nike.com/il/t/jordan-club-adjustable-festival-hat-mGeVOJa1": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -35334,6 +35878,10 @@
   },
   "https://www.nike.com/il/t/jordan-flight-essentials-mens-pocket-t-shirt-7ysTizuI": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/jordan-flight-essentials-mens-t-shirt-1g1DbOhb": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/jordan-flight-essentials-mens-varsity-jacket-pgqyen7O": {
@@ -35916,6 +36464,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/jordan-mens-t-shirt-xP61YRze": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-mens-t-shirt-xP61YRze",
+    "description": "Find the Jordan Men's T-Shirt at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan",
+    "title": "Jordan Men's T-Shirt. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "fee05b813c1e"
+  },
   "https://www.nike.com/il/t/jordan-mvp-92-baby-toddler-shoes-La1KvHCx": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -36344,6 +36908,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-basketball-t-shirt-oAtJkatk": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-basketball-t-shirt-oAtJkatk",
+    "description": "Find the Jordan Sport Men's Dri-FIT Basketball T-Shirt at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan Sport",
+    "title": "Jordan Sport Men's Dri-FIT Basketball T-Shirt. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "2c6fbcef5599"
+  },
   "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-golf-polo-n6snL3": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -36375,6 +36955,22 @@
   "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-sleeveless-base-layer-tank-top-ts1XHT": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-training-sleeveless-top-dGd1ctkU": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-training-sleeveless-top-dGd1ctkU",
+    "description": "Find the Jordan Sport Men's Dri-FIT Training Sleeveless Top at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan Sport",
+    "title": "Jordan Sport Men's Dri-FIT Training Sleeveless Top. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "499db4aefced"
   },
   "https://www.nike.com/il/t/jordan-sport-mens-dri-fit-woven-training-jacket-AlrqknDP": {
    "first_seen": "2026-12-22T12:21:19Z",
@@ -36455,6 +37051,22 @@
   "https://www.nike.com/il/t/jordan-sport-womens-dri-fit-high-waisted-12-5cm-approx-shorts-Czv53BR7": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/jordan-sport-womens-dri-fit-high-waisted-12-5cm-approx-shorts-fbDHmo97": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/jordan-sport-womens-dri-fit-high-waisted-12-5cm-approx-shorts-fbDHmo97",
+    "description": "Find the Jordan Sport Women's Dri-FIT High-Waisted 12.5cm (approx.) Shorts at Nike.com. Shop online at Nike.com.",
+    "h1": "Jordan Sport",
+    "title": "Jordan Sport Women's Dri-FIT High-Waisted 12.5cm (approx.) Shorts. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "0e2ddfa940c6"
   },
   "https://www.nike.com/il/t/jordan-sport-womens-dri-fit-high-waisted-15cm-approx-shorts-r2Lj75": {
    "first_seen": "2026-12-03T04:30:43Z",
@@ -36671,22 +37283,6 @@
   "https://www.nike.com/il/t/jr-mercurial-superfly-11-academy-younger-kids-multi-ground-high-top-football-boots-SecGEXCl": {
    "first_seen": "2026-10-22T05:21:45Z",
    "lastmod": null
-  },
-  "https://www.nike.com/il/t/jr-mercurial-superfly-11-club-older-kids-indoor-court-high-top-football-shoes-NoIsu2vm": {
-   "first_seen": "2026-12-10T20:29:21Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": null,
-   "seo": {
-    "canonical": "https://www.nike.com/il/t/jr-mercurial-superfly-11-club-older-kids-indoor-court-high-top-football-shoes-NoIsu2vm",
-    "description": "Find the Nike Jr Mercurial Superfly 11 Club Older Kids' Indoor/Court High-Top Football Shoes at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Jr Mercurial Superfly 11 Club",
-    "title": "Nike Jr Mercurial Superfly 11 Club Older Kids' Indoor/Court High-Top Football Shoes. Nike IL"
-   },
-   "seo_checked": "2026-12-10T20:29:21Z",
-   "seo_hash": "3bbebcc2eca2"
   },
   "https://www.nike.com/il/t/jr-mercurial-superfly-11-club-older-kids-multi-ground-high-top-football-boots-xEnMU6hZ": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -36923,6 +37519,22 @@
   "https://www.nike.com/il/t/kd-x-nocta-nike-mens-2-in-1-shorts-UmcnlakU": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
+  },
+  "https://www.nike.com/il/t/kd-x-nocta-nike-mens-hoodie-VY2kHCeO": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/kd-x-nocta-nike-mens-hoodie-VY2kHCeO",
+    "description": "Find the KD x NOCTA Nike Men's Hoodie at Nike.com. Shop online at Nike.com.",
+    "h1": "KD x NOCTA",
+    "title": "KD x NOCTA Nike Men's Hoodie. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "8064674ebafc"
   },
   "https://www.nike.com/il/t/kd19-aunt-pearl-basketball-shoes-xuNiiL90": {
    "first_seen": "2026-11-03T12:33:32Z",
@@ -37360,6 +37972,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/lebron-xxiv-155-older-kids-basketball-shoes-hmVqcCvn": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/lebron-xxiv-155-older-kids-basketball-shoes-hmVqcCvn",
+    "description": "Find the LeBron XXIV '155' Older Kids' Basketball Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "LeBron XXIV '155'",
+    "title": "LeBron XXIV '155' Older Kids' Basketball Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "d997adc0e1fe"
+  },
   "https://www.nike.com/il/t/lebron-xxiv-royal-aura-basketball-shoes-g8egEoxC": {
    "first_seen": "2026-12-14T21:54:16Z",
    "http": {
@@ -37422,6 +38050,10 @@
   },
   "https://www.nike.com/il/t/lego-collection-older-kids-t-shirt-yJesVoxd": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/life-mens-t-shirt-BmLxla61": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/lightweight-training-no-show-socks-3-pairs-xx3pg8": {
@@ -37780,6 +38412,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/mc-trainer-4-womens-training-shoes-R6U7OCWx": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/mc-trainer-4-womens-training-shoes-R6U7OCWx",
+    "description": "Find the Nike MC Trainer 4 Women's Training Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike MC Trainer 4",
+    "title": "Nike MC Trainer 4 Women's Training Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-25T11:53:40Z",
+   "seo_hash": "3f56500bedf8"
+  },
   "https://www.nike.com/il/t/medium-checked-luggage-66cm-approx-hardshell-96l-qOf1Z8tk": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -37896,8 +38544,16 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/mens-dri-fit-training-t-shirt-AI0nvqRw": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/mens-dri-fit-training-t-shirt-B91asiaN": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/mens-dri-fit-training-t-shirt-ZUodTLkw": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/mens-golf-t-shirt-oPEnxZCD": {
@@ -37910,6 +38566,10 @@
   },
   "https://www.nike.com/il/t/mens-repel-uv-protection-running-bomber-jacket-cdiRJ7dZ": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/mens-t-shirt-6765yT4Y": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/mens-therma-fit-versatile-trousers-D93Kz940": {
@@ -38183,6 +38843,10 @@
    },
    "seo_checked": "2026-11-06T12:38:57Z",
    "seo_hash": "7478a5b3ef71"
+  },
+  "https://www.nike.com/il/t/metcon-10-womens-training-shoes-xdRIn5EZ": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
   },
   "https://www.nike.com/il/t/miler-aerolayer-mens-therma-fit-running-jacket-TUJc2KUc": {
    "first_seen": "2026-12-16T00:52:48Z",
@@ -38520,6 +39184,10 @@
    "seo_checked": "2026-11-22T12:59:02Z",
    "seo_hash": "7e5e963d9ee6"
   },
+  "https://www.nike.com/il/t/mind-002-womens-pre-game-shoes-KNzCLVEW": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/minnesota-timberwolves-mens-nike-club-pullover-hoodie-UTYgaeMy": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -38567,6 +39235,14 @@
    },
    "seo_checked": "2026-11-07T11:26:10Z",
    "seo_hash": "ffdeb8b9be92"
+  },
+  "https://www.nike.com/il/t/move-womens-dri-fit-oversized-t-shirt-qKibco6v": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/move-womens-dri-fit-oversized-t-shirt-wBo3b7Vb": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
   },
   "https://www.nike.com/il/t/multi-refresh-older-kids-shorts-SMXLsLwt": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -40112,6 +40788,18 @@
    "seo_checked": "2026-12-22T12:21:19Z",
    "seo_hash": "d2e949887941"
   },
+  "https://www.nike.com/il/t/one-womens-dri-fit-light-support-sports-bra-tnxbifpb": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/one-womens-dri-fit-mid-rise-fold-over-wide-leg-trousers-7VPcKY0U": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/one-womens-dri-fit-ribbed-halter-tank-top-a9PcVK91": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/one-womens-dri-fit-short-sleeve-top-cGxeaxDs": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -40150,6 +40838,14 @@
   },
   "https://www.nike.com/il/t/one-womens-medium-support-padded-sports-bra-lqK6VVve": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/one-womens-short-sleeve-training-top-VNq5ZGz8": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/one-womens-short-sleeve-training-top-rt47x8kb": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/one-womens-therma-fit-fleece-cardigan-GMkMTQ6p": {
@@ -40218,6 +40914,10 @@
   },
   "https://www.nike.com/il/t/p-6000-mens-shoes-5l2SCyaa": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/p-6000-mens-shoes-DNyVBZch": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/p-6000-mens-shoes-DcnyTVgR": {
@@ -41732,12 +42432,20 @@
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/primary-mens-dri-fit-short-sleeve-top-WlbCZ8Y3": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/primary-mens-dri-fit-short-sleeve-versatile-top-2wrctV": {
    "first_seen": "2026-11-18T13:36:41Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/primary-nanoknit-mens-dri-fit-7-performance-shorts-pJixIu4w": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/primary-nanoknit-mens-dri-fit-uv-protection-1-4-zip-top-7eSIF8GA": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/primary-nanoknit-mens-dri-fit-uv-protection-full-zip-performance-hoodie-mSQxqGDN": {
@@ -42108,6 +42816,10 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/reactx-rejuven8-se-mens-slides-pYS6GDNf": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/reax-8-tr-mens-workout-shoes-XWnhGnZs": {
    "first_seen": "2026-12-18T10:54:17Z",
    "lastmod": null
@@ -42200,6 +42912,14 @@
    "seo_checked": "2026-11-18T13:36:41Z",
    "seo_hash": "b5061b9902b7"
   },
+  "https://www.nike.com/il/t/rise-structured-a-frame-championship-series-cap-pjDwvUbd": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/rise-structured-a-frame-swoosh-heritage-cap-Je7IGTp0": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/rival-womens-ultrahigh-support-padded-sports-bra-aGaHvd5c": {
    "first_seen": "2026-12-24T12:03:13Z",
    "http": {
@@ -42242,6 +42962,10 @@
   },
   "https://www.nike.com/il/t/run-lightweight-running-crew-socks-1-pair-Z4TxjM": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/run-lightweight-running-crew-socks-1-pair-zmqyB2aa": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/run-lightweight-running-micro-crew-socks-1-pair-Qkl5C5": {
@@ -42484,6 +43208,10 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/sb-dunk-low-pro-skate-shoes-7dK4XITM": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/sb-dunk-low-pro-skate-shoes-S4r4r1": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -42692,6 +43420,10 @@
    "seo_checked": "2026-10-06T05:07:18Z",
    "seo_hash": "22844aae929f"
   },
+  "https://www.nike.com/il/t/solo-fleece-mens-loose-french-terry-pullover-hoodie-12xl95xV": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/solo-fleece-mens-loose-pullover-hoodie-pWiXjyoi": {
    "first_seen": "2026-12-09T18:38:05Z",
    "http": {
@@ -42707,6 +43439,14 @@
    },
    "seo_checked": "2026-12-09T18:38:05Z",
    "seo_hash": "e3934019a4e4"
+  },
+  "https://www.nike.com/il/t/solo-fleece-mens-pullover-hoodie-loxR79bp": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/solo-fleece-valentines-day-mens-crew-neck-sweatshirt-4S5r2zQT": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
   },
   "https://www.nike.com/il/t/solo-swoosh-kids-fleece-cuffed-trousers-FqYIuKJO": {
    "first_seen": "2026-10-02T05:06:40Z",
@@ -42910,6 +43650,10 @@
   },
   "https://www.nike.com/il/t/sportswear-chill-knit-womens-slim-cropped-t-shirt-HpchTqCl": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-chill-knit-womens-slim-cropped-t-shirt-with-grommets-jUDFiQp0": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/sportswear-chill-knit-womens-slim-long-sleeve-full-zip-top-KHbUGUSz": {
@@ -43280,6 +44024,18 @@
    "seo_checked": "2026-12-10T20:29:21Z",
    "seo_hash": "e5b705b2c51d"
   },
+  "https://www.nike.com/il/t/sportswear-loose-t-shirt-HD3mvoRp": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-loose-t-shirt-IClqGSGS": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-loose-t-shirt-rhD1tBPj": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/sportswear-mens-fleece-open-hem-pants-2oocW1DX": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -43355,6 +44111,14 @@
    },
    "seo_checked": "2026-10-30T11:08:02Z",
    "seo_hash": "9b5216627895"
+  },
+  "https://www.nike.com/il/t/sportswear-mens-loose-long-sleeve-t-shirt-HsEQ1vyd": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-mens-loose-t-shirt-V3yCkW6x": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
   },
   "https://www.nike.com/il/t/sportswear-mens-loose-t-shirt-jqVViFta": {
    "first_seen": "2026-12-09T18:38:05Z",
@@ -43474,6 +44238,14 @@
   },
   "https://www.nike.com/il/t/sportswear-mens-t-shirt-nkF8xpBP": {
    "first_seen": "2026-11-11T12:19:35Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-mens-t-shirt-yj6R75Pu": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-mens-tiger-camo-cargo-trousers-DJjLWHaA": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/sportswear-mesh-t-shirt-GOLsdhvS": {
@@ -43916,6 +44688,10 @@
    "seo_checked": "2026-10-08T05:08:28Z",
    "seo_hash": "04cd63f1a58b"
   },
+  "https://www.nike.com/il/t/sportswear-t-shirt-qGmUqMz6": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/sportswear-tech-fleece-big-kids-boys-open-hem-trousers-GdG8pyfJ": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -43950,6 +44726,10 @@
   },
   "https://www.nike.com/il/t/sportswear-tempo-womens-mid-rise-denim-shorts-hDKxaKHD": {
    "first_seen": "2026-12-03T04:30:43Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/sportswear-tuned-air-mens-loose-trousers-cNFX4Wc0": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/sportswear-windpuffer-womens-loose-storm-fit-hooded-down-jacket-HRm71Ix2": {
@@ -44171,6 +44951,10 @@
    },
    "seo_checked": "2026-12-24T12:03:13Z",
    "seo_hash": "88c47182e99c"
+  },
+  "https://www.nike.com/il/t/sportswear-womens-oversized-novelty-jacket-ee5vtvbi": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
   },
   "https://www.nike.com/il/t/sportswear-womens-oversized-plaid-high-pile-fleece-jacket-Jj8tvEjb": {
    "first_seen": "2026-10-01T05:07:14Z",
@@ -44996,6 +45780,10 @@
    "seo_checked": "2026-12-14T21:54:16Z",
    "seo_hash": "8fc1a9307ac8"
   },
+  "https://www.nike.com/il/t/studio-fleece-heavyweight-womens-oversized-bomber-jacket-1i0q5rPW": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/studio-fleece-heavyweight-womens-oversized-full-zip-hoodie-ENM7QAoz": {
    "first_seen": "2026-11-03T12:33:32Z",
    "lastmod": null
@@ -45294,6 +46082,10 @@
   },
   "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-oversized-graphic-crew-Cd8FrxzS": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-oversized-pullover-hoodie-QlBoFAfv": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/studio-fleece-medium-weight-womens-oversized-pullover-hoodie-cfBWkREX": {
@@ -45802,6 +46594,10 @@
   },
   "https://www.nike.com/il/t/tech-mens-dri-fit-adv-short-sleeve-top-BXEG8J0w": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/tech-mens-dri-fit-long-sleeve-base-layer-top-ECh9uvne": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/tech-mens-dri-fit-shori-knit-all-over-print-trousers-rI1CXufB": {
@@ -46668,6 +47464,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/training-progress-mens-28cm-approx-oversized-fleece-shorts-iCOVkg3L": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/training-progress-mens-dri-fit-oversized-woven-trousers-dQlQwfAO": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/training-progress-mens-dri-fit-sleeveless-hoodie-sU06Iccl": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/training-progress-mens-loose-sleeveless-top-5hc0OkQW": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/united-academy-older-kids-girls-dri-fit-10cm-approx-football-shorts-h8Z71ozn": {
    "first_seen": "2026-10-23T05:20:33Z",
    "http": {
@@ -46916,12 +47728,20 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/unlimited-mens-dri-fit-18cm-approx-2-in-1-training-shorts-gAXb6p1C": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/unlimited-mens-dri-fit-18cm-approx-2-in-1-versatile-shorts-6Cf7Q3": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/unlimited-mens-dri-fit-18cm-approx-unlined-versatile-shorts-8Thc5m": {
    "first_seen": "2026-12-03T04:30:43Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/unlimited-mens-dri-fit-training-trousers-WuvTXxBL": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/unlimited-mens-dri-fit-zip-cuff-versatile-trousers-n1txtv": {
@@ -47504,6 +48324,10 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/vomero-plus-mens-road-running-shoes-f7nUD8BG": {
+   "first_seen": "2026-12-25T11:53:40Z",
+   "lastmod": null
+  },
   "https://www.nike.com/il/t/vomero-plus-mens-road-running-shoes-wide-XCvVrK": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -47770,6 +48594,10 @@
   },
   "https://www.nike.com/il/t/zenvy-womens-high-waisted-7-8-leggings-with-no-front-seam-ZKWHnk3u": {
    "first_seen": "2026-09-24T08:34:55Z",
+   "lastmod": null
+  },
+  "https://www.nike.com/il/t/zenvy-womens-light-support-padded-sports-bra-r8SyNkKY": {
+   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/zenvy-womens-light-support-sports-bra-iPx4kmH0": {
