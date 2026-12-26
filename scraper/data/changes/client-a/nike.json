@@ -7,6 +7,77 @@
  "events": [
   {
    "asset_type": "product",
+   "date": "2026-12-26T11:23:53Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Sportswear",
+    "title": "Nike Sportswear Men's Loose Trousers. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/sportswear-mens-loose-trousers-cNFX4Wc0"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-26T11:23:53Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Air Max Plus 'Glasgow'",
+    "title": "Nike Air Max Plus 'Glasgow' Men's Shoes. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/air-max-plus-glasgow-mens-shoes-vF7Ekmbu"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-26T11:23:53Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike",
+    "title": "Nike Men's Dri-FIT Training T-Shirt. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/mens-dri-fit-training-t-shirt-WP1E5f0k"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-26T11:23:53Z",
+   "keywords": [
+    "running"
+   ],
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Pegasus Plus 2 Glam",
+    "title": "Nike Pegasus Plus 2 Glam Women's Road-Running Shoes. Nike IL"
+   },
+   "section": "/t",
+   "type": "added",
+   "url": "https://www.nike.com/il/t/pegasus-plus-2-glam-womens-road-running-shoes-SEve1zju"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-26T11:23:53Z",
+   "lastmod": null,
+   "page": {
+    "h1": "Nike Air Max Plus 'Glasglow'",
+    "title": "Nike Air Max Plus 'Glasglow' Men's Shoes. Nike IL"
+   },
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/air-max-plus-glasglow-mens-shoes-vF7Ekmbu"
+  },
+  {
+   "asset_type": "product",
+   "date": "2026-12-26T11:23:53Z",
+   "lastmod": null,
+   "section": "/t",
+   "type": "removed",
+   "url": "https://www.nike.com/il/t/sportswear-tuned-air-mens-loose-trousers-cNFX4Wc0"
+  },
+  {
+   "asset_type": "product",
    "date": "2026-12-25T11:53:40Z",
    "lastmod": null,
    "page": {
@@ -59359,23 +59430,19 @@
    "section": "/t",
    "type": "removed",
    "url": "https://www.nike.com/il/t/zenvy-womens-dri-fit-full-zip-jacket-HpGBawKZ"
-  },
-  {
-   "date": "2026-09-27T05:05:38Z",
-   "lastmod": null,
-   "section": "/t",
-   "type": "added",
-   "url": "https://www.nike.com/il/t/fc-barcelona-energy-mens-nike-dri-fit-football-shirt-620jL7QQ"
-  },
-  {
-   "date": "2026-09-27T05:05:38Z",
-   "lastmod": null,
-   "section": "/t",
-   "type": "added",
-   "url": "https://www.nike.com/il/t/swift-flash-womens-running-gilet-4F3Yj7PG"
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "added": 4,
+    "keyword_hits": 1,
+    "removed": 2
+   },
+   "date": "2026-12-26T11:23:53Z",
+   "status": "ok",
+   "total_urls": 11274
+  },
   {
    "counts": {
     "added": 94,

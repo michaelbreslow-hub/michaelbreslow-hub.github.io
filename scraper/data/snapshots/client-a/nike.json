@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-25T11:53:40Z",
+  "last_run": "2026-12-26T11:23:53Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -15272,43 +15272,163 @@
   },
   "https://www.nike.com/il/a/laurea-alvarez-street-football-barcelona": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/laurea-alvarez-street-football-barcelona",
+    "description": "Find out how Laurea Alvarez discovered the Barcelona street football community, which led her back to the sport at the age of 27.",
+    "h1": null,
+    "title": "Laurea Alvarez Celebrates Street Football in Barcelona. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "b3dd25063be6"
   },
   "https://www.nike.com/il/a/leah-williamson-football-stories": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/leah-williamson-football-stories",
+    "description": "Learn how Leah Williamson was the only girl playing on an all-boys team, went on to captain her squad and took one of the most bizarre penalties ever.",
+    "h1": null,
+    "title": "Football Stories: Leah Williamson. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "cd443a03655a"
   },
   "https://www.nike.com/il/a/learn-the-moves": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/learn-the-moves",
+    "description": "I'm Fleur. I'm 15. I dance and I sing, and I think you should too. So let's dance!",
+    "h1": null,
+    "title": "Fit checks with Fleur. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "741b005ec7aa"
   },
   "https://www.nike.com/il/a/lebron": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lebron",
+    "description": "LeBron James is lighting a trail for the previous generation to follow as he encourages others to leave their mark in their lives and communities.",
+    "h1": null,
+    "title": "LeBron James. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "2de713b77599"
   },
   "https://www.nike.com/il/a/lebron-20-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lebron-20-release-info",
+    "description": "Introducing the LeBron 20, a sleek, low-profile shoe designed to celebrate James’s historic career and serve the performance needs of a new generation of athletes.",
+    "h1": "The LeBron 20 is Built for the Next Generation",
+    "title": "Official LeBron 20 Release Info & Date. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "b8b9c253cce4"
   },
   "https://www.nike.com/il/a/lebron-21-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lebron-21-release-info",
+    "description": "Inspired by Zhuri, his daughter, the next instalment of the collection features lightweight materials meant to mimic oyster shells.",
+    "h1": "Nike unveils the LeBron 21",
+    "title": "Nike unveils the LeBron XXI. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "0d3449caccaf"
   },
   "https://www.nike.com/il/a/lebron-23-release": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lebron-23-release",
+    "description": "Pairing innovative, performance-driven technology with bold, thoughtful design, the LeBron XXIII performance shoe and accompanying apparel collection commemorate the athlete's legendary career with 23 unique colourways highlighting his achievements.",
+    "h1": "Nike's LeBron XXIII tells the tale of the Forever King's rise through technology, storytelling and design",
+    "title": "Nike's LeBron XXIII tells the tale of the Forever King's rise through technology, storytelling and design. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "1d485bcac172"
   },
   "https://www.nike.com/il/a/lebron-24-release": {
    "first_seen": "2026-10-22T05:21:45Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lebron-24-release",
+    "description": "The Nike LeBron XXIV is LeBron James's 24th signature shoe and the lightest one yet, built with an all-new KingKnit upper. See the release date, price and every colourway.",
+    "h1": "The LeBron XXIV Is the Lightest LeBron Shoe Ever and the 24th Chapter of the King's Story",
+    "title": "Nike LeBron XXIV: Release Date, Price and Colourways. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "509303f24b84"
   },
   "https://www.nike.com/il/a/lebron-james-and-his-trainer-mike-mancias-share-daily-workout-practices": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lebron-james-and-his-trainer-mike-mancias-share-daily-workout-practices",
+    "description": "In this episode of Nike’s “Trained” podcast, Lebron James and his trainer, Mike Mancias, share details of Lebron’s daily workouts to inspire athletes at any level.",
+    "h1": "Trained Podcast: Check Out LeBron's Daily Routine",
+    "title": "Trained Podcast: Lebron’s Daily Workout Routine. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "ccc9b80e32e5"
   },
   "https://www.nike.com/il/a/lebron-james-soldier-history": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lebron-james-soldier-history",
+    "description": "Learn the history of the Lebron Soldier, its release dates and more.",
+    "h1": "The history and legacy of the LeBron Soldier Basketball Shoe",
+    "title": "The history and legacy of the LeBron Soldier basketball shoe. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "4fc2d8a32312"
   },
   "https://www.nike.com/il/a/lebron-nxxt-gen-by-juju-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
@@ -28324,21 +28444,21 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
-  "https://www.nike.com/il/t/air-max-plus-glasglow-mens-shoes-vF7Ekmbu": {
-   "first_seen": "2026-12-10T20:29:21Z",
+  "https://www.nike.com/il/t/air-max-plus-glasgow-mens-shoes-vF7Ekmbu": {
+   "first_seen": "2026-12-26T11:23:53Z",
    "http": {
     "redirect": null,
     "status": 200
    },
    "lastmod": null,
    "seo": {
-    "canonical": "https://www.nike.com/il/t/air-max-plus-glasglow-mens-shoes-vF7Ekmbu",
-    "description": "Find the Nike Air Max Plus 'Glasglow' Men's Shoes at Nike.com. Shop online at Nike.com.",
-    "h1": "Nike Air Max Plus 'Glasglow'",
-    "title": "Nike Air Max Plus 'Glasglow' Men's Shoes. Nike IL"
+    "canonical": "https://www.nike.com/il/t/air-max-plus-glasgow-mens-shoes-vF7Ekmbu",
+    "description": "Find the Nike Air Max Plus 'Glasgow' Men's Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Air Max Plus 'Glasgow'",
+    "title": "Nike Air Max Plus 'Glasgow' Men's Shoes. Nike IL"
    },
-   "seo_checked": "2026-12-10T20:29:21Z",
-   "seo_hash": "8609c9a76db9"
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "3337c8b328ae"
   },
   "https://www.nike.com/il/t/air-max-plus-mens-shoes-hz1mCd": {
    "first_seen": "2026-10-24T05:18:00Z",
@@ -38552,6 +38672,22 @@
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/mens-dri-fit-training-t-shirt-WP1E5f0k": {
+   "first_seen": "2026-12-26T11:23:53Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/mens-dri-fit-training-t-shirt-WP1E5f0k",
+    "description": "Find the Nike Men's Dri-FIT Training T-Shirt at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike",
+    "title": "Nike Men's Dri-FIT Training T-Shirt. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "f7b77750944e"
+  },
   "https://www.nike.com/il/t/mens-dri-fit-training-t-shirt-ZUodTLkw": {
    "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
@@ -42276,6 +42412,22 @@
    "first_seen": "2026-10-30T11:08:02Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/pegasus-plus-2-glam-womens-road-running-shoes-SEve1zju": {
+   "first_seen": "2026-12-26T11:23:53Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/pegasus-plus-2-glam-womens-road-running-shoes-SEve1zju",
+    "description": "Find the Nike Pegasus Plus 2 Glam Women's Road-Running Shoes at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Pegasus Plus 2 Glam",
+    "title": "Nike Pegasus Plus 2 Glam Women's Road-Running Shoes. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "d263c5a6a6e2"
+  },
   "https://www.nike.com/il/t/pegasus-plus-2-mens-road-running-shoes-gYkPBFSX": {
    "first_seen": "2026-09-24T08:34:55Z",
    "lastmod": null
@@ -44140,6 +44292,22 @@
    "first_seen": "2026-11-11T12:19:35Z",
    "lastmod": null
   },
+  "https://www.nike.com/il/t/sportswear-mens-loose-trousers-cNFX4Wc0": {
+   "first_seen": "2026-12-26T11:23:53Z",
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/t/sportswear-mens-loose-trousers-cNFX4Wc0",
+    "description": "Find the Nike Sportswear Men's Loose Trousers at Nike.com. Shop online at Nike.com.",
+    "h1": "Nike Sportswear",
+    "title": "Nike Sportswear Men's Loose Trousers. Nike IL"
+   },
+   "seo_checked": "2026-12-26T11:23:53Z",
+   "seo_hash": "a7599a0fd6ca"
+  },
   "https://www.nike.com/il/t/sportswear-mens-pullover-hoodie-rIusT3PS": {
    "first_seen": "2026-12-03T04:30:43Z",
    "lastmod": null
@@ -44726,10 +44894,6 @@
   },
   "https://www.nike.com/il/t/sportswear-tempo-womens-mid-rise-denim-shorts-hDKxaKHD": {
    "first_seen": "2026-12-03T04:30:43Z",
-   "lastmod": null
-  },
-  "https://www.nike.com/il/t/sportswear-tuned-air-mens-loose-trousers-cNFX4Wc0": {
-   "first_seen": "2026-12-25T11:53:40Z",
    "lastmod": null
   },
   "https://www.nike.com/il/t/sportswear-windpuffer-womens-loose-storm-fit-hooded-down-jacket-HRm71Ix2": {
