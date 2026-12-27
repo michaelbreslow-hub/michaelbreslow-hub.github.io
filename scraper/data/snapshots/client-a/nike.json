@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-26T11:23:53Z",
+  "last_run": "2026-12-27T11:32:20Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -15432,43 +15432,163 @@
   },
   "https://www.nike.com/il/a/lebron-nxxt-gen-by-juju-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lebron-nxxt-gen-by-juju-release-info",
+    "description": "This is the hooper's first signature-style LeBron NXXT Gen sneaker.",
+    "h1": "JuJu Watkins Just Launched Her First Nike Shoe Collab with LeBron James",
+    "title": "JuJu Watkins Just Launched Her First Nike Shoe Collab with LeBron James. Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "e38583087eb4"
   },
   "https://www.nike.com/il/a/lebron-tr1-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lebron-tr1-release-info",
+    "description": "Designed to be the premier training shoe for all athletes, the versatile TR1 emphasises optimal performance, comfort and style with all-day wearability.",
+    "h1": "The LeBron TR1: the ultimate training shoe for the next generation of athletes",
+    "title": "The LeBron TR1: the ultimate training shoe for the next generation of athletes. Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "e271ca6223d3"
   },
   "https://www.nike.com/il/a/leg-day-warmup": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/leg-day-warmup",
+    "description": "Warming up prepares your legs for your workout, helping boost performance and prevent injury.",
+    "h1": "10 Trainer-Approved Warm-up Exercises for a Stronger Leg Day",
+    "title": "Trainer-approved Leg Day Warm-up Routines to Try. Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "f39426e02668"
   },
   "https://www.nike.com/il/a/leg-press-muscles-worked": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/leg-press-muscles-worked",
+    "description": "Learn how to use a leg press machine and the muscles it works in this beginner-friendly guide.",
+    "h1": "What Muscles Do Leg Presses Work—And How Do You Do Them?",
+    "title": "What Muscles Do Leg Presses Work? | Article \"OGC\". Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "9bafa8f5d480"
   },
   "https://www.nike.com/il/a/leggings-for-hiking": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/leggings-for-hiking",
+    "description": "Review this shopping guide before hitting the trails.",
+    "h1": "How to Pick the Best Women's Leggings for a Hike",
+    "title": "How to Pick the Best Leggings for a Hike. Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "95cffd04a588"
   },
   "https://www.nike.com/il/a/lentil-soup-bowls": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lentil-soup-bowls",
+    "description": "Create a week's worth of workout fuel from a single lentil protein recipe.",
+    "h1": "Prepped to Win: Lentil Soup Bowls",
+    "title": "Lentil Soup Bowls Recipe. Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "f1328dca1ba9"
   },
   "https://www.nike.com/il/a/leo-baker-nike-sb-release-info": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/leo-baker-nike-sb-release-info",
+    "description": "Coined the Nike SB React Leo, the shoe blends durability with high functionality.",
+    "h1": "Nike SB reveals its first shoe in Leo Baker partnership",
+    "title": "Nike SB reveals its first shoe in Leo Barker partnership. Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "4e15eda2d810"
   },
   "https://www.nike.com/il/a/let-her-compete": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/let-her-compete",
+    "description": "Experts say that girls do better physically, mentally, emotionally and socially when they get the chance to play. But today, girls are dropping out of sport at twice the rate of boys. As part of Nike's work with community partners and experts to reverse this drop-out trend, we created the Coaching G",
+    "h1": "Let her compete",
+    "title": "Let her compete. Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "38109bba8cea"
   },
   "https://www.nike.com/il/a/letter-to-my-older-self": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/letter-to-my-older-self",
+    "description": "Episode 1: Issey Kyson. Hey Future Issey! How are we?",
+    "h1": "A Letter to My Older Self",
+    "title": "A letter to my older self: a story of a teenage girl. Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "1d68f18b7569"
   },
   "https://www.nike.com/il/a/lgbt-in-sport-meet-coaches-yassin-leone": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/lgbt-in-sport-meet-coaches-yassin-leone",
+    "description": "Meet Paris-based Nike coaches Yassin and Léone, striving to empower everyone in the LGBTQIA+ community and beyond through training and coaching.",
+    "h1": null,
+    "title": "LGBTQIA+ in Sport: Meet Coaches Yassin and Léone. Nike IL"
+   },
+   "seo_checked": "2026-12-27T11:32:20Z",
+   "seo_hash": "30e848baf3ba"
   },
   "https://www.nike.com/il/a/lieke-martens-football-stories": {
    "first_seen": "2026-09-24T08:34:55Z",
