@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-24T08:34:55Z",
-  "last_run": "2026-12-28T13:50:29Z",
+  "last_run": "2026-12-29T13:14:23Z",
   "pending_drop": null,
   "sitemaps_fetched": 13
  },
@@ -15752,43 +15752,163 @@
   },
   "https://www.nike.com/il/a/make-fitness-fun-for-kids": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/make-fitness-fun-for-kids",
+    "description": "If you don't present fitness as a source of entertainment, kids are unlikely to remain interested. Read more.",
+    "h1": "3 Ways to Make Fitness Fun for Your Kids",
+    "title": "3 Ways to Make Fitness Fun for Your Kids. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "19722f1a21b6"
   },
   "https://www.nike.com/il/a/make-healthy-decisions-easier": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/make-healthy-decisions-easier",
+    "description": "Try this science-backed approach — based on decision neuroscience — to make healthier decisions easier.",
+    "h1": "Choose Healthy Without the Struggle",
+    "title": "How to Simplify Decision-Making to Meet Your Goals. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "c86b40b2cfb5"
   },
   "https://www.nike.com/il/a/make-healthy-habits-stick": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/make-healthy-habits-stick",
+    "description": "Creating new, healthier habits is hard. Here are five simple shifts that can make positive changes happen.",
+    "h1": "5 Tips to Make Healthy Habits Stick",
+    "title": "5 Tips for Making Healthy Habits Stick. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "7e3fdba75e3c"
   },
   "https://www.nike.com/il/a/make-leafy-greens-taste-good": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/make-leafy-greens-taste-good",
+    "description": "Turns out that leafy green vegetables can help build muscle, on top of all their other known wellness benefits. Here’s how to make them taste good—according to chefs and nutritionists—so you’ll actually want to eat them.",
+    "h1": "Greens, But Make Them Tasty",
+    "title": "Tips to Make Leafy Greens Taste Good, From Experts. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "f5aebe63ecd3"
   },
   "https://www.nike.com/il/a/make-sport-spaces-work-for-girls": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/make-sport-spaces-work-for-girls",
+    "description": "Experts say that girls do better physically, mentally, emotionally and socially when they get the chance to play. But today, girls are dropping out of sport at twice the rate of boys.",
+    "h1": "Make sport spaces work for girls",
+    "title": "Make sport spaces work for girls. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "a95ad99ad37c"
   },
   "https://www.nike.com/il/a/make-your-nights-efficient": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/make-your-nights-efficient",
+    "description": "The case for having a set bedtime that helps you to be more focused and productive.",
+    "h1": "Make Your Nights More Efficient",
+    "title": "Make Your Nights More Efficient. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "b1c63b1db2d6"
   },
   "https://www.nike.com/il/a/making-nike-air-with-in-house-recycling": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/making-nike-air-with-in-house-recycling",
+    "description": "Visit AirMI to see how Nike Air units are made with In-House Recycling",
+    "h1": "Full Circle: How Air Is Reborn With In-House Recycling",
+    "title": "Making Nike Air with In-House Recycling. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "9dfa05a25c58"
   },
   "https://www.nike.com/il/a/mango-smoothie-recipe": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/mango-smoothie-recipe",
+    "description": "Make this mango smoothie at home —loaded with nutrients, and with the sweet mango there's no need for added sugar.",
+    "h1": "Mango Smoothie",
+    "title": "Easy, Healthy Mango Smoothie Recipe. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "d66253ddbedc"
   },
   "https://www.nike.com/il/a/mara": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/mara",
+    "description": "Changing the rules, generating new opportunities, leaving discrimination behind. Professional football player Mara Gomez is doing all this and a whole lot more.",
+    "h1": "New conquests.",
+    "title": "Mara Gomez. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "69a16df90a89"
   },
   "https://www.nike.com/il/a/marcus-rashford-athlete": {
    "first_seen": "2026-09-24T08:34:55Z",
-   "lastmod": null
+   "http": {
+    "redirect": null,
+    "status": 200
+   },
+   "lastmod": null,
+   "seo": {
+    "canonical": "https://www.nike.com/il/a/marcus-rashford-athlete",
+    "description": "Meet Nike athlete Marcus Rashford—a footballer dedicated to changing the game. Explore his iconic footwear and latest stories.",
+    "h1": "MARCUS RASHFORD",
+    "title": "Nike Athlete: Marcus Rashford. Nike IL"
+   },
+   "seo_checked": "2026-12-29T13:14:23Z",
+   "seo_hash": "b0b321f7f98d"
   },
   "https://www.nike.com/il/a/marcus-rashford-new-normal": {
    "first_seen": "2026-09-24T08:34:55Z",
