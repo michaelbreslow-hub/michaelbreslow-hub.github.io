@@ -19,15 +19,19 @@
       "/size-fit"
      ],
      "excluded_urls": 2571,
-     "last_checked": "2026-12-29T13:14:23Z",
-     "last_counts": {},
+     "last_checked": "2026-12-30T12:28:49Z",
+     "last_counts": {
+      "added": 85,
+      "keyword_hits": 11,
+      "removed": 2
+     },
      "name": "Nike",
      "notes": [],
      "sitemap_errors": [],
      "sitemaps_fetched": 13,
      "slug": "nike",
      "status": "ok",
-     "total_urls": 11276
+     "total_urls": 11359
     },
     {
      "asset_types": {},
@@ -39,7 +43,7 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-29T13:14:23Z",
+     "last_checked": "2026-12-30T12:28:49Z",
      "last_counts": {
       "updated": 1
      },
@@ -61,7 +65,7 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-29T13:14:23Z",
+     "last_checked": "2026-12-30T12:28:49Z",
      "last_counts": {},
      "name": "Asics",
      "notes": [
@@ -94,11 +98,12 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-29T13:14:23Z",
+     "last_checked": "2026-12-30T12:28:49Z",
      "last_counts": {
-      "added": 2,
-      "keyword_hits": 154,
-      "updated": 1776
+      "added": 1,
+      "keyword_hits": 172,
+      "removed": 1,
+      "updated": 1892
      },
      "name": "Reebok",
      "notes": [],
@@ -118,10 +123,10 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-29T13:14:23Z",
+     "last_checked": "2026-12-30T12:28:49Z",
      "last_counts": {
-      "added": 2,
-      "removed": 19,
+      "added": 37,
+      "removed": 39,
       "updated": 35
      },
      "name": "Skechers",
@@ -130,7 +135,7 @@
      "sitemaps_fetched": 9,
      "slug": "skechers",
      "status": "ok",
-     "total_urls": 5639
+     "total_urls": 5637
     }
    ],
    "id": "client-a",
@@ -144,6 +149,6 @@
    "name": "Client A"
   }
  ],
- "generated_at": "2026-12-29T13:14:23Z",
+ "generated_at": "2026-12-30T12:28:49Z",
  "repo": "michaelbreslow-hub/michaelbreslow-hub.github.io"
 }
