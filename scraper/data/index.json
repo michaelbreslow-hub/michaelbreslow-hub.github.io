@@ -19,11 +19,11 @@
       "/size-fit"
      ],
      "excluded_urls": 2571,
-     "last_checked": "2026-12-30T12:28:49Z",
+     "last_checked": "2026-12-31T12:50:11Z",
      "last_counts": {
-      "added": 85,
-      "keyword_hits": 11,
-      "removed": 2
+      "added": 71,
+      "keyword_hits": 87,
+      "removed": 178
      },
      "name": "Nike",
      "notes": [],
@@ -31,7 +31,7 @@
      "sitemaps_fetched": 13,
      "slug": "nike",
      "status": "ok",
-     "total_urls": 11359
+     "total_urls": 11252
     },
     {
      "asset_types": {},
@@ -43,9 +43,9 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-30T12:28:49Z",
+     "last_checked": "2026-12-31T12:50:11Z",
      "last_counts": {
-      "updated": 1
+      "updated": 2
      },
      "name": "New Balance",
      "notes": [],
@@ -65,7 +65,7 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-30T12:28:49Z",
+     "last_checked": "2026-12-31T12:50:11Z",
      "last_counts": {},
      "name": "Asics",
      "notes": [
@@ -98,12 +98,10 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-30T12:28:49Z",
+     "last_checked": "2026-12-31T12:50:11Z",
      "last_counts": {
-      "added": 1,
       "keyword_hits": 172,
-      "removed": 1,
-      "updated": 1892
+      "updated": 1906
      },
      "name": "Reebok",
      "notes": [],
@@ -123,11 +121,12 @@
       "/terms"
      ],
      "excluded_urls": 0,
-     "last_checked": "2026-12-30T12:28:49Z",
+     "last_checked": "2026-12-31T12:50:11Z",
      "last_counts": {
-      "added": 37,
-      "removed": 39,
-      "updated": 35
+      "added": 58,
+      "keyword_hits": 2,
+      "removed": 31,
+      "updated": 36
      },
      "name": "Skechers",
      "notes": [],
@@ -135,7 +134,7 @@
      "sitemaps_fetched": 9,
      "slug": "skechers",
      "status": "ok",
-     "total_urls": 5637
+     "total_urls": 5664
     }
    ],
    "id": "client-a",
@@ -149,6 +148,6 @@
    "name": "Client A"
   }
  ],
- "generated_at": "2026-12-30T12:28:49Z",
+ "generated_at": "2026-12-31T12:50:11Z",
  "repo": "michaelbreslow-hub/michaelbreslow-hub.github.io"
 }

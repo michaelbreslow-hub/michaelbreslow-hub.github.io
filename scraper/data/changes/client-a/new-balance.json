@@ -6,6 +6,31 @@
  },
  "events": [
   {
+   "after": "2026-12-31T11:43:13+00:00",
+   "asset_type": "category",
+   "before": "2026-12-13T12:41:19+00:00",
+   "date": "2026-12-31T12:50:11Z",
+   "page": {
+    "h1": "Up to 60%",
+    "title": "Up to 60% - New Balance"
+   },
+   "section": "/shop",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/shop/Special_Price"
+  },
+  {
+   "after": "2026-12-31T12:00:04+00:00",
+   "asset_type": "other",
+   "before": "2026-12-30T12:00:03+00:00",
+   "date": "2026-12-31T12:50:11Z",
+   "page": {
+    "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
+   },
+   "section": "(other pages)",
+   "type": "updated",
+   "url": "https://www.newbalance.co.il/en/home"
+  },
+  {
    "after": "2026-12-30T12:00:03+00:00",
    "asset_type": "other",
    "before": "2026-12-29T12:00:03+00:00",
@@ -4182,21 +4207,17 @@
    "section": "(other pages)",
    "type": "updated",
    "url": "https://www.newbalance.co.il/en/home"
-  },
-  {
-   "after": "2026-10-01T11:00:03+00:00",
-   "asset_type": "other",
-   "before": "2026-09-30T11:00:03+00:00",
-   "date": "2026-10-02T05:06:40Z",
-   "page": {
-    "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
-   },
-   "section": "(other pages)",
-   "type": "updated",
-   "url": "https://www.newbalance.co.il/en/home"
   }
  ],
  "runs": [
+  {
+   "counts": {
+    "updated": 2
+   },
+   "date": "2026-12-31T12:50:11Z",
+   "status": "ok",
+   "total_urls": 234
+  },
   {
    "counts": {
     "updated": 1
