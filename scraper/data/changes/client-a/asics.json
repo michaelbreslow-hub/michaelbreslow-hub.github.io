@@ -8,6 +8,12 @@
  "runs": [
   {
    "counts": {},
+   "date": "2027-01-01T13:21:21Z",
+   "status": "error",
+   "total_urls": 11931
+  },
+  {
+   "counts": {},
    "date": "2026-12-31T12:50:11Z",
    "status": "error",
    "total_urls": 11931

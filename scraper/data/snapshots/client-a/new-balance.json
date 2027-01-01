@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline_at": "2026-09-25T11:29:53Z",
-  "last_run": "2026-12-31T12:50:11Z",
+  "last_run": "2027-01-01T13:21:21Z",
   "pending_drop": null,
   "sitemaps_fetched": 4
  },
@@ -76,14 +76,14 @@
     "redirect": null,
     "status": 200
    },
-   "lastmod": "2026-12-31T12:00:04+00:00",
+   "lastmod": "2027-01-01T12:00:03+00:00",
    "seo": {
     "canonical": null,
     "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על חנות נעליים, צפו בקטלוג והזמינו בחנות אונליין.",
     "h1": null,
     "title": "חנות נעליים אונליין - נעלי ריצה, הליכה, סניקרס לגברים ונשים - New Balance"
    },
-   "seo_checked": "2026-12-31T12:50:11Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "9aecbc3943db"
   },
   "https://www.newbalance.co.il/en/inst": {
@@ -423,7 +423,7 @@
     "h1": "Best seller",
     "title": "Best seller - New Balance"
    },
-   "seo_checked": "2026-12-06T14:07:08Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "d9582755e077"
   },
   "https://www.newbalance.co.il/en/shop/Best_seller_women": {
@@ -439,7 +439,7 @@
     "h1": "Best seller",
     "title": "Best seller - New Balance"
    },
-   "seo_checked": "2026-12-07T16:34:17Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "0c1f410721e7"
   },
   "https://www.newbalance.co.il/en/shop/Best_sellers": {
@@ -535,7 +535,7 @@
     "h1": "Summer Sale",
     "title": "Summer Sale - New Balance"
    },
-   "seo_checked": "2026-12-07T16:34:17Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "782790e40537"
   },
   "https://www.newbalance.co.il/en/shop/Diabetes": {
@@ -551,7 +551,7 @@
     "h1": "Diabetes",
     "title": "Diabetes - New Balance"
    },
-   "seo_checked": "2026-12-07T16:34:17Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "290a6e45f24c"
   },
   "https://www.newbalance.co.il/en/shop/Everyday%20Running": {
@@ -567,7 +567,7 @@
     "h1": "ריצה יומיומית",
     "title": "ריצה יומיומית - New Balance"
    },
-   "seo_checked": "2026-12-07T16:34:17Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "90987507067c"
   },
   "https://www.newbalance.co.il/en/shop/F%2FW_Look": {
@@ -583,7 +583,7 @@
     "h1": "Step Into Winter",
     "title": "Step Into Winter - New Balance"
    },
-   "seo_checked": "2026-12-07T16:34:17Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "9897173dcc9b"
   },
   "https://www.newbalance.co.il/en/shop/Gray_Days26": {
@@ -631,7 +631,7 @@
     "h1": "Women",
     "title": "Women - New Balance"
    },
-   "seo_checked": "2026-12-07T16:34:17Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "cac505578775"
   },
   "https://www.newbalance.co.il/en/shop/Holiday": {
@@ -695,7 +695,7 @@
     "h1": "Leggings & bras",
     "title": "Leggings & bras - New Balance"
    },
-   "seo_checked": "2026-12-07T16:34:17Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "f2413ef61a8c"
   },
   "https://www.newbalance.co.il/en/shop/Lifestyle_Clothing": {
@@ -1303,7 +1303,7 @@
     "h1": "Shoes",
     "title": "Shoes - New Balance"
    },
-   "seo_checked": "2026-12-07T16:34:17Z",
+   "seo_checked": "2027-01-01T13:21:21Z",
    "seo_hash": "4eb078544dee"
   },
   "https://www.newbalance.co.il/en/shop/Shop_grey": {
@@ -1337,22 +1337,6 @@
    },
    "seo_checked": "2026-12-26T11:23:53Z",
    "seo_hash": "af543162bfde"
-  },
-  "https://www.newbalance.co.il/en/shop/Special_Price": {
-   "first_seen": "2026-12-04T05:41:05Z",
-   "http": {
-    "redirect": null,
-    "status": 200
-   },
-   "lastmod": "2026-12-31T11:43:13+00:00",
-   "seo": {
-    "canonical": "https://www.newbalance.co.il/en/shop/Special_Price",
-    "description": "ניו באלאנס הוא מותג שמכיר את צרכי האתלט ומתמקד בשיפור טכנולוגי כדי להשיג התאמה מושלמת וביצועים מושלמים. בקרו באתר למידע על Up to 60%, צפו בקטלוג והזמינו בחנות אונליין.",
-    "h1": "Up to 60%",
-    "title": "Up to 60% - New Balance"
-   },
-   "seo_checked": "2026-12-31T12:50:11Z",
-   "seo_hash": "05126dc6de68"
   },
   "https://www.newbalance.co.il/en/shop/Special_Price/Special_Clothing": {
    "first_seen": "2026-12-21T12:30:56Z",
